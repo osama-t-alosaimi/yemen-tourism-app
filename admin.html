@@ -6,7 +6,7 @@
   <title>لوحة المسؤول | تطبيق سياحة اليمن</title>
   <meta name="description" content="لوحة مسؤول تطبيق سياحة اليمن: إضافة وتعديل وحذف المعالم والفنادق، وتصدير واستيراد البيانات.">
   <meta name="theme-color" content="#3d2718">
-  <meta name="robots" content="noindex">
+  <meta name="robots" content="noindex,nofollow">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -61,7 +61,7 @@
 
     <section class="panel">
       <h2 id="formTitle">إضافة مكان جديد</h2>
-      <p class="hint">الحقول المعلّمة بـ <span class="req">*</span> مطلوبة. الصورة والخريطة والتواصل اختيارية.</p>
+      <p class="hint">الحقول المعلّمة بـ <span class="req">*</span> مطلوبة. يمكنك رفع الصور من جهازك أو استخدام روابط صور، والخريطة والتواصل اختيارية.</p>
       <form id="placeForm" novalidate>
         <input type="hidden" id="fId">
         <div class="form-grid">
@@ -97,8 +97,15 @@
             <label for="fDesc">الوصف الكامل (يظهر في صفحة التفاصيل)</label>
             <textarea id="fDesc" placeholder="اكتب وصفاً أطول عن المكان وتاريخه وأهميته…"></textarea>
           </div>
+          <div class="field full upload-field">
+            <label for="fPhotoFiles">📷 صور من جهازك</label>
+            <input id="fPhotoFiles" type="file" accept="image/*" multiple>
+            <div class="sub">اختر صورة واحدة أو أكثر من الهاتف أو الكمبيوتر، مثل صور الفندق أو المعلم. تُضغط الصور تلقائياً قبل الحفظ، وتظهر فوراً في التطبيق على هذا الجهاز. أول صورة مرفوعة تصبح الرئيسية إذا لم تُدخل رابط صورة رئيسية، وبقية الصور تظهر في المعرض.</div>
+            <div class="upload-preview" id="uploadPreview" aria-live="polite"></div>
+            <div class="upload-status" id="uploadStatus" role="status"></div>
+          </div>
           <div class="field full">
-            <label for="fImage">رابط الصورة الرئيسية</label>
+            <label for="fImage">رابط الصورة الرئيسية (اختياري)</label>
             <input id="fImage" type="text" dir="ltr" placeholder="https://…">
             <div class="sub">اتركه فارغاً وستظهر بطاقة ملوّنة بالحرف الأول من الاسم. يُفضّل استخدام صور برخص حرة مثل Wikimedia Commons.</div>
           </div>

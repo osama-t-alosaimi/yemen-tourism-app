@@ -123,24 +123,18 @@ function hotelFactsHtml(place, cssClass) {
 function cardHtml(place) {
   const fav = isFavorite(place.id);
   const badge = place.type === "hotel" ? "فندق" : place.category;
+  const price = place.type === "hotel" ? hotelPriceLabel(place) : "";
   return (
-    '<article class="card" data-id="' + escapeHtml(place.id) + '" tabindex="0" role="button" aria-label="' +
+    '<article class="card tile-card" data-id="' + escapeHtml(place.id) + '" tabindex="0" role="button" aria-label="' +
       escapeHtml(place.name) + '">' +
-      '<div style="position:relative">' +
-        mediaHtml(place, "card-media") +
-        '<span class="badge">' + escapeHtml(badge) + "</span>" +
-        '<button class="fav-btn' + (fav ? " is-fav" : "") + '" data-fav="' + escapeHtml(place.id) +
-          '" aria-label="المفضلة" title="المفضلة">' + (fav ? "♥" : "♡") + "</button>" +
-      "</div>" +
-      '<div class="card-body">' +
+      mediaHtml(place, "card-media tile-media", 320) +
+      '<span class="badge">' + escapeHtml(badge) + "</span>" +
+      '<button class="fav-btn' + (fav ? " is-fav" : "") + '" data-fav="' + escapeHtml(place.id) +
+        '" aria-label="المفضلة" title="المفضلة">' + (fav ? "♥" : "♡") + "</button>" +
+      '<div class="card-body tile-body">' +
         "<h3>" + escapeHtml(place.name) + "</h3>" +
         '<span class="card-city">📍 ' + escapeHtml(place.city) + "</span>" +
-        '<p class="card-desc">' + escapeHtml(place.shortDescription) + "</p>" +
-        hotelFactsHtml(place, "hotel-facts") +
-        '<div class="card-actions">' +
-          '<a class="map-link" data-map-link href="' + escapeHtml(mapLink(place)) +
-            '" target="_blank" rel="noopener">🗺️ الموقع على الخريطة</a>' +
-        "</div>" +
+        (price ? '<span class="tile-price">💰 ' + escapeHtml(price) + "</span>" : "") +
       "</div>" +
     "</article>"
   );
@@ -194,7 +188,7 @@ function render() {
   const anyHotels = state.places.some((p) => p.type === "hotel");
   els.hotelsEmpty.textContent = anyHotels
     ? "لا توجد فنادق مطابقة لبحثك أو للمدينة المختارة حالياً."
-    : "لا توجد فنادق مضافة بعد. تُضاف الفنادق وصورها وأسعارها ومواعيد الحجز من لوحة المسؤول.";
+    : "لا توجد فنادق مضافة بعد، وستظهر هنا عند توفرها.";
   els.hotelsEmpty.classList.toggle("hidden", hotels.length > 0 || !showHotels);
 }
 

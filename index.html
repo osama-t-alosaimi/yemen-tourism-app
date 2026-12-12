@@ -19,13 +19,16 @@
 </head>
 <body>
 
-  <header class="hero">
-    <div class="wrap">
+  <header class="hero hero-home">
+    <div class="hero-photo" aria-hidden="true">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=1400" alt="" fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="wrap hero-content">
       <div class="topbar">
         <div class="brand"><span class="mark">ي</span> سياحة اليمن</div>
         <div class="topbar-actions">
           <button class="btn gold small hidden" id="installBtn" type="button">📲 ثبّت التطبيق</button>
-          <a class="admin-link" href="admin.html">لوحة المسؤول</a>
         </div>
       </div>
       <h1>اكتشف معالم اليمن</h1>
@@ -56,15 +59,15 @@
         <h2>الفنادق</h2>
         <span class="count" id="hotelsCount"></span>
       </div>
-      <p class="section-note">الفنادق وصورها وأسعار الليلة ومواعيد بداية الحجز وأرقام التواصل تُضاف من لوحة المسؤول بعد التحقق منها.</p>
+      <p class="section-note">اختر فندقاً لعرض صوره وسعر الليلة وحالة الحجز ورقم التواصل.</p>
       <div class="grid" id="hotelsGrid"></div>
-      <div class="empty hidden" id="hotelsEmpty">لا توجد فنادق مضافة بعد. تُضاف الفنادق وصورها وأسعارها ومواعيد الحجز من لوحة المسؤول.</div>
+      <div class="empty hidden" id="hotelsEmpty">لا توجد فنادق مضافة بعد، وستظهر هنا عند توفرها.</div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      تطبيق سياحة اليمن — مشروع مفتوح يُدار من لوحة المسؤول ويُنشر مجاناً عبر GitHub Pages.<br>
+      تطبيق سياحة اليمن — دليلك لاكتشاف معالم اليمن وفنادقها.<br>
       الصور من Wikimedia Commons برخص حرة، ومصدر كل صورة مذكور في صفحة تفاصيل المكان.
     </div>
   </footer>

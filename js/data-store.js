@@ -18,9 +18,16 @@ function normalizePlace(raw, index) {
   /* Gallery images: accept an array (published data) or one URL per line
      (admin form / older exports), trim, and de-duplicate while keeping
      order. The main image leads the gallery. */
+  /* Split text galleries by line. Do not split on commas: uploaded
+     photos are data URLs and contain a comma after the MIME header. */
   const rawImages = Array.isArray(p.images)
     ? p.images
-    : String(p.images || "").split(/[\r\n,]+/);
+    : String(p.images || "").split(/\r?\n/).flatMap((line) => {
+        const clean = line.trim();
+        return clean && !clean.startsWith("data:")
+          ? clean.split(",").map((part) => part.trim())
+          : [clean];
+      });
   const gallery = [];
   rawImages.forEach((src) => {
     const clean = String(src || "").trim();
@@ -54,6 +61,65 @@ function normalizePlace(raw, index) {
     bookingStatus: String(p.bookingStatus || "").trim(),
     featured: Boolean(p.featured)
   };
+}
+
+/* Combine the admin form's three photo sources without losing any:
+   an explicit main-image URL wins; otherwise the first uploaded photo is
+   main. Uploaded photos keep their chosen order, then extra URL photos. */
+function mergeFormImages(mainUrl, uploadedImages, extraUrls) {
+  const main = String(mainUrl || "").trim();
+  const uploaded = [];
+  (Array.isArray(uploadedImages) ? uploadedImages : []).forEach((src) => {
+    const clean = String(src || "").trim();
+    if (clean && !uploaded.includes(clean)) uploaded.push(clean);
+  });
+  const extras = [];
+  (Array.isArray(extraUrls) ? extraUrls : String(extraUrls || "").split(/\r?\n/))
+    .forEach((src) => {
+      const clean = String(src || "").trim();
+      if (clean && !extras.includes(clean)) extras.push(clean);
+    });
+  const image = main || uploaded[0] || extras[0] || "";
+  const images = [];
+  [image].concat(uploaded, extras).forEach((src) => {
+    if (src && !images.includes(src)) images.push(src);
+  });
+  return { image, images };
+}
+
+/* Dimensions after fitting an uploaded photo inside maxDimension while
+   preserving aspect ratio; never upscale a smaller original. */
+function fitImageDimensions(width, height, maxDimension) {
+  const w = Number(width) || 0;
+  const h = Number(height) || 0;
+  const max = Number(maxDimension) || 1200;
+  if (!w || !h) return { width: 0, height: 0 };
+  const scale = Math.min(1, max / Math.max(w, h));
+  return {
+    width: Math.max(1, Math.round(w * scale)),
+    height: Math.max(1, Math.round(h * scale))
+  };
+}
+
+/* Approximate decoded byte size of a base64 data URL (for storage
+   warnings); plain URLs and relative paths count as negligible. */
+function dataUrlByteSize(src) {
+  const value = String(src || "");
+  if (!value.startsWith("data:")) return 0;
+  const comma = value.indexOf(",");
+  if (comma === -1) return value.length;
+  const payload = value.slice(comma + 1);
+  if (/;base64/i.test(value.slice(0, comma))) {
+    const padding = payload.endsWith("==") ? 2 : payload.endsWith("=") ? 1 : 0;
+    return Math.max(0, Math.floor(payload.length * 3 / 4) - padding);
+  }
+  try { return decodeURIComponent(payload).length; } catch (err) { return payload.length; }
+}
+
+function placesStorageBytes(places) {
+  const json = JSON.stringify({ version: 1, places });
+  /* localStorage quotas are commonly counted in UTF-16 code units. */
+  return json.length * 2;
 }
 
 function normalizePlaces(list) {

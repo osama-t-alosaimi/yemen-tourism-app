@@ -5,6 +5,11 @@
 
 let places = [];
 let editingId = null;
+/* Photos chosen from this device (compressed data URLs), in display
+   order. Kept separately from URL fields so editing never loses them. */
+let uploadedImages = [];
+let uploadingPhotos = false;
+const MAX_UPLOADED_PHOTOS = 12;
 
 const els = {
   sourceHint: document.getElementById("sourceHint"),
@@ -22,6 +27,9 @@ const els = {
   importBtn: document.getElementById("importBtn"),
   importFile: document.getElementById("importFile"),
   resetBtn: document.getElementById("resetBtn"),
+  photoFiles: document.getElementById("fPhotoFiles"),
+  uploadPreview: document.getElementById("uploadPreview"),
+  uploadStatus: document.getElementById("uploadStatus"),
   f: {
     id: document.getElementById("fId"),
     name: document.getElementById("fName"),
@@ -44,10 +52,155 @@ const els = {
   }
 };
 
-function persist(message) {
-  saveLocalPlaces(places);
+/* Save a candidate list first and only adopt it when localStorage
+   accepts it. On quota failure the current data and the form stay
+   untouched, so nothing is lost silently. */
+function tryPersist(nextPlaces, message) {
+  try {
+    saveLocalPlaces(nextPlaces);
+  } catch (err) {
+    const warning = "تعذر الحفظ: مساحة تخزين المتصفح ممتلئة، غالباً بسبب كثرة الصور المرفوعة أو كبر حجمها. " +
+      "لم تُحفظ التغييرات ولم تُفقد بياناتك الحالية. احذف بعض الصور أو قلّل عددها ثم حاول مرة أخرى، " +
+      "وصدّر البيانات JSON كنسخة احتياطية.";
+    if (els.uploadStatus) {
+      els.uploadStatus.textContent = "⚠️ " + warning;
+      els.uploadStatus.classList.add("warning");
+    }
+    window.alert(warning);
+    return false;
+  }
+  places = nextPlaces;
   render();
   if (message) showToast(message);
+  return true;
+}
+
+function formatBytes(bytes) {
+  if (!bytes) return "0 كيلوبايت";
+  if (bytes < 1024 * 1024) return Math.round(bytes / 1024) + " كيلوبايت";
+  return (bytes / (1024 * 1024)).toFixed(1) + " ميجابايت";
+}
+
+function uploadedBytes() {
+  return uploadedImages.reduce((sum, item) => sum + dataUrlByteSize(item.src), 0);
+}
+
+function renderUploadPreview(statusMessage) {
+  if (!els.uploadPreview) return;
+  els.uploadPreview.innerHTML = uploadedImages.map((item, i) =>
+    '<div class="upload-item">' +
+      '<img src="' + escapeHtml(item.src) + '" alt="" loading="lazy" decoding="async">' +
+      '<span class="upload-name" title="' + escapeHtml(item.name) + '">' +
+        (i === 0 && !els.f.image.value.trim() ? "الرئيسية · " : "") + escapeHtml(item.name) +
+      "</span>" +
+      '<div class="upload-actions">' +
+        '<button type="button" data-upload-move="-1" data-upload-index="' + i + '"' +
+          (i === 0 ? " disabled" : "") + ' title="تقديم الصورة">⬆ قبل</button>' +
+        '<button type="button" data-upload-move="1" data-upload-index="' + i + '"' +
+          (i === uploadedImages.length - 1 ? " disabled" : "") + ' title="تأخير الصورة">⬇ بعد</button>' +
+        '<button type="button" data-upload-delete="' + i + '" title="حذف الصورة">🗑️</button>' +
+      "</div>" +
+    "</div>"
+  ).join("");
+
+  const bytes = uploadedBytes();
+  const warnings = [];
+  if (uploadedImages.length >= MAX_UPLOADED_PHOTOS) {
+    warnings.push("وصلت للحد الأقصى " + MAX_UPLOADED_PHOTOS + " صورة لهذا العنصر");
+  }
+  if (bytes > 2.5 * 1024 * 1024) {
+    warnings.push("حجم الصور كبير وقد يمتلئ تخزين المتصفح؛ قلّل عدد الصور إن أمكن");
+  }
+  els.uploadStatus.textContent = statusMessage ||
+    (uploadedImages.length
+      ? uploadedImages.length + " صورة من الجهاز · الحجم بعد الضغط تقريباً " + formatBytes(bytes)
+      : "");
+  els.uploadStatus.classList.toggle("warning", warnings.length > 0);
+  if (warnings.length && !statusMessage) {
+    els.uploadStatus.textContent += " ⚠️ " + warnings.join("؛ ");
+  }
+}
+
+/* Compress one device photo in the browser: max dimension ~1200px,
+   JPEG, stepping quality/size down until it is a reasonable size for
+   localStorage. Returns a data URL; the original file is untouched. */
+async function compressPhoto(file) {
+  let bitmap = null;
+  let objectUrl = "";
+  try {
+    if (window.createImageBitmap) {
+      bitmap = await createImageBitmap(file);
+    } else {
+      objectUrl = URL.createObjectURL(file);
+      bitmap = await new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = reject;
+        img.src = objectUrl;
+      });
+    }
+    const sourceWidth = bitmap.width || bitmap.naturalWidth;
+    const sourceHeight = bitmap.height || bitmap.naturalHeight;
+    const attempts = [
+      { max: 1200, quality: 0.82 },
+      { max: 1200, quality: 0.72 },
+      { max: 1000, quality: 0.68 },
+      { max: 850, quality: 0.62 }
+    ];
+    let result = "";
+    for (const attempt of attempts) {
+      const size = fitImageDimensions(sourceWidth, sourceHeight, attempt.max);
+      const canvas = document.createElement("canvas");
+      canvas.width = size.width;
+      canvas.height = size.height;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, size.width, size.height);
+      ctx.drawImage(bitmap, 0, 0, size.width, size.height);
+      result = canvas.toDataURL("image/jpeg", attempt.quality);
+      if (dataUrlByteSize(result) <= 450 * 1024) break;
+    }
+    return result;
+  } finally {
+    if (bitmap && typeof bitmap.close === "function") bitmap.close();
+    if (objectUrl) URL.revokeObjectURL(objectUrl);
+  }
+}
+
+async function handlePhotoFiles(fileList) {
+  const files = Array.from(fileList || []);
+  if (!files.length || uploadingPhotos) return;
+  uploadingPhotos = true;
+  els.photoFiles.disabled = true;
+  els.saveBtn.disabled = true;
+  const errors = [];
+  try {
+    for (const file of files) {
+      if (uploadedImages.length >= MAX_UPLOADED_PHOTOS) {
+        errors.push("توقفنا عند " + MAX_UPLOADED_PHOTOS + " صورة كحد أقصى للعنصر");
+        break;
+      }
+      if (!file.type || !file.type.startsWith("image/")) {
+        errors.push("«" + file.name + "» ليس صورة");
+        continue;
+      }
+      renderUploadPreview("جارٍ ضغط الصورة «" + file.name + "»…");
+      try {
+        const src = await compressPhoto(file);
+        uploadedImages.push({ src, name: file.name || "صورة من الجهاز" });
+        renderUploadPreview();
+      } catch (err) {
+        errors.push("تعذر قراءة «" + file.name + "»");
+      }
+    }
+  } finally {
+    uploadingPhotos = false;
+    els.photoFiles.disabled = false;
+    els.saveBtn.disabled = false;
+    els.photoFiles.value = "";
+    renderUploadPreview(errors.length ? "⚠️ " + errors.join("؛ ") : "");
+    if (errors.length) els.uploadStatus.classList.add("warning");
+  }
 }
 
 function renderStats() {
@@ -119,7 +272,10 @@ function syncHotelFields() {
 
 function resetForm() {
   editingId = null;
+  uploadedImages = [];
   els.form.reset();
+  if (els.photoFiles) els.photoFiles.value = "";
+  renderUploadPreview();
   els.f.id.value = "";
   els.f.type.value = "place";
   els.f.category.value = "معالم أثرية";
@@ -138,12 +294,18 @@ function fillForm(place) {
   els.f.city.value = place.city;
   els.f.short.value = place.shortDescription;
   els.f.desc.value = place.description;
-  els.f.image.value = place.image;
-  /* Extra gallery photos, one per line, excluding the main image which
-     has its own field above; saving re-joins them so none are lost. */
-  els.f.images.value = placeImages(place)
-    .filter((src) => src !== place.image)
+  const allImages = placeImages(place);
+  /* Device-uploaded photos (data URLs) return to the upload preview so
+     they can be reordered/deleted and are preserved on save. URL photos
+     stay in the link fields. */
+  uploadedImages = allImages
+    .filter((src) => src.startsWith("data:"))
+    .map((src, i) => ({ src, name: "صورة محفوظة من الجهاز " + (i + 1) }));
+  els.f.image.value = place.image && !place.image.startsWith("data:") ? place.image : "";
+  els.f.images.value = allImages
+    .filter((src) => src !== place.image && !src.startsWith("data:"))
     .join("\n");
+  renderUploadPreview();
   els.f.imageSource.value = place.imageSource;
   els.f.mapUrl.value = place.mapUrl;
   els.f.contact.value = place.contact;
@@ -178,6 +340,28 @@ function uniqueId(base) {
   return id;
 }
 
+els.photoFiles.addEventListener("change", () => handlePhotoFiles(els.photoFiles.files));
+
+els.uploadPreview.addEventListener("click", (event) => {
+  const deleteBtn = event.target.closest("[data-upload-delete]");
+  const moveBtn = event.target.closest("[data-upload-move]");
+  if (deleteBtn) {
+    uploadedImages.splice(Number(deleteBtn.dataset.uploadDelete), 1);
+    renderUploadPreview();
+    return;
+  }
+  if (moveBtn) {
+    const index = Number(moveBtn.dataset.uploadIndex);
+    const target = index + Number(moveBtn.dataset.uploadMove);
+    if (target < 0 || target >= uploadedImages.length) return;
+    const moved = uploadedImages.splice(index, 1)[0];
+    uploadedImages.splice(target, 0, moved);
+    renderUploadPreview();
+  }
+});
+
+els.f.image.addEventListener("input", () => renderUploadPreview());
+
 els.f.type.addEventListener("change", () => {
   if (els.f.type.value === "hotel") els.f.category.value = "فنادق";
   else if (els.f.category.value === "فنادق") els.f.category.value = "معالم أثرية";
@@ -186,6 +370,10 @@ els.f.type.addEventListener("change", () => {
 
 els.form.addEventListener("submit", (event) => {
   event.preventDefault();
+  if (uploadingPhotos) {
+    showToast("انتظر انتهاء ضغط الصور ثم احفظ");
+    return;
+  }
   const name = els.f.name.value.trim();
   const city = els.f.city.value.trim();
   if (!name || !city) {
@@ -195,6 +383,11 @@ els.form.addEventListener("submit", (event) => {
   }
 
   const type = els.f.type.value;
+  const mergedImages = mergeFormImages(
+    els.f.image.value,
+    uploadedImages.map((item) => item.src),
+    els.f.images.value
+  );
   const data = normalizePlace({
     id: editingId || uniqueId(slugify(name)),
     type,
@@ -203,8 +396,8 @@ els.form.addEventListener("submit", (event) => {
     city,
     shortDescription: els.f.short.value,
     description: els.f.desc.value || els.f.short.value,
-    image: els.f.image.value,
-    images: els.f.images.value,
+    image: mergedImages.image,
+    images: mergedImages.images,
     imageSource: els.f.imageSource.value,
     mapUrl: els.f.mapUrl.value,
     contact: els.f.contact.value,
@@ -219,14 +412,20 @@ els.form.addEventListener("submit", (event) => {
       : false
   });
 
-  if (editingId) {
-    places = places.map((p) => (p.id === editingId ? data : p));
-    persist("تم حفظ التعديل ✓");
-  } else {
-    places.unshift(data);
-    persist("تمت الإضافة ✓ تظهر الآن في الصفحة الرئيسية على هذا الجهاز");
+  const nextPlaces = editingId
+    ? places.map((p) => (p.id === editingId ? data : p))
+    : [data].concat(places);
+  if (placesStorageBytes(nextPlaces) > 4.5 * 1024 * 1024) {
+    const proceed = window.confirm(
+      "حجم البيانات مع الصور المرفوعة كبير وقد يتجاوز مساحة تخزين المتصفح. " +
+      "إن فشل الحفظ ستبقى بياناتك الحالية كما هي. متابعة المحاولة؟"
+    );
+    if (!proceed) return;
   }
-  resetForm();
+  const saved = tryPersist(nextPlaces, editingId
+    ? "تم حفظ التعديل ✓"
+    : "تمت الإضافة ✓ تظهر الآن في الصفحة الرئيسية على هذا الجهاز");
+  if (saved) resetForm();
 });
 
 els.cancelEditBtn.addEventListener("click", resetForm);
@@ -242,9 +441,8 @@ els.list.addEventListener("click", (event) => {
     const place = places.find((p) => p.id === deleteBtn.dataset.delete);
     if (!place) return;
     if (!window.confirm("حذف «" + place.name + "» نهائياً من هذا الجهاز؟")) return;
-    places = places.filter((p) => p.id !== place.id);
-    if (editingId === place.id) resetForm();
-    persist("تم الحذف");
+    const saved = tryPersist(places.filter((p) => p.id !== place.id), "تم الحذف");
+    if (saved && editingId === place.id) resetForm();
   }
 });
 
@@ -282,9 +480,7 @@ els.importFile.addEventListener("change", async () => {
       return;
     }
     if (!window.confirm("استيراد " + imported.length + " عنصراً سيستبدل البيانات الحالية على هذا الجهاز. متابعة؟")) return;
-    places = imported;
-    resetForm();
-    persist("تم الاستيراد ✓");
+    if (tryPersist(imported, "تم الاستيراد ✓")) resetForm();
   } catch (err) {
     showToast("تعذر قراءة الملف — تأكد أنه ملف JSON صحيح");
   }
