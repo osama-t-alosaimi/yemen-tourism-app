@@ -28,6 +28,11 @@
       <div class="topbar">
         <div class="brand"><span class="mark">ي</span> سياحة اليمن</div>
         <div class="topbar-actions">
+          <div class="account-area" id="accountArea">
+            <button class="btn gold small" id="loginBtn" type="button">تسجيل الدخول</button>
+            <span class="user-name hidden" id="userName"></span>
+            <button class="btn ghost small hidden" id="logoutBtn" type="button">خروج</button>
+          </div>
           <button class="btn gold small hidden" id="installBtn" type="button">📲 ثبّت التطبيق</button>
         </div>
       </div>
@@ -74,8 +79,66 @@
 
   <dialog class="details" id="detailsDialog" aria-label="تفاصيل المكان"></dialog>
 
+  <dialog class="auth-dialog" id="authDialog" aria-label="تسجيل الدخول">
+    <button class="close-btn" id="authCloseBtn" type="button" aria-label="إغلاق">✕</button>
+    <div class="auth-body">
+      <h2>تسجيل الدخول</h2>
+      <p class="auth-note">اختر طريقة الدخول المناسبة لك، وسيظهر اسمك في أعلى التطبيق بعد الدخول.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="طريقة تسجيل الدخول">
+        <button class="auth-tab active" id="authTabEmail" type="button" role="tab" aria-selected="true">✉️ البريد الإلكتروني</button>
+        <button class="auth-tab" id="authTabWhatsapp" type="button" role="tab" aria-selected="false">💬 واتساب</button>
+      </div>
+
+      <div id="authPanelEmail">
+        <p class="auth-not-ready hidden" id="authNotReady">خدمة الدخول قيد التجهيز، وستعمل قريباً.</p>
+        <div class="field">
+          <label for="authName">الاسم <span class="req">*</span></label>
+          <input id="authName" type="text" autocomplete="name" placeholder="اسمك الكريم">
+        </div>
+        <div class="field">
+          <label for="authPhone">رقم الجوال <span class="req">*</span></label>
+          <input id="authPhone" type="tel" autocomplete="tel" dir="ltr" placeholder="+9677xxxxxxxx">
+        </div>
+        <div class="field">
+          <label for="authEmail">البريد الإلكتروني <span class="req">*</span></label>
+          <input id="authEmail" type="email" autocomplete="email" dir="ltr" placeholder="name@example.com">
+          <div class="sub">سيصلك رمز دخول من 6 أرقام إلى هذا البريد.</div>
+        </div>
+        <button class="btn gold auth-submit" id="authSendBtn" type="button">إرسال رمز الدخول</button>
+
+        <div class="auth-otp-step hidden" id="authOtpStep">
+          <div class="field">
+            <label for="authOtp">رمز الدخول <span class="req">*</span></label>
+            <input id="authOtp" type="text" inputmode="numeric" autocomplete="one-time-code"
+                   maxlength="6" dir="ltr" placeholder="------">
+          </div>
+          <button class="btn auth-submit" id="authVerifyBtn" type="button">تأكيد الدخول</button>
+          <button class="btn ghost auth-submit" id="authResendBtn" type="button" disabled>إعادة إرسال الرمز</button>
+        </div>
+      </div>
+
+      <div id="authPanelWhatsapp" class="hidden">
+        <p class="auth-not-ready">الدخول عبر واتساب قيد التجهيز، استخدم البريد الإلكتروني حالياً.</p>
+        <div class="field">
+          <label for="authWaName">الاسم</label>
+          <input id="authWaName" type="text" autocomplete="name" placeholder="اسمك الكريم" disabled>
+        </div>
+        <div class="field">
+          <label for="authWaPhone">رقم الجوال (واتساب)</label>
+          <input id="authWaPhone" type="tel" autocomplete="tel" dir="ltr" placeholder="+9677xxxxxxxx" disabled>
+        </div>
+        <button class="btn gold auth-submit" type="button" disabled>إرسال رمز الدخول عبر واتساب</button>
+      </div>
+
+      <p class="auth-status" id="authStatus" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
   <script src="js/data-store.js" defer></script>
   <script src="js/app.js" defer></script>
+  <script src="js/auth-config.js" defer></script>
+  <script src="js/auth.js" defer></script>
   <script src="js/pwa.js" defer></script>
 </body>
 </html>
