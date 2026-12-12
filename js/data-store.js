@@ -1,6 +1,11 @@
 /* Yemen Tourism App — shared data layer.
-   Data lives in data/places.json (published) and can be overridden locally
-   from the admin panel, which saves to localStorage on this device only. */
+   Data lives in data/places.json (published seed) and can be overridden
+   locally from the admin panel, which saves to localStorage on this
+   device only. The seed file carries a numeric "dataVersion": bump it
+   whenever the published data changes. On load, a newer seed is merged
+   over older local data (see mergeSeedPlaces) so published fixes reach
+   devices that saved local data earlier, instead of stale localStorage
+   shadowing the seed forever. */
 
 const PLACES_KEY = "yemenTourism.places.v1";
 const FAVORITES_KEY = "yemenTourism.favorites.v1";
@@ -133,18 +138,77 @@ function extractPlaces(data) {
   return null;
 }
 
-function readLocalPlaces() {
+function dataVersionOf(data) {
+  const v = data && typeof data === "object" ? Number(data.dataVersion) : NaN;
+  return Number.isFinite(v) && v > 0 ? v : 0;
+}
+
+/* Local record: { version, seedVersion, places }. Records saved before
+   seed versioning have no seedVersion and count as version 0, so the
+   first versioned seed always merges over them. */
+function readLocalData() {
   try {
     const raw = localStorage.getItem(PLACES_KEY);
     if (!raw) return null;
-    return extractPlaces(JSON.parse(raw));
+    const parsed = JSON.parse(raw);
+    const places = extractPlaces(parsed);
+    if (!places) return null;
+    return { places, seedVersion: dataVersionOf({ dataVersion: parsed.seedVersion }) };
   } catch (err) {
     return null;
   }
 }
 
-function saveLocalPlaces(places) {
-  localStorage.setItem(PLACES_KEY, JSON.stringify({ version: 1, places }));
+function readLocalPlaces() {
+  const local = readLocalData();
+  return local ? local.places : null;
+}
+
+/* Saving admin edits keeps the seed version the local data is based on,
+   unless the caller passes a newer one (seed merge / import). */
+function saveLocalPlaces(places, seedVersion) {
+  let version = Number(seedVersion);
+  if (!Number.isFinite(version) || version < 0) {
+    const existing = readLocalData();
+    version = existing ? existing.seedVersion : 0;
+  }
+  localStorage.setItem(
+    PLACES_KEY,
+    JSON.stringify({ version: 1, seedVersion: version, places })
+  );
+}
+
+/* Merge a newer published seed over older local data.
+   - Seed items win by id, so published corrections (e.g. new photos)
+     replace stale local copies.
+   - Photos the owner uploaded from their device (data URLs) on a seed
+     item are kept, appended after the seed gallery; if the seed item
+     has no photo at all, an uploaded one becomes its main image.
+   - Local-only items (ids absent from the seed, e.g. hotels the owner
+     added in the admin panel) are preserved untouched, in order.
+   Trade-off: other local edits to seed items, and local deletions of
+   seed items, are replaced/restored when the seed version increases. */
+function mergeSeedPlaces(seedPlaces, localPlaces) {
+  const localById = new Map();
+  (Array.isArray(localPlaces) ? localPlaces : []).forEach((p) => {
+    if (p && p.id && !localById.has(p.id)) localById.set(p.id, p);
+  });
+  const seedIds = new Set();
+  const merged = (Array.isArray(seedPlaces) ? seedPlaces : []).map((seed) => {
+    seedIds.add(seed.id);
+    const local = localById.get(seed.id);
+    if (!local) return seed;
+    const uploaded = placeImages(local).filter(
+      (src) => src.startsWith("data:") && !placeImages(seed).includes(src)
+    );
+    if (!uploaded.length) return seed;
+    const images = placeImages(seed).concat(uploaded);
+    return Object.assign({}, seed, { image: images[0] || "", images });
+  });
+  (Array.isArray(localPlaces) ? localPlaces : []).forEach((p) => {
+    if (p && p.id && !seedIds.has(p.id)) merged.push(p);
+  });
+  return merged;
 }
 
 function clearLocalPlaces() {
@@ -189,7 +253,7 @@ function imageAtWidth(url, width) {
   return src;
 }
 
-async function fetchSeedPlaces() {
+async function fetchSeedData() {
   /* Default HTTP caching; the service worker revalidates data network-first
      when online, so this stays fresh without blocking on the network. */
   const res = await fetch("data/places.json");
@@ -197,15 +261,44 @@ async function fetchSeedPlaces() {
   const data = await res.json();
   const places = extractPlaces(data);
   if (!places) throw new Error("places.json: unexpected format");
-  return places;
+  return { places, dataVersion: dataVersionOf(data) };
 }
 
-/* Returns { places, source: "local" | "seed" } */
+async function fetchSeedPlaces() {
+  const seed = await fetchSeedData();
+  return seed.places;
+}
+
+/* Returns { places, source: "local" | "seed" | "merged", seedVersion }.
+   The seed is fetched on every load (network-first via the service
+   worker, cached copy offline) so a newer published dataVersion can
+   merge over stale local data. When the seed cannot be fetched at all,
+   local data is used as-is. */
 async function loadPlaces() {
-  const local = readLocalPlaces();
-  if (local && local.length) return { places: local, source: "local" };
-  const seed = await fetchSeedPlaces();
-  return { places: seed, source: "seed" };
+  const local = readLocalData();
+  let seed = null;
+  try {
+    seed = await fetchSeedData();
+  } catch (err) {
+    if (local && local.places.length) {
+      return { places: local.places, source: "local", seedVersion: local.seedVersion };
+    }
+    throw err;
+  }
+  if (!local || !local.places.length) {
+    return { places: seed.places, source: "seed", seedVersion: seed.dataVersion };
+  }
+  if (seed.dataVersion <= local.seedVersion) {
+    return { places: local.places, source: "local", seedVersion: local.seedVersion };
+  }
+  const merged = mergeSeedPlaces(seed.places, local.places);
+  try {
+    saveLocalPlaces(merged, seed.dataVersion);
+  } catch (err) {
+    /* Storage full: still show the merged data this visit; the merge
+       simply runs again next load. */
+  }
+  return { places: merged, source: "merged", seedVersion: seed.dataVersion };
 }
 
 function readFavorites() {

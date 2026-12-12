@@ -5,6 +5,9 @@
 
 let places = [];
 let editingId = null;
+/* Published seed dataVersion this device's data is based on; exports
+   bump it so other devices merge the newly published data. */
+let currentSeedVersion = 0;
 /* Photos chosen from this device (compressed data URLs), in display
    order. Kept separately from URL fields so editing never loses them. */
 let uploadedImages = [];
@@ -55,9 +58,9 @@ const els = {
 /* Save a candidate list first and only adopt it when localStorage
    accepts it. On quota failure the current data and the form stay
    untouched, so nothing is lost silently. */
-function tryPersist(nextPlaces, message) {
+function tryPersist(nextPlaces, message, seedVersion) {
   try {
-    saveLocalPlaces(nextPlaces);
+    saveLocalPlaces(nextPlaces, seedVersion);
   } catch (err) {
     const warning = "تعذر الحفظ: مساحة تخزين المتصفح ممتلئة، غالباً بسبب كثرة الصور المرفوعة أو كبر حجمها. " +
       "لم تُحفظ التغييرات ولم تُفقد بياناتك الحالية. احذف بعض الصور أو قلّل عددها ثم حاول مرة أخرى، " +
@@ -451,6 +454,9 @@ els.search.addEventListener("input", renderList);
 els.exportBtn.addEventListener("click", () => {
   const payload = {
     version: 1,
+    /* Bump the seed version so devices holding older local data merge
+       this published file instead of shadowing it. */
+    dataVersion: currentSeedVersion + 1,
     updatedAt: new Date().toISOString().slice(0, 10),
     places
   };
@@ -474,13 +480,20 @@ els.importFile.addEventListener("change", async () => {
   if (!file) return;
   try {
     const text = await file.text();
-    const imported = extractPlaces(JSON.parse(text));
+    const parsed = JSON.parse(text);
+    const imported = extractPlaces(parsed);
     if (!imported || !imported.length) {
       showToast("الملف لا يحتوي بيانات صالحة");
       return;
     }
     if (!window.confirm("استيراد " + imported.length + " عنصراً سيستبدل البيانات الحالية على هذا الجهاز. متابعة؟")) return;
-    if (tryPersist(imported, "تم الاستيراد ✓")) resetForm();
+    /* Keep the imported file's dataVersion so an older published seed
+       does not immediately merge over the import. */
+    const importedVersion = dataVersionOf(parsed);
+    if (tryPersist(imported, "تم الاستيراد ✓", importedVersion)) {
+      currentSeedVersion = importedVersion;
+      resetForm();
+    }
   } catch (err) {
     showToast("تعذر قراءة الملف — تأكد أنه ملف JSON صحيح");
   }
@@ -490,7 +503,9 @@ els.resetBtn.addEventListener("click", async () => {
   if (!window.confirm("إعادة التعيين ستحذف كل إضافاتك وتعديلاتك على هذا الجهاز وتعيد البيانات الأولية. متابعة؟")) return;
   clearLocalPlaces();
   try {
-    places = await fetchSeedPlaces();
+    const seed = await fetchSeedData();
+    places = seed.places;
+    currentSeedVersion = seed.dataVersion;
     els.sourceHint.textContent = "أنت تعرض البيانات الأولية المنشورة (data/places.json). أي تعديل جديد سيُحفظ في هذا الجهاز.";
     resetForm();
     render();
@@ -504,9 +519,12 @@ els.resetBtn.addEventListener("click", async () => {
   try {
     const result = await loadPlaces();
     places = result.places;
+    currentSeedVersion = result.seedVersion || 0;
     els.sourceHint.textContent = result.source === "local"
       ? "أنت تعرض بيانات معدّلة محفوظة في هذا الجهاز. صدّرها وارفعها إلى GitHub لنشرها للجميع."
-      : "أنت تعرض البيانات الأولية المنشورة (data/places.json). أي تعديل سيُحفظ في هذا الجهاز أولاً.";
+      : result.source === "merged"
+        ? "حُدّثت البيانات المنشورة ودمجت مع إضافاتك المحلية في هذا الجهاز (الفنادق والصور المرفوعة محفوظة). صدّرها وارفعها إلى GitHub لنشرها للجميع."
+        : "أنت تعرض البيانات الأولية المنشورة (data/places.json). أي تعديل سيُحفظ في هذا الجهاز أولاً.";
   } catch (err) {
     els.sourceHint.textContent =
       "تعذر تحميل البيانات. إذا فتحت الملف مباشرة من جهازك، شغّل خادماً محلياً بسيطاً كما هو موضح في ملف README.";
