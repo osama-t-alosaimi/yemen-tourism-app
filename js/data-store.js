@@ -85,6 +85,16 @@ function normalizePlace(raw, index) {
         license: String((c && c.license) || "").trim(),
         pageUrl: String((c && c.pageUrl) || "").trim()
       })),
+    /* Public social posts about the landmark: links to the original post
+       only, never copies of the (copyrighted) photos. */
+    socialLinks: (Array.isArray(p.socialLinks) ? p.socialLinks : [])
+      .map((s) => ({
+        platform: String((s && s.platform) || "").trim(),
+        url: String((s && s.url) || "").trim(),
+        author: String((s && s.author) || "").trim(),
+        title: String((s && s.title) || "").trim()
+      }))
+      .filter((s) => /^https:\/\//i.test(s.url)),
     featured: Boolean(p.featured)
   };
 }

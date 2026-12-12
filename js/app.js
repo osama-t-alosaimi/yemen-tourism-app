@@ -265,7 +265,7 @@ function galleryPageHtml(place) {
   }
   const slides = images.map((src, i) =>
     '<div class="detail-slide">' +
-      '<img src="' + escapeHtml(imageAtWidth(src, 1200)) + '" alt="' +
+      '<img src="' + escapeHtml(imageAtWidth(src, 1600)) + '" alt="' +
         escapeHtml(place.name) + " — صورة " + (i + 1) + '" ' +
         (i === 0 ? 'fetchpriority="high"' : 'loading="lazy"') +
         ' decoding="async" onerror="this.remove()">' +
@@ -307,6 +307,22 @@ function creditsHtml(place) {
     ? '<p class="image-source">مصدر الصورة: <a href="' + escapeHtml(place.imageSource) +
       '" target="_blank" rel="noopener">Wikimedia Commons</a></p>'
     : '<p class="image-source">مصدر الصور: ' + escapeHtml(place.imageSource) + "</p>";
+}
+
+function socialLinksHtml(place) {
+  const links = (place.socialLinks || []).filter((s) => /^https:\/\//i.test(s.url || ""));
+  if (!links.length) return "";
+  const cards = links.map((s) =>
+    '<a class="social-card" href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener">' +
+      '<span class="social-platform">' + escapeHtml(s.platform || "منشور") + "</span>" +
+      '<span class="social-title">' + escapeHtml(s.title || place.name) + "</span>" +
+      (s.author ? '<span class="social-author">بقلم ' + escapeHtml(s.author) + "</span>" : "") +
+    "</a>").join("");
+  return '<section class="detail-section social-section"><h3>' +
+    '<span class="detail-section-icon">' + SECTION_ICONS.sources + "</span>" +
+    "شاهدها على إنستغرام وفيسبوك</h3>" +
+    '<p class="social-note">منشورات حقيقية من مصورين وزوار، تفتح في حسابات أصحابها الأصلية.</p>' +
+    '<div class="social-cards">' + cards + "</div></section>";
 }
 
 let detailOpen = false;
@@ -361,6 +377,7 @@ function openDetails(place) {
         '<button class="btn ghost" id="detailFav">' + (fav ? "♥ في المفضلة — اكتب تعليقك" : "♡ أضف للمفضلة وعلّق") + "</button>" +
       "</div>" +
       rich +
+      (isHotel ? "" : socialLinksHtml(place)) +
       /* Visitor comments belong to landmarks (as requested); hotel pages
          keep their booking/contact layout unchanged. */
       (isHotel ? "" : '<div id="commentsMount"></div>') +

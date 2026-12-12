@@ -431,6 +431,9 @@ els.form.addEventListener("submit", (event) => {
     imageCredits: editingId
       ? ((places.find((p) => p.id === editingId) || {}).imageCredits || [])
       : [],
+    socialLinks: editingId
+      ? ((places.find((p) => p.id === editingId) || {}).socialLinks || [])
+      : [],
     image: mergedImages.image,
     images: mergedImages.images,
     imageSource: els.f.imageSource.value,

@@ -718,6 +718,19 @@ body.detail-open { overflow: hidden; }
 .image-credits { margin-top: 22px; font-size: .88rem; color: #6b5636; }
 .image-credits h4 { margin: 0 0 8px; color: #5a3a1a; }
 
+/* Social posts about the landmark: link cards to the original post */
+.social-note { font-size: .92rem; color: #6b5636; margin-bottom: 12px !important; }
+.social-cards { display: grid; gap: 10px; }
+.social-card {
+  display: grid; gap: 2px; text-decoration: none; background: #fffdf7;
+  border: 1px solid #eadfc6; border-radius: 14px; padding: 12px 14px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.social-card:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(61,39,24,.10); }
+.social-platform { font-size: .78rem; font-weight: 800; color: #a5761a; }
+.social-title { font-weight: 700; color: #3d2718; line-height: 1.6; }
+.social-author { font-size: .86rem; color: #6b5636; }
+
 /* Visitor comments (landmark detail pages) */
 .comments-note { color: #6b5636; }
 .comment-form { margin-bottom: 16px; }
