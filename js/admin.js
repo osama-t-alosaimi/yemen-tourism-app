@@ -58,8 +58,12 @@ function renderStats() {
 
 function thumbHtml(place) {
   const letter = escapeHtml((place.name || "ي").trim().charAt(0) || "ي");
+  /* Small 160px thumbnail for the 58px list thumb: the stored 900px images
+     totalled ~4.4 MiB for 21 items and were the main reason the panel felt
+     slow to open. The original URL in the data is untouched. */
   const img = place.image
-    ? '<img src="' + escapeHtml(place.image) + '" alt="" loading="lazy" onerror="this.remove()">'
+    ? '<img src="' + escapeHtml(imageAtWidth(place.image, 160)) +
+      '" alt="" width="58" height="58" loading="lazy" decoding="async" fetchpriority="low" onerror="this.remove()">'
     : "";
   return '<div class="admin-thumb">' + letter + img + "</div>";
 }

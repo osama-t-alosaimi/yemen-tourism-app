@@ -1,0 +1,123 @@
+/* Yemen Tourism App — service worker.
+   Makes the site installable on Android (PWA) and fast/offline-capable.
+   Update strategy: pages and data/places.json are network-first (fresh
+   content wins whenever online, cache is only an offline fallback), static
+   assets are stale-while-revalidate, and Wikimedia images are cache-first.
+   Bump CACHE_VERSION when the shell changes; old caches are deleted on
+   activate so users are never stuck on an old version. */
+
+const CACHE_VERSION = "v1";
+const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
+const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
+
+const APP_SHELL = [
+  "./",
+  "index.html",
+  "admin.html",
+  "css/style.css",
+  "js/data-store.js",
+  "js/app.js",
+  "js/admin.js",
+  "js/pwa.js",
+  "manifest.webmanifest",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/icon-maskable-512.png",
+  "icons/apple-touch-icon.png",
+  "data/places.json"
+];
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches.open(SHELL_CACHE)
+      .then((cache) => cache.addAll(APP_SHELL))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(
+        keys
+          .filter((key) => key !== SHELL_CACHE && key !== IMAGE_CACHE)
+          .map((key) => caches.delete(key))
+      ))
+      .then(() => self.clients.claim())
+  );
+});
+
+function isDataRequest(url) {
+  return url.pathname.endsWith("/data/places.json");
+}
+
+function isPageRequest(request, url) {
+  return request.mode === "navigate" ||
+    url.pathname.endsWith(".html") ||
+    url.pathname.endsWith("/");
+}
+
+/* Network-first: fresh pages/data when online, cached copy when offline. */
+async function networkFirst(request) {
+  const cache = await caches.open(SHELL_CACHE);
+  try {
+    const response = await fetch(request, { cache: "no-cache" });
+    if (response && response.ok) cache.put(request, response.clone());
+    return response;
+  } catch (err) {
+    const cached = await cache.match(request, { ignoreSearch: true });
+    if (cached) return cached;
+    if (request.mode === "navigate") {
+      const fallback = await cache.match("index.html");
+      if (fallback) return fallback;
+    }
+    throw err;
+  }
+}
+
+/* Stale-while-revalidate for same-origin CSS/JS/icons/manifest. */
+async function staleWhileRevalidate(request) {
+  const cache = await caches.open(SHELL_CACHE);
+  const cached = await cache.match(request);
+  const network = fetch(request)
+    .then((response) => {
+      if (response && response.ok) cache.put(request, response.clone());
+      return response;
+    })
+    .catch(() => cached);
+  return cached || network;
+}
+
+/* Cache-first for Wikimedia landmark photos (they rarely change). */
+async function imageCacheFirst(request) {
+  const cache = await caches.open(IMAGE_CACHE);
+  const cached = await cache.match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (response && (response.ok || response.type === "opaque")) {
+    cache.put(request, response.clone());
+  }
+  return response;
+}
+
+self.addEventListener("fetch", (event) => {
+  const request = event.request;
+  if (request.method !== "GET") return;
+
+  const url = new URL(request.url);
+  const sameOrigin = url.origin === self.location.origin;
+
+  if (!sameOrigin) {
+    if (request.destination === "image" ||
+        /(^|\.)wikimedia\.org$/.test(url.hostname)) {
+      event.respondWith(imageCacheFirst(request));
+    }
+    return;
+  }
+
+  if (isPageRequest(request, url) || isDataRequest(url)) {
+    event.respondWith(networkFirst(request));
+  } else {
+    event.respondWith(staleWhileRevalidate(request));
+  }
+});

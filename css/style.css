@@ -64,6 +64,9 @@ a { color: var(--brown); }
 }
 .admin-link:hover { background: rgba(255, 248, 234, 0.14); }
 
+.topbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.install-hint { margin-top: 14px !important; font-size: 0.88rem; color: #e8d5a8 !important; }
+
 .hero h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1.35; }
 .hero p { margin: 0; color: #f3e7cf; max-width: 620px; }
 
@@ -309,6 +312,10 @@ dialog.details::backdrop { background: rgba(43, 33, 24, 0.55); }
   display: flex; align-items: center; gap: 13px;
   border: 1px solid var(--line); border-radius: 14px;
   padding: 10px 13px; background: #fff;
+  /* Skip rendering off-screen rows until scrolled near: the panel list
+     opens instantly even with many items and thumbnails. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 82px;
 }
 .admin-thumb {
   width: 58px; height: 58px; border-radius: 12px; flex: 0 0 auto;

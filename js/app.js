@@ -94,11 +94,14 @@ function filteredPlaces() {
     .map((entry) => entry.p);
 }
 
-function mediaHtml(place, cssClass) {
+function mediaHtml(place, cssClass, width) {
   const letter = escapeHtml((place.name || "ي").trim().charAt(0) || "ي");
+  /* Cards load a 480px-wide thumb (~1.5 MiB for all 21 images instead of
+     ~4.4 MiB at 900px); the details dialog keeps the full stored image. */
   const img = place.image
-    ? '<img src="' + escapeHtml(place.image) + '" alt="' + escapeHtml(place.name) +
-      '" loading="lazy" onerror="this.remove()">'
+    ? '<img src="' + escapeHtml(imageAtWidth(place.image, width || 480)) +
+      '" alt="' + escapeHtml(place.name) +
+      '" loading="lazy" decoding="async" onerror="this.remove()">'
     : "";
   const hotelClass = place.type === "hotel" ? " hotel-media" : "";
   return '<div class="' + cssClass + hotelClass + '">' +
@@ -208,7 +211,7 @@ function openDetails(place) {
 
   els.dialog.innerHTML =
     '<div style="position:relative">' +
-      mediaHtml(place, "details-media") +
+      mediaHtml(place, "details-media", 900) +
       '<button class="close-btn" id="closeDialog" aria-label="إغلاق">✕</button>' +
     "</div>" +
     '<div class="details-body">' +

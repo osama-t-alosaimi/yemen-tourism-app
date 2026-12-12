@@ -69,8 +69,29 @@ function clearLocalPlaces() {
   localStorage.removeItem(PLACES_KEY);
 }
 
+/* Return a smaller Wikimedia thumbnail for list/card display without
+   changing the stored image URL. Wikimedia rounds widths up to standard
+   buckets, so width=160 serves a ~250px thumb and width=480 a ~500px one.
+   Non-Wikimedia URLs are returned unchanged. */
+function imageAtWidth(url, width) {
+  const src = String(url || "").trim();
+  if (!src || !width) return src;
+  if (/commons\.wikimedia\.org\/wiki\/Special:FilePath\//i.test(src)) {
+    if (/[?&]width=\d+/i.test(src)) {
+      return src.replace(/([?&]width=)\d+/i, "$1" + width);
+    }
+    return src + (src.includes("?") ? "&" : "?") + "width=" + width;
+  }
+  if (/upload\.wikimedia\.org\/.*\/thumb\/.*\/\d+px-/i.test(src)) {
+    return src.replace(/\/\d+px-([^/]+)$/i, "/" + width + "px-$1");
+  }
+  return src;
+}
+
 async function fetchSeedPlaces() {
-  const res = await fetch("data/places.json", { cache: "no-cache" });
+  /* Default HTTP caching; the service worker revalidates data network-first
+     when online, so this stays fresh without blocking on the network. */
+  const res = await fetch("data/places.json");
   if (!res.ok) throw new Error("places.json HTTP " + res.status);
   const data = await res.json();
   const places = extractPlaces(data);
