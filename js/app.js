@@ -7,6 +7,8 @@ const PRIORITY_CITIES = ["صنعاء", "إب"];
 
 const state = {
   places: [],
+  /* Clear top-level split: landmarks and hotels are separate tabs. */
+  section: "places",
   category: "الكل",
   city: ALL_CITIES,
   query: "",
@@ -14,6 +16,10 @@ const state = {
 };
 
 const els = {
+  placesTab: document.getElementById("placesTab"),
+  hotelsTab: document.getElementById("hotelsTab"),
+  placesTabCount: document.getElementById("placesTabCount"),
+  hotelsTabCount: document.getElementById("hotelsTabCount"),
   cityChips: document.getElementById("cityChips"),
   chips: document.getElementById("chips"),
   search: document.getElementById("searchInput"),
@@ -57,9 +63,13 @@ function matchesQuery(place) {
 /* Cities present in the data: Sanaa and Ibb first (when present),
    then every other city in order of first appearance. Cities added
    later from the admin panel therefore appear in the filter by themselves. */
+function sectionType() {
+  return state.section === "hotels" ? "hotel" : "place";
+}
+
 function cityList() {
   const seen = [];
-  state.places.forEach((p) => {
+  state.places.filter((p) => p.type === sectionType()).forEach((p) => {
     const city = (p.city || "").trim();
     if (city && !seen.includes(city)) seen.push(city);
   });
@@ -75,12 +85,12 @@ function cityRank(city) {
 
 function filteredPlaces() {
   const results = state.places.filter((p) => {
+    if (p.type !== sectionType()) return false;
     if (!matchesQuery(p)) return false;
     if (state.city !== ALL_CITIES && (p.city || "").trim() !== state.city) return false;
     if (state.category === "الكل") return true;
     if (state.category === "المفضلة") return isFavorite(p.id);
-    if (state.category === "فنادق") return p.type === "hotel";
-    return p.type === "place" && p.category === state.category;
+    return p.category === state.category;
   });
   /* Default order: Sanaa first, then Ibb, then the rest of Yemen;
      featured items lead within each city group, data order otherwise. */
@@ -150,46 +160,79 @@ function renderCityChips() {
   ).join("");
 }
 
+function sectionCategories() {
+  /* Hotel tab: landmark categories do not apply, only all/favorites. */
+  return state.section === "hotels"
+    ? ["الكل", "المفضلة"]
+    : CATEGORIES.filter((cat) => cat !== "فنادق");
+}
+
 function renderChips() {
-  els.chips.innerHTML = CATEGORIES.map((cat) =>
+  if (!sectionCategories().includes(state.category)) state.category = "الكل";
+  els.chips.innerHTML = sectionCategories().map((cat) =>
     '<button class="chip' + (cat === state.category ? " active" : "") +
     '" data-cat="' + escapeHtml(cat) + '">' + escapeHtml(cat) + "</button>"
   ).join("");
 }
 
+function renderTabs() {
+  const totalPlaces = state.places.filter((p) => p.type === "place").length;
+  const totalHotels = state.places.filter((p) => p.type === "hotel").length;
+  els.placesTabCount.textContent = totalPlaces ? totalPlaces + " معلم" : "";
+  els.hotelsTabCount.textContent = totalHotels ? totalHotels + " فندق" : "";
+  [els.placesTab, els.hotelsTab].forEach((tab) => {
+    const active = tab.dataset.section === state.section;
+    tab.classList.toggle("active", active);
+    tab.setAttribute("aria-selected", String(active));
+  });
+  els.search.placeholder = state.section === "hotels"
+    ? "ابحث عن فندق أو مدينة…"
+    : "ابحث عن معلم أو مدينة…";
+}
+
 function render() {
+  renderTabs();
   renderCityChips();
   renderChips();
   const results = filteredPlaces();
-  const places = results.filter((p) => p.type === "place");
-  const hotels = results.filter((p) => p.type === "hotel");
-
-  const showPlaces = state.category !== "فنادق";
-  const showHotels = state.category === "الكل" || state.category === "فنادق" ||
-    state.category === "المفضلة" || Boolean(state.query);
+  const showPlaces = state.section === "places";
+  const showHotels = state.section === "hotels";
 
   els.placesSection.classList.toggle("hidden", !showPlaces);
   els.hotelsSection.classList.toggle("hidden", !showHotels);
 
-  els.placesTitle.textContent =
-    state.category === "المفضلة" ? "المفضلة" :
-    state.category !== "الكل" ? state.category :
-    state.city !== ALL_CITIES ? "معالم " + state.city :
-    "المعالم والأماكن السياحية";
+  if (showPlaces) {
+    els.placesTitle.textContent =
+      state.category === "المفضلة" ? "معالمي المفضلة" :
+      state.category !== "الكل" ? state.category :
+      state.city !== ALL_CITIES ? "معالم " + state.city :
+      "المعالم السياحية";
+    els.placesGrid.innerHTML = results.map(cardHtml).join("");
+    els.placesCount.textContent = results.length ? results.length + " معلم" : "";
+    els.placesEmpty.textContent = state.category === "المفضلة" && !state.query
+      ? "لا توجد معالم في المفضلة بعد. اضغط القلب على أي معلم لإضافته."
+      : "لا توجد معالم مطابقة. جرّب كلمة بحث أخرى أو غيّر المدينة أو التصنيف.";
+    els.placesEmpty.classList.toggle("hidden", results.length > 0);
+  } else {
+    els.hotelsGrid.innerHTML = results.map(cardHtml).join("");
+    els.hotelsCount.textContent = results.length ? results.length + " فندق" : "";
+    const anyHotels = state.places.some((p) => p.type === "hotel");
+    els.hotelsEmpty.textContent = !anyHotels
+      ? "لا توجد فنادق مضافة بعد، وستظهر هنا عند توفرها."
+      : state.category === "المفضلة" && !state.query
+        ? "لا توجد فنادق في المفضلة بعد. اضغط القلب على أي فندق لإضافته."
+        : "لا توجد فنادق مطابقة لبحثك أو للمدينة المختارة حالياً.";
+    els.hotelsEmpty.classList.toggle("hidden", results.length > 0);
+  }
+}
 
-  els.placesGrid.innerHTML = places.map(cardHtml).join("");
-  els.placesCount.textContent = places.length ? places.length + " مكان" : "";
-  els.placesEmpty.textContent =
-    "لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى أو غيّر المدينة أو التصنيف.";
-  els.placesEmpty.classList.toggle("hidden", places.length > 0 || !showPlaces);
-
-  els.hotelsGrid.innerHTML = hotels.map(cardHtml).join("");
-  els.hotelsCount.textContent = hotels.length ? hotels.length + " فندق" : "";
-  const anyHotels = state.places.some((p) => p.type === "hotel");
-  els.hotelsEmpty.textContent = anyHotels
-    ? "لا توجد فنادق مطابقة لبحثك أو للمدينة المختارة حالياً."
-    : "لا توجد فنادق مضافة بعد، وستظهر هنا عند توفرها.";
-  els.hotelsEmpty.classList.toggle("hidden", hotels.length > 0 || !showHotels);
+function switchSection(section) {
+  if (state.section === section) return;
+  state.section = section;
+  state.category = "الكل";
+  /* Keep the city only if it exists in the newly selected section. */
+  if (!cityList().includes(state.city)) state.city = ALL_CITIES;
+  render();
 }
 
 /* Thumbnail strip under the large details photo. Only rendered when a
@@ -278,6 +321,10 @@ function openDetails(place, selectedIndex) {
   }
 }
 
+[els.placesTab, els.hotelsTab].forEach((tab) => {
+  tab.addEventListener("click", () => switchSection(tab.dataset.section));
+});
+
 els.cityChips.addEventListener("click", (event) => {
   const btn = event.target.closest("[data-city]");
   if (!btn) return;
@@ -336,6 +383,7 @@ els.dialog.addEventListener("click", (event) => {
       "تعذر تحميل البيانات. إذا فتحت الملف مباشرة من جهازك، شغّل خادماً محلياً بسيطاً كما هو موضح في ملف README.";
     els.placesEmpty.classList.remove("hidden");
     els.hotelsSection.classList.add("hidden");
+    renderTabs();
     renderCityChips();
     renderChips();
     return;

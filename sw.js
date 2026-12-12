@@ -6,7 +6,7 @@
    Bump CACHE_VERSION when the shell changes; old caches are deleted on
    activate so users are never stuck on an old version. */
 
-const CACHE_VERSION = "v4";
+const CACHE_VERSION = "v5";
 const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
 const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
 
@@ -22,6 +22,7 @@ const APP_SHELL = [
   "js/auth.js",
   "js/pwa.js",
   "manifest.webmanifest",
+  "admin.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",

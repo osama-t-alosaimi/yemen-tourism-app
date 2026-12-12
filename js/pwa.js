@@ -44,7 +44,11 @@
 
   if (installBtn) {
     installBtn.addEventListener("click", async () => {
-      if (!deferredPrompt) return;
+      if (!deferredPrompt) {
+        /* No native prompt (yet): show the manual Chrome-menu guidance. */
+        if (installHint) installHint.classList.remove("hidden");
+        return;
+      }
       deferredPrompt.prompt();
       try {
         const choice = await deferredPrompt.userChoice;

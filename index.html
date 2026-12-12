@@ -40,13 +40,25 @@
       <p>نبدأ بصنعاء وإب: من بيوت صنعاء القديمة البرجية وأسواقها إلى خضرة إب وشلالاتها ومدينة جبلة التاريخية — دليلك للمعالم الأثرية والطبيعية والمدن التاريخية في اليمن، مع قسم للفنادق.</p>
       <div class="search-box">
         <span class="icon" aria-hidden="true">🔍</span>
-        <input id="searchInput" type="search" placeholder="ابحث عن معلم، مدينة، أو فندق…" aria-label="بحث">
+        <input id="searchInput" type="search" placeholder="ابحث عن معلم أو مدينة…" aria-label="بحث">
       </div>
       <p class="install-hint" id="installHint">📲 لتثبيته كتطبيق على أندرويد: افتح قائمة Chrome (⋮) ثم «تثبيت التطبيق» أو «الإضافة إلى الشاشة الرئيسية».</p>
     </div>
   </header>
 
   <main class="wrap">
+    <div class="section-tabs" role="tablist" aria-label="أقسام التطبيق">
+      <button class="section-tab active" id="placesTab" type="button" role="tab" aria-selected="true" data-section="places">
+        <span class="section-tab-icon" aria-hidden="true">🏛️</span>
+        <span class="section-tab-label">المعالم السياحية</span>
+        <span class="section-tab-count" id="placesTabCount"></span>
+      </button>
+      <button class="section-tab" id="hotelsTab" type="button" role="tab" aria-selected="false" data-section="hotels">
+        <span class="section-tab-icon" aria-hidden="true">🏨</span>
+        <span class="section-tab-label">الفنادق</span>
+        <span class="section-tab-count" id="hotelsTabCount"></span>
+      </button>
+    </div>
     <nav class="chips" id="cityChips" aria-label="فلتر المدن"></nav>
     <nav class="chips category-chips" id="chips" aria-label="التصنيفات"></nav>
 
@@ -59,7 +71,7 @@
       <div class="empty hidden" id="placesEmpty">لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى أو غيّر التصنيف.</div>
     </section>
 
-    <section class="section" id="hotelsSection">
+    <section class="section hidden" id="hotelsSection">
       <div class="section-head">
         <h2>الفنادق</h2>
         <span class="count" id="hotelsCount"></span>

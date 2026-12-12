@@ -599,3 +599,41 @@ dialog.auth-dialog::backdrop { background: rgba(43, 33, 24, 0.55); }
 .auth-status { min-height: 1.7em; margin: 14px 0 0; font-size: 0.94rem; font-weight: 700; text-align: center; }
 .auth-status.error { color: var(--danger); }
 .auth-status.ok { color: var(--green); }
+
+/* ---------- Landmarks / hotels section tabs ---------- */
+.section-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 22px 0 6px;
+}
+.section-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 16px 10px 13px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color .15s, background .15s, color .15s, box-shadow .15s;
+}
+.section-tab-icon { font-size: 1.7rem; line-height: 1.2; }
+.section-tab-label { font-size: 1.15rem; font-weight: 800; }
+.section-tab-count { font-size: .85rem; min-height: 1.4em; }
+.section-tab:hover { border-color: var(--gold); }
+.section-tab.active {
+  background: var(--brown-dark);
+  border-color: var(--gold);
+  color: #fff8ea;
+  box-shadow: var(--shadow);
+}
+.section-tab.active .section-tab-count { color: var(--gold-light); }
+.section-tab:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (min-width: 640px) {
+  .section-tab { flex-direction: row; justify-content: center; gap: 10px; padding: 18px 14px; }
+  .section-tab-label { font-size: 1.3rem; }
+}
