@@ -1,0 +1,283 @@
+/* Yemen Tourism App — visitor features: Arabic text-to-speech,
+   legitimate video embeds/links, and smart Wikipedia search for a
+   landmark that is not in the app yet. No audio/video files are
+   downloaded or copied; speech uses the device voice and videos stay
+   on their original platforms. */
+(function () {
+  "use strict";
+
+  function esc(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  /* ---------- Arabic text-to-speech ---------- */
+  let speaking = false;
+  let paused = false;
+
+  function arabicVoice() {
+    if (!("speechSynthesis" in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    return voices.find((v) => /^ar([-_]|$)/i.test(v.lang || "")) || null;
+  }
+
+  function stopSpeech() {
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    speaking = false;
+    paused = false;
+    updateSpeechButton();
+  }
+
+  function updateSpeechButton() {
+    const btn = document.getElementById("speechBtn");
+    if (!btn) return;
+    btn.textContent = !speaking ? "🔊 استمع للوصف"
+      : paused ? "▶️ استئناف القراءة" : "⏸️ إيقاف مؤقت";
+    const stop = document.getElementById("speechStopBtn");
+    if (stop) stop.classList.toggle("hidden", !speaking);
+  }
+
+  function speechText(place) {
+    const parts = [place.name, place.description];
+    if (place.founded) parts.push("متى بُني؟ " + place.founded);
+    if (place.history) parts.push("قصته عبر التاريخ. " + place.history);
+    if (place.architecture) parts.push(place.architecture);
+    if (place.significance) parts.push("أهميته التراثية. " + place.significance);
+    if (place.facts && place.facts.length) {
+      parts.push("حقائق سريعة. " + place.facts.join(". "));
+    }
+    return parts.filter(Boolean).join("\n");
+  }
+
+  /* Split into sentence-sized chunks: long single utterances stall on
+     some Android voices. */
+  function chunkText(text, max) {
+    const sentences = String(text).split(/(?<=[.!؟\n])\s+/).filter(Boolean);
+    const chunks = [];
+    let current = "";
+    sentences.forEach((s) => {
+      if ((current + " " + s).length > (max || 220) && current) {
+        chunks.push(current.trim());
+        current = s;
+      } else {
+        current = current ? current + " " + s : s;
+      }
+    });
+    if (current.trim()) chunks.push(current.trim());
+    return chunks;
+  }
+
+  function toggleSpeech(place) {
+    const note = document.getElementById("speechNote");
+    if (!("speechSynthesis" in window)) {
+      if (note) note.textContent = "جهازك لا يدعم القراءة الصوتية في المتصفح.";
+      return;
+    }
+    if (speaking && !paused) {
+      window.speechSynthesis.pause();
+      paused = true;
+      updateSpeechButton();
+      return;
+    }
+    if (speaking && paused) {
+      window.speechSynthesis.resume();
+      paused = false;
+      updateSpeechButton();
+      return;
+    }
+    const voice = arabicVoice();
+    if (!voice) {
+      if (note) {
+        note.textContent = "لا يوجد صوت عربي مثبت على هذا الجهاز، فتعذرت القراءة. " +
+          "يمكنك تثبيت صوت عربي من إعدادات تحويل النص إلى كلام في الجهاز ثم المحاولة مجدداً.";
+      }
+      /* Voices often load asynchronously; retry once they arrive. */
+      window.speechSynthesis.onvoiceschanged = () => {
+        window.speechSynthesis.onvoiceschanged = null;
+        if (arabicVoice() && note) note.textContent = "صار الصوت العربي جاهزاً، اضغط «استمع للوصف».";
+      };
+      return;
+    }
+    if (note) note.textContent = "";
+    window.speechSynthesis.cancel();
+    const chunks = chunkText(speechText(place));
+    speaking = true;
+    paused = false;
+    chunks.forEach((chunk, i) => {
+      const utter = new SpeechSynthesisUtterance(chunk);
+      utter.voice = voice;
+      utter.lang = voice.lang || "ar";
+      utter.rate = 0.95;
+      if (i === chunks.length - 1) {
+        utter.onend = () => { speaking = false; paused = false; updateSpeechButton(); };
+      }
+      utter.onerror = () => { speaking = false; paused = false; updateSpeechButton(); };
+      window.speechSynthesis.speak(utter);
+    });
+    updateSpeechButton();
+  }
+
+  function speechHtml() {
+    return '<div class="speech-row">' +
+      '<button type="button" class="btn gold" id="speechBtn">🔊 استمع للوصف</button>' +
+      '<button type="button" class="btn ghost hidden" id="speechStopBtn">⏹️ إيقاف</button>' +
+      '<p class="speech-note" id="speechNote" aria-live="polite"></p></div>';
+  }
+
+  function mountSpeech(place) {
+    const btn = document.getElementById("speechBtn");
+    if (!btn) return;
+    btn.addEventListener("click", () => toggleSpeech(place));
+    const stop = document.getElementById("speechStopBtn");
+    if (stop) stop.addEventListener("click", stopSpeech);
+    /* Warm up the voice list so the Arabic check is accurate. */
+    if ("speechSynthesis" in window) window.speechSynthesis.getVoices();
+  }
+
+  /* ---------- Videos (legitimate embeds/links only) ---------- */
+  function youtubeId(url) {
+    const m = String(url || "").match(
+      /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/i);
+    return m ? m[1] : null;
+  }
+
+  function videosHtml(place) {
+    const videos = (place.videos || []).filter((v) => /^https:\/\//i.test(v.url || ""));
+    if (!videos.length) return "";
+    const items = videos.map((v) => {
+      const id = youtubeId(v.url);
+      const title = esc(v.title || place.name);
+      const source = v.source ? '<span class="video-source">' + esc(v.source) + "</span>" : "";
+      if (id) {
+        return '<figure class="video-item"><div class="video-frame">' +
+          '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(id) +
+          '" title="' + title + '" loading="lazy" allowfullscreen ' +
+          'referrerpolicy="strict-origin-when-cross-origin" ' +
+          'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>' +
+          "</div><figcaption>" + title + source + "</figcaption></figure>";
+      }
+      return '<a class="social-card" href="' + esc(v.url) + '" target="_blank" rel="noopener">' +
+        '<span class="social-platform">🎬 فيديو</span>' +
+        '<span class="social-title">' + title + "</span>" + source + "</a>";
+    }).join("");
+    return '<section class="detail-section videos-section"><h3>🎬 فيديوهات عن المكان</h3>' +
+      '<p class="social-note">فيديوهات من منصاتها الأصلية، تُعرض دون نسخها.</p>' +
+      '<div class="videos-list">' + items + "</div></section>";
+  }
+
+  /* ---------- Smart search: landmark not in the app yet ---------- */
+  /* Arabic Wikipedia public API (CORS-enabled): search, then summary
+     with thumbnail. On failure we say so plainly and invent nothing. */
+  async function wikiSearch(query) {
+    const searchUrl = "https://ar.wikipedia.org/w/api.php?action=query&list=search" +
+      "&srsearch=" + encodeURIComponent(query + " اليمن") +
+      "&srlimit=5&format=json&origin=*";
+    const res = await fetch(searchUrl);
+    if (!res.ok) throw new Error("wiki search HTTP " + res.status);
+    const data = await res.json();
+    const hits = (data.query && data.query.search) || [];
+    if (!hits.length) return null;
+    const title = hits[0].title;
+    const sumRes = await fetch(
+      "https://ar.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title));
+    if (!sumRes.ok) throw new Error("wiki summary HTTP " + sumRes.status);
+    const sum = await sumRes.json();
+    return {
+      title: sum.title || title,
+      extract: sum.extract || "",
+      image: (sum.thumbnail && sum.thumbnail.source) ||
+        (sum.originalimage && sum.originalimage.source) || "",
+      pageUrl: (sum.content_urls && sum.content_urls.desktop &&
+        sum.content_urls.desktop.page) ||
+        "https://ar.wikipedia.org/wiki/" + encodeURIComponent(title),
+      lat: sum.coordinates ? sum.coordinates.lat : null,
+      lng: sum.coordinates ? sum.coordinates.lon : null
+    };
+  }
+
+  function externalSearchLinks(query) {
+    const q = encodeURIComponent(query + " اليمن");
+    return '<div class="smart-links">' +
+      '<a class="source-badge" target="_blank" rel="noopener" href="https://www.google.com/search?q=' + q + '">🔎 بحث الويب</a>' +
+      '<a class="source-badge" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' + q + '">🎬 يوتيوب</a>' +
+      '<a class="source-badge" target="_blank" rel="noopener" href="https://www.instagram.com/explore/search/keyword/?q=' + q + '">📷 إنستغرام</a>' +
+      "</div>";
+  }
+
+  /* mount: element, query: search text, onAdd(place): persist locally */
+  function mountSmartSearch(mount, query, onAdd) {
+    if (!mount) return;
+    mount.innerHTML =
+      '<div class="smart-search">' +
+      "<h3>لم تجد «" + esc(query) + "» في التطبيق بعد؟</h3>" +
+      "<p>ابحث عنه الآن مباشرة، وإذا وجدته أضفه إلى معالمك على هذا الجهاز.</p>" +
+      '<button type="button" class="btn gold" id="smartSearchBtn">🔎 ابحث عنه الآن</button>' +
+      '<div id="smartSearchResult" aria-live="polite"></div></div>';
+    const btn = mount.querySelector("#smartSearchBtn");
+    const result = mount.querySelector("#smartSearchResult");
+    btn.addEventListener("click", async () => {
+      btn.disabled = true;
+      result.innerHTML = '<p class="smart-status">جارٍ البحث في ويكيبيديا العربية…</p>';
+      try {
+        const hit = await wikiSearch(query);
+        if (!hit) {
+          result.innerHTML = '<p class="smart-status">لم نجد نتيجة مطابقة في ويكيبيديا العربية. ' +
+            "جرّب صياغة أخرى، أو ابحث في:</p>" + externalSearchLinks(query);
+          return;
+        }
+        result.innerHTML =
+          '<article class="smart-card">' +
+          (hit.image ? '<img class="smart-img" src="' + esc(hit.image) +
+            '" alt="' + esc(hit.title) + '" loading="lazy" onerror="this.remove()">' : "") +
+          "<h4>" + esc(hit.title) + "</h4>" +
+          "<p>" + esc(hit.extract) + "</p>" +
+          '<p class="smart-source">المصدر: <a href="' + esc(hit.pageUrl) +
+          '" target="_blank" rel="noopener">ويكيبيديا العربية</a></p>' +
+          externalSearchLinks(query) +
+          '<button type="button" class="btn gold" id="smartAddBtn">➕ أضفه لمعالمي</button>' +
+          '<p class="smart-note">الإضافة تحفظه في جهازك أنت فقط ويظهر عندك في التطبيق. ' +
+          "نشره لجميع الزوار يكون عبر لوحة المسؤول وتحديث بيانات التطبيق.</p></article>";
+        const addBtn = result.querySelector("#smartAddBtn");
+        addBtn.addEventListener("click", () => {
+          const place = {
+            id: "wiki-" + hit.title.replace(/\s+/g, "-"),
+            type: "place",
+            category: "معالم أثرية",
+            name: hit.title,
+            city: "أضفته أنت",
+            shortDescription: hit.extract.slice(0, 140),
+            description: hit.extract,
+            image: hit.image,
+            images: hit.image ? [hit.image] : [],
+            imageSource: hit.pageUrl,
+            imageCredits: hit.image ? [{
+              url: hit.image, title: hit.title, author: "ويكيبيديا العربية",
+              license: "", pageUrl: hit.pageUrl
+            }] : [],
+            lat: hit.lat, lng: hit.lng,
+            mapUrl: "", contact: "", featured: false,
+            founded: "", history: "", architecture: "", significance: "",
+            facts: [], videos: [], socialLinks: [],
+            sources: [{ title: "ويكيبيديا العربية – " + hit.title, url: hit.pageUrl }]
+          };
+          const added = onAdd(place);
+          addBtn.disabled = true;
+          addBtn.textContent = added ? "✓ أُضيف إلى معالمك على هذا الجهاز"
+            : "هذا المعلم موجود عندك أصلاً";
+        });
+      } catch (err) {
+        result.innerHTML = '<p class="smart-status">تعذر الجلب الآن (اتصال أو خدمة). ' +
+          "لم نعرض أي نتيجة غير مؤكدة. يمكنك البحث في:</p>" + externalSearchLinks(query);
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
+
+  window.YemenFeatures = {
+    speechHtml, mountSpeech, stopSpeech, videosHtml, mountSmartSearch,
+    /* exposed for tests */
+    _chunkText: chunkText, _youtubeId: youtubeId
+  };
+})();

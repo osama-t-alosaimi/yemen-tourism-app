@@ -10,7 +10,7 @@
 const PLACES_KEY = "yemenTourism.places.v1";
 const FAVORITES_KEY = "yemenTourism.favorites.v1";
 
-const CATEGORIES = ["الكل", "معالم أثرية", "طبيعة", "مدن تاريخية", "فنادق", "المفضلة"];
+const CATEGORIES = ["الكل", "معالم أثرية", "مدن تاريخية", "طبيعة", "سواحل وشواطئ", "منتزهات وحدائق", "فنادق", "المفضلة"];
 
 function normalizePlace(raw, index) {
   const p = raw && typeof raw === "object" ? raw : {};
@@ -95,6 +95,15 @@ function normalizePlace(raw, index) {
         title: String((s && s.title) || "").trim()
       }))
       .filter((s) => /^https:\/\//i.test(s.url)),
+    /* Legitimate video embeds/links only (YouTube embed or platform
+       link); videos are never downloaded or copied into the app. */
+    videos: (Array.isArray(p.videos) ? p.videos : [])
+      .map((v) => ({
+        title: String((v && v.title) || "").trim(),
+        url: String((v && v.url) || "").trim(),
+        source: String((v && v.source) || "").trim()
+      }))
+      .filter((v) => /^https:\/\//i.test(v.url)),
     featured: Boolean(p.featured)
   };
 }

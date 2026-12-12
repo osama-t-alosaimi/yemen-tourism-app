@@ -219,6 +219,26 @@ function render() {
       ? "لا توجد معالم في المفضلة بعد. اضغط القلب على أي معلم لإضافته."
       : "لا توجد معالم مطابقة. جرّب كلمة بحث أخرى أو غيّر المدينة أو التصنيف.";
     els.placesEmpty.classList.toggle("hidden", results.length > 0);
+    /* Smart search: a searched landmark missing from the app can be
+       fetched live from Arabic Wikipedia and saved on this device. */
+    const smartMount = document.getElementById("smartSearchMount");
+    if (smartMount) {
+      if (!results.length && state.query && window.YemenFeatures) {
+        if (smartMount.dataset.query !== state.query) {
+          smartMount.dataset.query = state.query;
+          window.YemenFeatures.mountSmartSearch(smartMount, state.query, (place) => {
+            if (state.places.some((p) => p.id === place.id)) return false;
+            state.places = state.places.concat([normalizePlace(place, state.places.length)]);
+            try { saveLocalPlaces(state.places); } catch (e) { /* quota: keep in-memory */ }
+            render();
+            return true;
+          });
+        }
+      } else {
+        smartMount.innerHTML = "";
+        delete smartMount.dataset.query;
+      }
+    }
   } else {
     els.hotelsGrid.innerHTML = results.map(cardHtml).join("");
     els.hotelsCount.textContent = results.length ? results.length + " فندق" : "";
@@ -329,6 +349,7 @@ let detailOpen = false;
 function closeDetails() {
   if (!detailOpen) return;
   detailOpen = false;
+  if (window.YemenFeatures) window.YemenFeatures.stopSpeech();
   els.detailPage.classList.add("hidden");
   els.detailPage.innerHTML = "";
   document.body.classList.remove("detail-open");
@@ -342,7 +363,8 @@ function openDetails(place) {
     ? '<a class="btn gold" href="tel:' + escapeHtml(place.contact.replace(/\s+/g, "")) +
       '">📞 ' + escapeHtml(place.contact) + "</a>"
     : "";
-  const archTitle = place.category === "طبيعة" ? "طبيعته وتضاريسه" : "عمارته ومكوناته";
+  const archTitle = ["طبيعة", "سواحل وشواطئ", "منتزهات وحدائق"].includes(place.category)
+    ? "طبيعته ومكوناته" : "عمارته ومكوناته";
   const rich = isHotel ? "" :
     detailSection("founded", "متى بُني؟",
       place.founded ? "<p>" + escapeHtml(place.founded) + "</p>" : "") +
@@ -376,7 +398,9 @@ function openDetails(place) {
         contactBtn +
         '<button class="btn ghost" id="detailFav">' + (fav ? "♥ في المفضلة — اكتب تعليقك" : "♡ أضف للمفضلة وعلّق") + "</button>" +
       "</div>" +
+      (isHotel || !window.YemenFeatures ? "" : window.YemenFeatures.speechHtml()) +
       rich +
+      (isHotel || !window.YemenFeatures ? "" : window.YemenFeatures.videosHtml(place)) +
       (isHotel ? "" : socialLinksHtml(place)) +
       /* Visitor comments belong to landmarks (as requested); hotel pages
          keep their booking/contact layout unchanged. */
@@ -393,6 +417,7 @@ function openDetails(place) {
   document.body.classList.add("detail-open");
   try { history.pushState({ detail: place.id }, ""); } catch (e) { /* file:// */ }
 
+  if (!isHotel && window.YemenFeatures) window.YemenFeatures.mountSpeech(place);
   document.getElementById("detailBack").addEventListener("click", () => {
     closeDetails();
     try { history.back(); } catch (e) { /* noop */ }

@@ -812,3 +812,28 @@ a.source-badge:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(
   background: #8a5a12; color: #fff8e8; font-size: .68rem; font-weight: 900;
 }
 .source-badge.photo { background: #fffdf7; border-color: #eadfc6; font-weight: 600; font-size: .76rem; padding: 4px 10px; }
+
+/* Arabic text-to-speech, videos, smart Wikipedia search */
+.speech-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 4px; }
+.speech-note { flex-basis: 100%; margin: 0; color: #8a5a12; font-size: .88rem; line-height: 1.7; }
+.speech-note:empty { display: none; }
+.videos-list { display: grid; gap: 16px; }
+.video-item { margin: 0; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #2b1c10; box-shadow: 0 6px 18px rgba(61,39,24,.14); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-item figcaption { margin-top: 8px; font-weight: 700; color: #5a3a1a; line-height: 1.7; }
+.video-source { display: block; font-weight: 500; font-size: .82rem; color: #9a7c4c; }
+.smart-search {
+  margin-top: 18px; background: linear-gradient(150deg, #fff8e8, #f7ead0);
+  border: 1px solid #e2d2ac; border-radius: 20px; padding: 20px;
+  box-shadow: 0 6px 18px rgba(61,39,24,.08);
+}
+.smart-search h3 { margin: 0 0 8px; color: #5a3a1a; }
+.smart-search p { line-height: 1.9; color: #4a3a2a; }
+.smart-status { color: #8a5a12; font-weight: 700; }
+.smart-card { margin-top: 16px; background: #fff; border: 1px solid #eadfc6; border-radius: 16px; padding: 16px; }
+.smart-img { width: 100%; max-height: 320px; object-fit: cover; border-radius: 12px; }
+.smart-card h4 { margin: 12px 0 6px; color: #5a3a1a; font-size: 1.2rem; }
+.smart-source { font-size: .85rem; color: #9a7c4c; }
+.smart-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.smart-note { font-size: .85rem; color: #9a7c4c; }
