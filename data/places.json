@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 2,
+  "dataVersion": 3,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -10,14 +10,87 @@
       "name": "صنعاء القديمة",
       "city": "صنعاء",
       "shortDescription": "مدينة تاريخية مسوّرة تشتهر ببيوتها البرجية المزخرفة وأسواقها القديمة.",
-      "description": "صنعاء القديمة من أقدم المدن المأهولة في العالم، وتتميز ببيوتها البرجية المبنية بالحجر والطوب المحروق والمزينة بالنقوش البيضاء والقمريات الملونة. تضم المدينة أسواقاً تاريخية ومساجد وحمامات قديمة، وهي مدرجة ضمن قائمة التراث العالمي لليونسكو.",
+      "description": "صنعاء القديمة مدينة مسوّرة حية في وادٍ جبلي، تتراصّ فيها البيوت البرجية متعددة الطوابق بزخارفها البيضاء حول المساجد والأسواق والبساتين. هي قلب العاصمة التاريخي، وشاهد نادر على استمرار السكن والعمارة اليمنية عبر أكثر من ألفي عام.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Old_City_Sana%27a_skyline.jpg",
       "mapUrl": "",
       "lat": 15.35556,
       "lng": 44.20806,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "لا يُعرف تاريخ تأسيس دقيق؛ تذكر اليونسكو أنها مأهولة منذ أكثر من 2500 عام، ونالت مكانة رسمية في القرن الثاني قبل الميلاد بوصفها موقعاً متقدماً للممالك اليمنية القديمة. رواية تأسيسها على يد سام بن نوح أسطورة متداولة لا دليل تاريخياً عليها.",
+      "history": "نشأت صنعاء على طريق التجارة الداخلي بين مأرب والساحل، وأصبحت بحلول القرن الأول الميلادي مركزاً تجارياً مهماً، وارتبطت بقصر غمدان الشهير في العصر قبل الإسلامي. في فترة الهيمنة الحبشية بين عامي 525 و575م بُنيت فيها كنيسة القليس، ثم تحولت من القرن السابع الميلادي إلى مركز رئيس لانتشار الإسلام، ويُروى أن جامعها الكبير أُسس في حياة النبي محمد. تعاقبت عليها دول وإمارات متنافسة، وتنازعها الأئمة الزيديون وسلالات أخرى قروناً، وتراجع دورها بين القرنين الثاني عشر والخامس عشر حين اتخذ حكام اليمن عواصم أخرى. أعاد العثمانيون من القرن السادس عشر بناء أجزاء منها وتوسيعها غرباً مع احترام تنظيمها العمراني المبكر، ثم صارت عاصمة اليمن المستقل بعد الحرب العالمية الأولى، وعاصمة الجمهورية بعد ثورة 1962، وعاصمة اليمن الموحد عام 1990. أدرجتها اليونسكو في قائمة التراث العالمي عام 1986، ثم في قائمة التراث المعرّض للخطر عام 2015 بسبب النزاع والأضرار المتراكمة.",
+      "architecture": "يقوم نسيجها على بيوت برجية من الطين المدكوك والآجر المحروق ترتفع عدة طوابق فوق أدوار أرضية حجرية، وتُزيَّن واجهاتها بأنماط هندسية من الآجر والجص الأبيض ونوافذ القمرية والعقود الملونة. تتخلل البيوت المتلاصقة أزقة ضيقة وبساتين خضراء ومساجد بمآذن وحمامات وسماسر تجارية، ويحيط بها سور باقٍ جزئياً. هذا التكثيف العمودي داخل الأسوار استجابة دفاعية ومناخية واجتماعية بمواد محلية وحرفية عالية. وتتكامل فيها الحارات حول مسجد وسوق وبستان يخدم سكانها يومياً.",
+      "significance": "تكمن قيمتها في كونها نموذجاً متجانساً نادراً لتنظيم المدينة في صدر الإسلام، ومثالاً بارزاً لمستوطنة بشرية تقليدية ما تزال مأهولة، وارتباطاً مباشراً بتاريخ انتشار الإسلام المبكر. لذلك أدرجتها اليونسكو عام 1986 بالمعايير الرابع والخامس والسادس، وحمايتها اليوم أولوية لما تتعرض له من تدهور ونزاع.",
+      "facts": [
+        "الموقع: وادٍ جبلي عند السفح الغربي لجبل نقم، على ارتفاع نحو 2200 متر عن سطح البحر وفق اليونسكو.",
+        "تذكر اليونسكو في وصفها 103 مساجد و14 حمّاماً وأكثر من 6000 بيت بُنيت قبل القرن الحادي عشر، بينما تورد بريتانيكا أرقاماً قريبة مختلفة قليلاً.",
+        "أُدرجت في قائمة التراث العالمي عام 1986، وفي قائمة التراث المعرّض للخطر منذ عام 2015.",
+        "باب اليمن مدخلها الجنوبي الأشهر، ومنه تمتد الأسواق القديمة شمالاً مروراً بالجامع الكبير.",
+        "أفضل وقت للتجول من حيث الضوء والازدحام هو الصباح، لكن لا يُنصح بأي زيارة دون التحقق أولاً من إرشادات السلامة الرسمية بسبب النزاع."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Old City of Sana'a",
+          "url": "https://whc.unesco.org/en/list/385"
+        },
+        {
+          "title": "Encyclopaedia Britannica – Sanaa",
+          "url": "https://www.britannica.com/place/Sanaa"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Sanaa,_Yemen_(9815013485).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Sana'a_skyline.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Of_Sanaa_(95129511).jpeg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Street,_Sana'a,_Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%BA%D8%B1%D9%88%D8%A8_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
+          "title": "Old City Sana'a skyline.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_Sana%27a_skyline.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Sanaa,_Yemen_(9815013485).jpg?width=900",
+          "title": "Old Sanaa, Yemen (9815013485).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Sanaa,_Yemen_(9815013485).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Sana'a_skyline.jpg?width=900",
+          "title": "Old Sana'a skyline.jpg",
+          "author": "stepnout",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Sana%27a_skyline.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Of_Sanaa_(95129511).jpeg?width=900",
+          "title": "Old City Of Sanaa (95129511).jpeg",
+          "author": "Hamza Shiban",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_Of_Sanaa_(95129511).jpeg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Street,_Sana'a,_Yemen.jpg?width=900",
+          "title": "Street, Sana'a, Yemen.jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Street,_Sana%27a,_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%BA%D8%B1%D9%88%D8%A8_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900",
+          "title": "غروب صنعاء القديمة.jpg",
+          "author": "عمرو الصلوي",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%BA%D8%B1%D9%88%D8%A8_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg"
+        }
+      ]
     },
     {
       "id": "bab-al-yemen",
@@ -26,14 +99,83 @@
       "name": "باب اليمن",
       "city": "صنعاء",
       "shortDescription": "البوابة الجنوبية الشهيرة لسور صنعاء القديمة ومدخل أسواقها التاريخية.",
-      "description": "باب اليمن هو أشهر أبواب سور صنعاء القديمة وبوابتها الجنوبية الرئيسية. من عنده تبدأ أزقة الأسواق القديمة التي تعرض التوابل والفضة والجنابي والمنتجات اليمنية التقليدية، وتحيط به البيوت البرجية الصنعانية.",
+      "description": "باب اليمن هو البوابة الرئيسية في الطرف الجنوبي لسور صنعاء القديمة، وأكثر أبوابها زخرفة وشهرة. من تحت قوسه ينتقل الزائر من المدينة الحديثة إلى أزقة الأسواق والبيوت البرجية، فصار رمزاً بصرياً للعاصمة ومدخلاً لحكايتها.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Al%20Yemen%20in%20Sana%27a.JPG?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Bab_Al_Yemen_in_Sana%27a.JPG",
       "mapUrl": "",
       "lat": 15.35124,
       "lng": 44.21579,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "يُرجَّح أن مظهره الحالي يعود إلى القرن السابع عشر، كما أرّخه الجغرافي الألماني كارل راتينس؛ أما نسبة تصميمه الأول إلى سام بن نوح فهي رواية أسطورية. وصف الباب بأنه عمره ألف عام شائع، لكنه لا يثبت تاريخ البناء القائم نفسه.",
+      "history": "ارتبط باب اليمن بسور صنعاء الدفاعي وبطريق المسافرين والقوافل المتجهة جنوباً نحو معبر وذمار، فكان نقطة خروج ودخول للبضائع والأخبار عبر قرون. أخذ الباب شكله الحالي، وفق تأريخ راتينس، في القرن السابع عشر في زمن ترسّخ حكم الأئمة الزيديين بعد خروج العثمانيين الأول من صنعاء، وإن كانت مواضع البوابات الجنوبية أقدم من البناء القائم على الأرجح. في عهد الملكية الإمامية صُنعت الحلقات النحاسية على عمودي مدخله بأيدي حرفيين يهود، في شاهد على تنوع حرفيي المدينة. بعد ثورة 1962 أُعيدت تسميته، بحسب بريتانيكا، باب الحرية، لكن اسم باب اليمن بقي هو المتداول شعبياً ورسمياً في الاستخدام الشائع. ومع توسع المدينة الحديثة وهدم أجزاء من السور لشق الطرق، ازدادت قيمة الباب بوصفه عتبة محفوظة بين صنعاءين، وهو اليوم جزء من موقع التراث العالمي لصنعاء القديمة المدرج عام 1986 والمعرّض للخطر منذ 2015.",
+      "architecture": "باب ضخم بقوس مدبب يتوسط برجين في السور الطيني، تكسوه زخارف آجرية وجصية على الطراز اليمني وتعلوه شرفات مسننة. يفتح على ميدان خارجي واسع من جهة، وعلى ممر يقود إلى الأسواق من جهة أخرى، فتحفّ به بيوت برجية من الآجر المحروق المزخرف بالجص والقضاض ونوافذ القمرية والعقود الملونة. الحلقات النحاسية على جانبي المدخل من تفاصيله المميزة الموثقة. ويظل الميدان أمامه فضاءً اجتماعياً وتجارياً نابضاً بالحركة طوال النهار.",
+      "significance": "أهميته تتجاوز كونه مدخلاً دفاعياً؛ فهو علامة هوية لصنعاء واليمن، وملخص مكثف لعمارة المدينة القديمة وحرفها، ونقطة الالتقاء بين السور والأسواق والجامع الكبير. حمايته جزء من حماية النسيج العمراني المدرج عالمياً، لا بوصفه أثراً منفرداً بل عتبة حية لمدينة مأهولة.",
+      "facts": [
+        "الموقع: الطرف الجنوبي من مدينة صنعاء القديمة المسوّرة، ويقابله شمالاً باب شعوب.",
+        "يقع الجامع الكبير على بعد نحو 300 ياردة منه داخل المدينة القديمة، وفق المصادر الوصفية.",
+        "المظهر الحالي مؤرخ بالقرن السابع عشر عند كارل راتينس، ونسبة الأصل إلى سام بن نوح رواية غير موثقة.",
+        "الحلقات النحاسية عند مدخله صنعها حرفيون يهود في عهد الأئمة، بحسب دراسة مصورة موثقة.",
+        "يُفضَّل تصويره صباحاً لضوء أوضح وازدحام أقل نسبياً، مع التحقق من إرشادات السلامة قبل أي زيارة."
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Bab al Yemen",
+          "url": "https://en.wikipedia.org/wiki/Bab_al_Yemen"
+        },
+        {
+          "title": "Encyclopaedia Britannica – Sanaa",
+          "url": "https://www.britannica.com/place/Sanaa"
+        },
+        {
+          "title": "UNESCO World Heritage Centre – Old City of Sana'a",
+          "url": "https://whc.unesco.org/en/list/385"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Al%20Yemen%20in%20Sana%27a.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_Al_Yemen_Sanaa_Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bab-ul-Yemen,_Sana'a_(2286002741).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_04.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Al%20Yemen%20in%20Sana%27a.JPG?width=900",
+          "title": "Bab Al Yemen in Sana'a.JPG",
+          "author": "User: (WT-shared) Shoestring at wts wikivoyage",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bab_Al_Yemen_in_Sana%27a.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=900",
+          "title": "Bab al Yemen.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bab_al_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_Al_Yemen_Sanaa_Yemen.jpg?width=900",
+          "title": "Bab Al Yemen Sanaa Yemen.jpg",
+          "author": "Jialiang Gao www.peace-on-earth.org",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bab_Al_Yemen_Sanaa_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab-ul-Yemen,_Sana'a_(2286002741).jpg?width=900",
+          "title": "Bab-ul-Yemen, Sana'a (2286002741).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bab-ul-Yemen,_Sana%27a_(2286002741).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_04.jpg?width=900",
+          "title": "Sana'a 1987 04.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a_1987_04.jpg"
+        }
+      ]
     },
     {
       "id": "dar-al-hajar",
@@ -42,14 +184,80 @@
       "name": "دار الحجر",
       "city": "صنعاء",
       "shortDescription": "قصر تاريخي مبني فوق صخرة شاهقة في وادي ظهر قرب صنعاء.",
-      "description": "دار الحجر قصر تاريخي يرتفع فوق صخرة طبيعية في وادي ظهر شمال غرب صنعاء. بُني بشكله الحالي في ثلاثينيات القرن العشرين وكان مقراً صيفياً للإمام يحيى، ويشتهر بعمارته اليمنية التقليدية وإطلالته على الوادي الأخضر.",
+      "description": "دار الحجر قصر يبدو نابتاً من صخرة شاهقة في وادي ظهر شمال غرب صنعاء، بطبقاته الحجرية والآجرية المزخرفة بالجص الأبيض. كان مصيفاً للأئمة، وهو اليوم من أشهر صور اليمن المعمارية ومتحف يروي حياة القصر الإمامي.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al-Hajar%20rock%20house-Yemen.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Dar_al-Hajar_rock_house-Yemen.jpg",
       "mapUrl": "",
       "lat": 15.4412,
       "lng": 44.1253,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "تذكر المصادر أن بناءً أُقيم عام 1786م بأمر الإمام المنصور علي بن العباس، ثم رمّمه الإمام يحيى حميد الدين ووسّعه في أوائل القرن العشرين واكتمل بصورته المعروفة نحو عام 1920م. روايات قيامه على أطلال حصن ذي سيدان القديم متداولة تاريخياً لكن تفاصيلها وتواريخها غير مؤكدة.",
+      "history": "تروي المصادر أن الإمام المنصور علي بن العباس كلّف وزيره علي بن صالح العماري، المعروف بعلمه بالعمارة والفلك والشعر، ببناء قصر صيفي في وادي ظهر أواخر القرن الثامن عشر، ويُقال إنه قام على أطلال حصن قديم يُنسب تارة إلى السبئيين وتارة إلى الحميريين. تختلف الروايات حول هدمه وإعادة بنائه مرات عدة، وبينها قصة انهياره بأمطار غزيرة في العهد العثماني ثم إعادة بناء طوابقه الثلاثة الأولى بالحجر البازلتي الأسود. تنقّل القصر بين أئمة متعاقبين، ثم أعاد الإمام يحيى حميد الدين ترميمه وتوسيعه بالآجر المحروق مضيفاً المفرج الذي يستقبل فيه الناس ومسجداً مجاوراً، فصار مصيفه المفضل ومقر إقامة أسرته حتى قيام ثورة 1962 واندلاع الحرب الأهلية في شمال اليمن. بعدها تحول إلى متحف ومعلم سياحي، وظهر في فيلم بازوليني «ألف ليلة وليلة» عام 1974، وأُدرج عام 2025 في القائمة التمهيدية اليمنية لليونسكو تمهيداً لترشيح محتمل، لا في قائمة التراث العالمي نفسها.",
+      "architecture": "يتكون القصر من سبعة طوابق تتبع تشكيل الصخرة الطبيعية التي يقوم عليها، فتندمج الغرف السفلية بالحجر البازلتي الأسود مع طوابق علوية من الآجر المحروق المزخرف بالجص الأبيض والقمريات على طراز بيوت صنعاء البرجية. يقود مدخله عبر ممر واسع مرصوف بحجارة كبيرة إلى مواضع استراحة، ويقع المفرج في جهته الشمالية مشرفاً على حوض ماء دائري من البازلت الأسود، وتجاوره حدائق الوادي الخضراء.",
+      "significance": "يمثل دار الحجر ذروة العمارة القصرية اليمنية في اندماجها مع الطبيعة، ووثيقة مادية لعهد الإمامة المتوكلية وحياة بلاطها في القرن العشرين. شهرته البصرية جعلته رمزاً وطنياً، وإدراجه في القائمة التمهيدية لليونسكو عام 2025 خطوة نحو اعتراف دولي أوسع بقيمته، دون أن يعني إدراجاً نهائياً بعد.",
+      "facts": [
+        "الموقع: وادي ظهر، على بعد نحو 15 كيلومتراً من صنعاء وفق المصادر الوصفية الشائعة.",
+        "يتكون من سبعة طوابق مدمجة في تشكيل الصخرة التي يقوم عليها.",
+        "كان المصيف الملكي للإمام يحيى حميد الدين، وسكنته الأسرة المالكة حتى حرب شمال اليمن الأهلية بعد 1962، وهو اليوم متحف.",
+        "أُدرج في القائمة التمهيدية لليونسكو بتاريخ 20 حزيران/يونيو 2025، وليس بعدُ موقع تراث عالمي مدرجاً نهائياً.",
+        "استُخدم موقع تصوير في فيلم «ألف ليلة وليلة» لبيير باولو بازوليني عام 1974.",
+        "ضوء الصباح أو ما قبل الغروب أنسب لإبراز تباين الحجر والجص، مع التحقق من إمكانية الدخول وإرشادات السلامة محلياً."
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Dar al-Hajar",
+          "url": "https://en.wikipedia.org/wiki/Dar_al-Hajar"
+        },
+        {
+          "title": "UNESCO World Heritage Centre – Tentative Lists: Yemen",
+          "url": "https://whc.unesco.org/en/tentativelists/?action=listtentative&state=ye&order=states"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al-Hajar%20rock%20house-Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al_hajar.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Al_Hajar,_Wadi_Dhahr,_Yemen_(4325704846).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al-Hajar_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B5%D8%B1_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%85%D8%B9_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%BA%D8%A7%D9%86%D9%81%D9%8A%D9%84%D9%8A%D8%A7_Historic_Dar_al-Hajar_palace_with_bougainvillea_trees.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al-Hajar%20rock%20house-Yemen.jpg?width=900",
+          "title": "Dar al-Hajar rock house-Yemen.jpg",
+          "author": "aiace telamonio",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_al-Hajar_rock_house-Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al_hajar.jpg?width=900",
+          "title": "Dar al hajar.jpg",
+          "author": "Antti Salonen",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_al_hajar.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Al_Hajar,_Wadi_Dhahr,_Yemen_(4325704846).jpg?width=900",
+          "title": "Dar Al Hajar, Wadi Dhahr, Yemen (4325704846).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_Al_Hajar,_Wadi_Dhahr,_Yemen_(4325704846).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al-Hajar_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1.jpg?width=900",
+          "title": "Dar al-Hajar دار الحجر.jpg",
+          "author": "Uhooep",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_al-Hajar_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B5%D8%B1_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%85%D8%B9_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%BA%D8%A7%D9%86%D9%81%D9%8A%D9%84%D9%8A%D8%A7_Historic_Dar_al-Hajar_palace_with_bougainvillea_trees.jpg?width=900",
+          "title": "قصر دار الحجر التاريخي مع أشجار البوغانفيليا Historic Dar al-Hajar palace with bougainvillea trees.jpg",
+          "author": "Ayah Alakwaa",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%85%D8%B9_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%BA%D8%A7%D9%86%D9%81%D9%8A%D9%84%D9%8A%D8%A7_Historic_Dar_al-Hajar_palace_with_bougainvillea_trees.jpg"
+        }
+      ]
     },
     {
       "id": "great-mosque-sanaa",
@@ -58,14 +266,84 @@
       "name": "الجامع الكبير بصنعاء",
       "city": "صنعاء",
       "shortDescription": "من أقدم المساجد في الإسلام، يقع في قلب صنعاء القديمة.",
-      "description": "الجامع الكبير بصنعاء من أقدم المساجد في العالم الإسلامي، ويعود تأسيسه إلى السنوات الأولى للهجرة. يقع في قلب صنعاء القديمة، واشتهر بمكتبته ومخطوطاته القديمة وبعمارته التي تعاقبت عليها عصور متعددة.",
+      "description": "الجامع الكبير بصنعاء من أقدم مساجد العالم الإسلامي وأكبر مساجد المدينة القديمة وأشهرها. يقوم قرب السوق وباب اليمن، وتجمع عمارته طبقات من تاريخ اليمن قبل الإسلام وبعده، من الحجارة المعاد استخدامها إلى الأسقف الخشبية المزخرفة والمخطوطات النادرة.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Sana%27a.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Sana%27a.jpg",
       "mapUrl": "",
       "lat": 15.3531,
       "lng": 44.2149,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "تذكر المصادر الإسلامية المبكرة أن بناءه أُمر به نحو عام 630م، الموافق 6هـ، في حياة النبي محمد، وتقترح دراسات تاريخ تأسيس نحو 633م؛ لكن التاريخ الدقيق غير معروف يقيناً. أقدم توسعة موثقة جرت في عهد الخليفة الأموي الوليد بن عبد الملك بين 705 و715م.",
+      "history": "يُروى أن الجامع أُسس بأمر النبي محمد في بستان الولاة الفرس بين منطقتي القطيع والسرار، قرب سوق قائم أصلاً، وعلى أنقاض قصر غمدان، واستُخدمت في بنائه عناصر معاد توظيفها من القصر ومن كنيسة القليس الحبشية. صارت صنعاء به مركزاً لنشر الإسلام في سنوات الهجرة الأولى، ثم وسّعه الوليد بن عبد الملك بين عامي 705 و715م، ويدل نقش في صحنه على أعمال عباسية عام 753م. أضرت به سيول عامي 876 و877م فرُمم، وبُنيت مئذنته الشرقية أوائل القرن التاسع، وتضرر بغزو القرامطة عام 911م، ثم رممته الملكة أروى الصليحية نحو عام 1130م وبنت مئذنته الغربية وأسقفه المنحوتة. في أوائل القرن السادس عشر رُصف صحنه وأُضيفت قبته المربعة العثمانية، وتوالت ترميماته في العهدين الأيوبي والعثماني. وفي ترميم عامي 1972 و1973 اكتُشفت في علّيته مخطوطات صنعاء الشهيرة، ومنها أجزاء قرآنية من أقدم ما عُرف، فازدادت مكانته العلمية عالمياً.",
+      "architecture": "مبنى مستطيل من الحجر والآجر حول صحن مركزي واسع، تحفّ به أروقة صلاة شمالاً وجنوباً وقاعتان بثلاثة أروقة شرقاً وغرباً، تحملها أعمدة وعناصر معاد استخدامها من مبانٍ قبل إسلامية. جدرانه بأسلوب الحجر المتدرج المرتبط بعمارة أكسوم، وأسقفه الخشبية منحوتة وملونة، وله مئذنتان بيضاوان. تتوسط صحنه قبة مربعة عثمانية من القرن السادس عشر بأبلق متعاقب الألوان، استُخدمت خزانة ثم مخزناً لوثائق الأوقاف.",
+      "significance": "قيمته دينية وتاريخية وعلمية معاً: شاهد على دخول الإسلام اليمن مبكراً، ومتحف حي لتعاقب العمارة السبئية والحبشية والأموية والصليحية والعثمانية، وخزانة مخطوطات غيّرت دراسة تاريخ النص القرآني. وهو عنصر محوري في إدراج صنعاء القديمة تراثاً عالمياً، خاصة بالمعيار السادس لارتباطه بانتشار الإسلام.",
+      "facts": [
+        "الموقع: داخل صنعاء القديمة قرب السوق، على بعد نحو 300 ياردة من باب اليمن.",
+        "تذكر اليونسكو أنه بُني في السنة السادسة للهجرة ويُعرف بأنه أول مسجد بُني خارج مكة والمدينة، مع بقاء التاريخ الدقيق محل بحث.",
+        "أبعاده التقريبية في المصادر نحو 80×60 متراً، وتختلف القياسات بحسب احتساب الصحن أو كامل المبنى.",
+        "له مئذنتان: شرقية من أوائل القرن التاسع الميلادي وغربية من ترميم الملكة أروى في القرن الثاني عشر.",
+        "اكتُشفت مخطوطات صنعاء فيه أثناء ترميم عامي 1972 و1973.",
+        "الزيارة للصلاة والاطلاع تخضع لآداب المساجد ومواقيتها، ويُتحقق من إرشادات السلامة قبل التوجه إليه."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Old City of Sana'a",
+          "url": "https://whc.unesco.org/en/list/385"
+        },
+        {
+          "title": "Wikipedia – Great Mosque of Sanaa",
+          "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Sana%27a"
+        },
+        {
+          "title": "MIT DOME / Archnet – Great Mosque of San'a",
+          "url": "https://dome.mit.edu/entities/picture/4708abe9-8c93-4ffd-b269-d04ddbc68dac"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Sana%27a.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Sana'a1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Sana'a_Ceiling_1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A8%D8%AC%D9%88%D8%A7%D8%B1_%D9%85%D8%A6%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_Evening_atmosphere_near_the_Grand_Mosque_minaret_in_Old_Sana'a.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a3.JPG?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Sana%27a.jpg?width=900",
+          "title": "Great Mosque of Sana'a.jpg",
+          "author": "Rick McCharles",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Sana%27a.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Sana'a1.jpg?width=900",
+          "title": "Great Mosque of Sana'a1.jpg",
+          "author": "Rick McCharles",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Sana%27a1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Sana'a_Ceiling_1.jpg?width=900",
+          "title": "Great Mosque of Sana'a Ceiling 1.jpg",
+          "author": "Mufaddalqn",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Sana%27a_Ceiling_1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A8%D8%AC%D9%88%D8%A7%D8%B1_%D9%85%D8%A6%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_Evening_atmosphere_near_the_Grand_Mosque_minaret_in_Old_Sana'a.jpg?width=900",
+          "title": "الحياة المسائية بجوار مئذنة الجامع الكبير في صنعاء القديمة Evening atmosphere near the Grand Mosque minaret in Old Sana'a.jpg",
+          "author": "Ayah Alakwaa",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A8%D8%AC%D9%88%D8%A7%D8%B1_%D9%85%D8%A6%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_Evening_atmosphere_near_the_Grand_Mosque_minaret_in_Old_Sana%27a.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a3.JPG?width=900",
+          "title": "Sana'a3.JPG",
+          "author": "Scastellsf",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a3.JPG"
+        }
+      ]
     },
     {
       "id": "souk-al-milh",
@@ -74,14 +352,84 @@
       "name": "سوق الملح",
       "city": "صنعاء",
       "shortDescription": "أشهر أسواق صنعاء القديمة وأقدمها، قلب تجارتها التقليدية منذ قرون.",
-      "description": "سوق الملح أشهر أسواق صنعاء القديمة وأقدمها، يمتد من جوار باب اليمن داخل المدينة المسوّرة ويتفرع إلى أسواق متخصصة: سوق الفضة والجنابي، وسوق العطارين للبهارات واللبان والعسل، وسوق النحاس والحناء والمنسوجات. اشتهر السوق تاريخياً بتجارة التوابل والبهارات، وما زال حتى اليوم مركزاً نابضاً للحرف والمنتجات اليمنية التقليدية.",
+      "description": "سوق الملح قلب التجارة في صنعاء القديمة وشبكة أسواق متخصصة تمتد من باب اليمن جنوباً نحو باب شعوب شمالاً. تفوح فيه روائح التوابل والبن والقشر، وتتراص دكاكين الزبيب واللوز والفضة والجنابي والحرف في أزقة تحفّها البيوت البرجية والسماسر.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284324865585%29.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh,_Sana,_Yemen_(4324865585).jpg",
       "mapUrl": "",
       "lat": 15.35496,
       "lng": 44.21584,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "لا تاريخ تأسيس واحد موثق للسوق بصورته الحالية؛ تذكر المصادر أن سوق صنعاء كانت من الأسواق الموسمية الشهيرة للعرب قبل الإسلام وتُعقد في منتصف رمضان، وأن الهمداني في القرن العاشر الميلادي ناقش اسمها. لذلك يُرجَّح أن جذورها أقدم بكثير من دكاكينها القائمة المتجددة عبر القرون.",
+      "history": "ارتبطت سوق صنعاء بطريق القوافل الجبلي بين عدن ومكة، فكانت محطة محورية تصل مدن الهضبة بالأطراف الشمالية والشرقية، وازداد ثقلها حين انتقلت التجارة من الطرق الشرقية إلى مناطق الجبال منذ القرن الثاني قبل الميلاد وفق باحثي الآثار. اختلف في اسمها: يرى باحثون أن الملح الصخري القادم من مأرب شرقاً كان سلعة بارزة تُوزع من صنعاء إلى الداخل فغلب اسمه على السوق، بينما أورد الهمداني في القرن العاشر أنها «سوق المُلَح» بضم الميم، أي سوق الأشياء المليحة الجميلة. حتى قبل نحو سبعين عاماً، كما تذكر تقارير حديثة، كان رجال من مأرب وبيحان وشبوة والبيضاء يحملون الملح على الجمال شتاءً ويقايضونه بالحبوب. مع الزمن تراجعت تجارة الملح وبقي الاسم، وتقلصت أسواق صنعاء المتخصصة من نحو خمسين إلى نحو خمس وثلاثين، بينما ظل سوق الملح نابضاً بالزبيب واللوز والتوابل والبن والحرف، خاصة في مواسم الأعياد.",
+      "architecture": "ليس مبنى واحداً بل نسيج من أزقة ودكاكين صغيرة في الأدوار السفلى للبيوت التقليدية أو أمامها، تتفرع إلى أكثر من ثلاثين سوقاً متخصصة تتخللها سماسر تجارية كانت مخازن ونُزلاً للقوافل. تُنظم الحوانيت بحسب السلعة: الزبيب والنجارون والجنابي والمعطارة وغيرها، وتظللها البيوت البرجية المزخرفة بالجص والقمريات، فتندمج العمارة السكنية بالتجارة في مشهد واحد متصل من الجنوب إلى الشمال. وتعلو الدكاكين مساكن أصحابها، فيتصل العمل اليومي بالسكن اتصالاً عضوياً مباشراً.",
+      "significance": "هو أرشيف حي لاقتصاد اليمن التقليدي وأعرافه، من عاقل السوق الذي يفصل في الأسعار إلى مكاييل مثل النفر ما تزال مستخدمة. يحفظ حرفاً ومنتجات يمنية أصيلة ويجسد دور صنعاء مدينةَ سوق على طرق القوافل، وقيمته في استمرار وظيفته لا في تجميده متحفاً، ضمن نسيج التراث العالمي المهدد.",
+      "facts": [
+        "الموقع: قلب صنعاء القديمة، يمتد من باب اليمن جنوباً باتجاه باب شعوب شمالاً.",
+        "تذكر تقارير حديثة أكثر من 30 سوقاً متخصصة وأكثر من 1900 محل في منظومة أسواق المدينة القديمة، وهي أرقام تقريبية قابلة للتغير.",
+        "من أسواقه الفرعية: الزبيب والنجارون والجنابي والممدارة والمعطارة والفضة والنحاس.",
+        "أصل الاسم مختلف فيه بين «المِلح» سلعةً قادمة من جهة مأرب و«المُلَح» بمعنى الأشياء الجميلة عند الهمداني.",
+        "ما تزال كميات تُقاس بوحدة «النفر»، وهو وعاء يتسع لأقل من كيلوغرام واحد.",
+        "الصباح أنسب للتجول قبل ذروة الازدحام، ومواسم الأعياد ذروة تجارة الزبيب واللوز، مع التحقق من إرشادات السلامة أولاً."
+      ],
+      "sources": [
+        {
+          "title": "اندبندنت عربية – سوق الملح... قلب التجارة اليمنية في صنعاء القديمة",
+          "url": "https://www.independentarabia.com/node/605644/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D9%84%D8%AD-%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9"
+        },
+        {
+          "title": "Yemen Platform – Salt Market by Name, Raisins and Almonds by Trade",
+          "url": "https://www.yemenplatform.org/stories/the-salt-market"
+        },
+        {
+          "title": "Encyclopaedia Britannica – Sanaa",
+          "url": "https://www.britannica.com/place/Sanaa"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284324865585%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4325078672).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4325016717).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4324333157).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284324865585%29.jpg?width=900",
+          "title": "Souk Al Milh, Sana, Yemen (4324865585).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh,_Sana,_Yemen_(4324865585).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4325078672).jpg?width=900",
+          "title": "Souk Al Milh, Sana, Yemen (4325078672).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh,_Sana,_Yemen_(4325078672).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4325016717).jpg?width=900",
+          "title": "Souk Al Milh, Sana, Yemen (4325016717).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh,_Sana,_Yemen_(4325016717).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4324333157).jpg?width=900",
+          "title": "Souk Al Milh, Sana, Yemen (4324333157).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh,_Sana,_Yemen_(4324333157).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900",
+          "title": "سوق الملح في صنعاء القديمة.jpg",
+          "author": "NamiaAli",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg"
+        }
+      ]
     },
     {
       "id": "national-museum-sanaa",
@@ -90,14 +438,88 @@
       "name": "المتحف الوطني بصنعاء",
       "city": "صنعاء",
       "shortDescription": "أهم متاحف اليمن، يعرض كنوز الحضارات اليمنية القديمة والإسلامية.",
-      "description": "أُنشئ المتحف الوطني بصنعاء عام 1987م في مبنى تاريخي كان أحد القصور الإمامية، قرب باب السباح وبجوار جامع قبة المتوكل. تضم صالاته آلاف القطع الأثرية من عصور ما قبل التاريخ وممالك اليمن القديمة كسبأ ومعين وحمير، إضافة إلى قطع من العصر الإسلامي والموروث الشعبي اليمني. يُنصح بالتحقق من مواعيد الفتح وحالة التشغيل قبل الزيارة.",
+      "description": "المتحف الوطني بصنعاء أهم متاحف اليمن وخزانة ذاكرته، يعرض آثار الممالك اليمنية القديمة ونقوش المسند وقطعاً من العصر الإسلامي داخل قصر تاريخي قرب ميدان التحرير. من تماثيل ملوك سبأ وحمير البرونزية إلى مخطوطات وصور، يختصر تاريخ البلاد في جولة واحدة.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2003.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Sana'_national_museum_03.jpg",
       "mapUrl": "",
       "lat": 15.3559,
       "lng": 44.2064,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "افتُتح للجمهور عام 1971م في دار الشكر، أحد قصور الأئمة قرب باب السباح وجامع قبة المتوكل بميدان التحرير، بعد قرار تأسيسه عام 1969 وتجهيزه عام 1970 وفق بعض المصادر. ثم انتقل في الثمانينيات إلى دار السعادة المجاور الأوسع.",
+      "history": "بدأ المتحف عام 1971 بقسمين للآثار القديمة والتراث الشعبي، ثم أُضيف قسم للآثار الإسلامية، واستندت مجموعاته جزئياً إلى مقتنيات جمعها الأئمة قبل الثورة. مع تزايد القطع انتقل في الثمانينيات إلى دار السعادة، المبنى الذي تذكر المصادر أنه كان في الأصل بيمارستاناً عثمانياً لجنود في بستان المتوكل خارج سور المدينة القديمة، ثم حوّله الإمام يحيى بعد صلح دعان عام 1911 قصراً لحكمه وسماه دار السعادة، بينما صار دار الشكر متحفاً للموروث الشعبي عام 1991. خضع المتحف لترميم شامل مطلع الألفية وأُعيد افتتاحه في 28 أيار/مايو 2006 بعد إعادة هيكلته وإضافة آثار نادرة. أُغلق بعد ثورة 2011 وسنوات الحرب وتعرض لسرقات وأضرار، ثم أُعيد افتتاحه جزئياً في نيسان/أبريل 2024 وفق تقارير صحفية، وما تزال مشاريع توثيقه وترميمه وتوسعته متعثرة بفعل النزاع وشح الإمكانات.",
+      "architecture": "يقع في قصر دار السعادة متعدد الطوابق، تذكر المصادر أنه من أربعة طوابق للعرض وطابق إضافي لمرافق أخرى، يسبقه فناء واسع وبوابة خشبية عريضة من شارع علي عبد المغني. توزع قاعاته بحسب العصور والممالك: ما قبل الإسلام ونقوش المسند في الطوابق السفلية، وجناح إسلامي وصور تاريخية في مرافق مجاورة، بينما بقي دار الشكر المجاور، بقصره الإمامي المزخرف، مقراً لمتحف الموروث الشعبي.",
+      "significance": "هو المؤسسة المركزية لحفظ آثار اليمن وتوثيقها، من نقوش الجوف وتماثيل سبأ وحمير إلى تراث الدول الإسلامية، ومرجع لا غنى عنه لدراسة حضارات جنوب الجزيرة العربية. حماية مجموعاته في زمن الحرب قضية تراثية وطنية وعالمية، لأن ضياعها يعني فقدان أدلة مادية لا تُعوَّض على تاريخ اليمن.",
+      "facts": [
+        "الموقع: قرب ميدان التحرير وجامع قبة المتوكل في وسط صنعاء، خارج سور المدينة القديمة.",
+        "افتُتح عام 1971 في دار الشكر ثم انتقل إلى دار السعادة المجاور في الثمانينيات.",
+        "ضمّ أكثر من 30 ألف قطعة وفق إحصاء عام 2007، بينما تذكر تقارير عام 2024 نحو 150 ألف قطعة في المخازن و40 ألفاً موثقة ومعروضاً لا يتجاوز 1600 قطعة، وهي أرقام منسوبة لمسؤولي المتحف.",
+        "من أشهر معروضاته تمثالا الملكين ذمار علي يهبر وثاران يهنعم البرونزيان من القرنين الثالث والرابع الميلاديين.",
+        "أُغلق سنوات بسبب الحرب وأُعيد افتتاحه جزئياً في نيسان/أبريل 2024 وفق تقارير صحفية.",
+        "ساعات الفتح والدخول متغيرة بفعل الظروف، فيُتحقق محلياً ومن إرشادات السلامة قبل أي زيارة."
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – National Museum of Yemen",
+          "url": "https://en.wikipedia.org/wiki/National_Museum_of_Yemen"
+        },
+        {
+          "title": "يمن مونيتور / القدس العربي – المتحف الوطني في صنعاء: فرائد آثار ونقوش اليمن",
+          "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/114381"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2003.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/National_Museum_of_Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_National_Museum,_Sana'a_(13102881435).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_Museum.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_00.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_07.JPG?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2003.jpg?width=900",
+          "title": "Sana' national museum 03.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana'_national_museum_03.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Museum_of_Yemen.jpg?width=900",
+          "title": "National Museum of Yemen.jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_National_Museum,_Sana'a_(13102881435).jpg?width=900",
+          "title": "Yemen National Museum, Sana'a (13102881435).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen_National_Museum,_Sana%27a_(13102881435).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_Museum.jpg?width=900",
+          "title": "Sana'a Museum.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a_Museum.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_00.JPG?width=900",
+          "title": "Sana' national museum 00.JPG",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27_national_museum_00.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_07.JPG?width=900",
+          "title": "Sana' national museum 07.JPG",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27_national_museum_07.JPG"
+        }
+      ]
     },
     {
       "id": "al-bakiriyya-mosque",
@@ -106,14 +528,92 @@
       "name": "جامع البكيرية",
       "city": "صنعاء",
       "shortDescription": "جامع عثماني الطراز بقبة مميزة في قلب صنعاء القديمة، بُني عام 1597م.",
-      "description": "جامع البكيرية (قبة البكيرية) من أبرز مساجد صنعاء القديمة، بُني في العهد العثماني الأول عام 1597م بأمر الوالي حسن باشا. يتميز بقاعة صلاة واسعة تعلوها قبة على الطراز العثماني ومئذنة رشيقة، ويختلف طرازه المعماري عن بقية مساجد المدينة القديمة، ما يجعله شاهداً على مرحلة مهمة من تاريخ صنعاء.",
+      "description": "جامع البكيرية أبرز نموذج للعمارة العثمانية الكلاسيكية في اليمن، تقوم قبته الكبيرة فوق بيت الصلاة قرب قلعة صنعاء في جنوب شرق المدينة القديمة. يمزج طراز إسطنبول الإمبراطوري بعناصر يمنية محلية، فبدا مختلفاً عن مساجد صنعاء ذات الأروقة المسطحة.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jemen1988-153_hg.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Jemen1988-153_hg.jpg",
       "mapUrl": "",
       "lat": 15.35611,
       "lng": 44.21978,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "بُني نحو عامي 1596 و1597م، الموافق 1005هـ، بأمر الوالي العثماني حسن باشا في فترة الوجود العثماني الأول في اليمن؛ وتذكر دراسة أكاديمية أن العمل بدأ عام 1579م، فالتاريخ الدقيق لبدء البناء مختلف فيه. سُمي نسبة إلى بكير آغا مولى الوالي وفق الرواية الشائعة.",
+      "history": "أمر الوالي العثماني حسن باشا ببناء الجامع ومدرسته نحو عامي 1596 و1597م ليكون مؤسسة سنية حنفية تعبّر عن حضور الدولة العثمانية في مدينة ذات تقليد زيدي راسخ، وأنشأ قربَه حمامات البكيرية وقفاً يدرّ دخلاً لصيانته. تروي المصادر أن التسمية تخليد لبكير آغا، مولى الوالي الذي مات فجأة بسقوطه عن فرسه ودُفن شرقي الجامع، بينما تكتفي مصادر معمارية بوصفه صديقاً للوالي مدفوناً بجواره. بعد استعادة الزيديين صنعاء عام 1626 وخروج العثمانيين من اليمن عام 1635 أُهمل الجامع وتداعى، إذ اختلف مذهبه وطرازه عن مؤسسة الحكم القاسمي. ومع عودة العثمانيين إلى صنعاء في سبعينيات القرن التاسع عشر رُمم ترميماً واسعاً أضاف دكة مرتفعة ومحراباً ومنبراً رخاميين، وأمر السلطان عبد الحميد الثاني بتجديده نحو عام 1880 أو 1881م بحسب اختلاف المصادر. أطلقت الحكومة اليمنية مشروع ترميم عام 2000، وآخر مشتركاً مع تركيا عام 2010 لترميم القبة والأضرحة، وهو اليوم جزء من موقع صنعاء القديمة المعرّض للخطر.",
+      "architecture": "يتألف من بيت صلاة واسع تغطيه قبة عثمانية كبيرة، وهي عنصر لم تعرفه اليمن قبل العهد العثماني، تتقدمه رواق بثلاثة عقود وصحن مستطيل مسوّر إلى الجنوب فيه مواضع وضوء. مدخله قبة صغيرة في الجدار الغربي للصحن، وبجواره ضريح مربع، وله مئذنة واحدة على تقليد صنعاء. داخله مزخرف بأنماط هندسية ونقوش قرآنية محفورة في الجص، ومحرابه ومنبره من مواد ورخام مرتبط بإسطنبول أُضيفا أو جُددا في ترميم القرن التاسع عشر.",
+      "significance": "هو الشاهد الأكمل على العمارة العثمانية الإمبراطورية في جنوب الجزيرة العربية، ووثيقة للتنافس المذهبي والسياسي بين العثمانيين السنة والأئمة الزيديين على صنعاء. قيمته في حواره المعماري بين قبة إسطنبول ومئذنة وحجر صنعاء، وفي كونه جزءاً من نسيج المدينة القديمة المدرج عالمياً والمعرّض للخطر.",
+      "facts": [
+        "الموقع: جنوب شرق صنعاء القديمة قرب القلعة وميدان قصر السلاح.",
+        "اكتمل نحو عام 1597م بأمر الوالي العثماني حسن باشا، وبدء العمل عام 1579م رواية أكاديمية مختلفة.",
+        "قبته الكبيرة عنصر معماري لم يكن معروفاً في اليمن قبل العهد العثماني وفق أرشنت.",
+        "أُهمل بعد خروج العثمانيين في القرن السابع عشر ورُمم مع عودتهم في سبعينيات القرن التاسع عشر.",
+        "حمامات البكيرية المجاورة أُنشئت وقفاً لتوفير دخل لصيانة الجامع.",
+        "زيارته للصلاة أو الاطلاع تخضع لآداب المساجد، ويُتحقق من إرشادات السلامة وإمكانية الدخول محلياً."
+      ],
+      "sources": [
+        {
+          "title": "Archnet – Jami' al-Bakiriyya",
+          "url": "https://www.archnet.org/sites/3818?media_content_id=374"
+        },
+        {
+          "title": "Wikipedia – Al-Bakiriyya Mosque",
+          "url": "https://en.wikipedia.org/wiki/Al-Bakiriyya_Mosque"
+        },
+        {
+          "title": "UNESCO World Heritage Centre – Old City of Sana'a",
+          "url": "https://whc.unesco.org/en/list/385"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jemen1988-153_hg.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286792446).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286903588).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286793096).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D9%83%D9%8A%D8%B1%D9%8A%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_20.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jemen1988-153_hg.jpg?width=900",
+          "title": "Jemen1988-153 hg.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jemen1988-153_hg.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286792446).jpg?width=900",
+          "title": "Al-Bakirya Mosque, Sana'a (2286792446).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Bakirya_Mosque,_Sana%27a_(2286792446).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286903588).jpg?width=900",
+          "title": "Al-Bakirya Mosque, Sana'a (2286903588).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Bakirya_Mosque,_Sana%27a_(2286903588).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286793096).jpg?width=900",
+          "title": "Al-Bakirya Mosque, Sana'a (2286793096).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Bakirya_Mosque,_Sana%27a_(2286793096).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D9%83%D9%8A%D8%B1%D9%8A%D8%A9.jpg?width=900",
+          "title": "جامع البكيرية.jpg",
+          "author": "عمرو الصلوي",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D9%83%D9%8A%D8%B1%D9%8A%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_20.jpg?width=900",
+          "title": "Sana'a 1987 20.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a_1987_20.jpg"
+        }
+      ]
     },
     {
       "id": "old-ibb",
@@ -122,14 +622,83 @@
       "name": "مدينة إب القديمة",
       "city": "إب",
       "shortDescription": "المدينة التاريخية لإب بأزقتها الحجرية وبيوتها ذات الطراز المعماري الفريد.",
-      "description": "مدينة إب القديمة هي النواة التاريخية لمدينة إب، مركز المحافظة الملقبة باللواء الأخضر لغزارة أمطارها وخضرتها الدائمة. تتميز بأزقتها المرصوفة بالحجر وبيوتها ذات الطراز المعماري الفريد وأسواقها ومساجدها القديمة، وتحيط بها الجبال الخضراء والمدرجات الزراعية، وتكسوها الضباب في مواسم الأمطار.",
+      "description": "مدينة إب القديمة نسيج حجري مسوّر في قلب «اللواء الأخضر»، تتلاصق فيه البيوت البرجية والأزقة الضيقة حول الجامع الكبير والمدارس والأسواق. وهي شاهد حي على عمارة المرتفعات الوسطى وذاكرة مدينة كانت مركزاً تجارياً وعلمياً عبر قرون.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Ibb%20city%2C%20Ibb%2C%20Yemen.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Old_Ibb_city,_Ibb,_Yemen.jpg",
       "mapUrl": "",
       "lat": 13.97553,
       "lng": 44.18856,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "غير مؤكد بدقة؛ تُرجَّح جذور قبل إسلامية مرتبطة بالحميريين وبلاد ذي الكلاع، بينما يعود النسيج الإسلامي الباقي إلى عصور متعاقبة منذ القرن الأول الهجري تقليدياً مع الجامع العمري، دون تاريخ تأسيس واحد محسوم.",
+      "history": "تذكر الدراسات أن إب القديمة قامت في منطقة كانت ضمن نفوذ حمير وبلاد ذي الكلاع، ثم برزت في العصر الإسلامي مركزاً على طرق المرتفعات الوسطى بين صنعاء وتعز وعدن. ارتبط ازدهارها بقربها من جبلة عاصمة الصليحيين، وبموقعها التجاري والعلمي، فكثرت فيها الجوامع والمدارس الإسلامية التي جعلتها مقصداً لطلبة العلم. تعاقبت عليها دول اليمن الوسيطة من صليحيين وأيوبيين ورسوليين وطاهريين ثم العثمانيين والأئمة، وترك كل عصر بصمته في أسوارها ومساجدها ومدارسها وبيوتها. في العصر الحديث، خاصة بعد ثورة 1962، تضررت بواباتها وتوسع البناء الحديث داخلها وخارجها، ودخل الإسمنت محل المواد التقليدية، فباتت تواجه زحفاً عمرانياً وإهمالاً يهددان نسيجها، رغم بقائها مأهولة وحية بأسواقها وسكانها حتى اليوم. وما تزال أحياؤها ومساجدها ومدارسها وأسواقها شاهدة على هذا التعاقب الطويل، إذ لم تتحول إلى أطلال مهجورة بل بقيت مدينة حية يسكنها أهلها ويمارسون فيها حرفهم وتجارتهم اليومية، وهو ما يمنح زيارتها طابع المعايشة الحقيقية للتاريخ لا مجرد مشاهدة الآثار الصامتة من بعيد أبداً.",
+      "architecture": "بيوت حجرية متلاصقة متعددة الطوابق من الحجر البركاني المحلي، بواجهات مزخرفة ونوافذ «قمرية» مقوسة، تطل على أزقة ضيقة مرصوفة لا تدخلها السيارات. أحاط بها سور دفاعي بخمسة أبواب تاريخياً لم يبقَ منها قائماً إلا باب الراكزة بحسب المصادر المحلية، ويتوسطها الجامع الكبير على ربوة، وتحيط به مدارس مثل الجلالية والمشنة وأسواق حرفية قديمة. وتتقارب البيوت حتى تكاد تتلامس، وتتدرج مع انحدار الأرض فتبدو المدينة من بعيد كتلة حجرية واحدة تعلوها المآذن، بينما تفتح النوافذ المزخرفة على الأزقة الظليلة وتمنح الداخل ضوءاً وهواءً يناسبان مناخ المرتفعات المعتدل الممطر في أغلب فصول السنة تقريباً.",
+      "significance": "تمثل إب القديمة نموذجاً نادراً لمدينة مرتفعات يمنية مأهولة باستمرار، تجمع العمارة الحجرية والمدارس الإسلامية والأسواق الحية. قيمتها في تكامل نسيجها الاجتماعي والمعماري، لا في مبنى منفرد، وحمايتها تحفظ ذاكرة اللواء الأخضر العلمية والتجارية. لذلك فإن أي ترميم ناجح يجب أن يحافظ على سكانها وحرفها وأسواقها معاً، لأن إفراغها من الحياة يحولها إلى متحف صامت ويفقدها أهم عناصر أصالتها وقيمتها التراثية الحية المتوارثة جيلاً بعد جيل.",
+      "facts": [
+        "كان للمدينة سور وخمسة أبواب تاريخية، بقي منها باب الراكزة قائماً بحسب مصادر محلية",
+        "يُنسب الجامع الكبير (العمري) تقليدياً إلى عهد الخليفة عمر بن الخطاب",
+        "المدرسة الجلالية العليا مؤرخة بنقش سنة 815هـ بحسب مصدر محلي",
+        "اشتهرت أسواقها بحرف النحاس والخشب والجلود",
+        "بُنيت بيوتها بالحجر المحلي وكانت تُربط تقليدياً بملاط جبسي طبيعي قبل انتشار الإسمنت"
+      ],
+      "sources": [
+        {
+          "title": "Architectural Icons and Intellectual Beacons: Ibb City’s Islamic Schools and Omar’s Mosque (IntechOpen, 2025)",
+          "url": "https://www.intechopen.com/chapters/1198882"
+        },
+        {
+          "title": "جبلة وإب القديمة.. مدن تأريخية تحرسها الذاكرة – ريف اليمن",
+          "url": "https://reefyemen.net/%D8%AC%D8%A8%D9%84%D8%A9-%D9%88%D8%A5%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%85%D8%AF%D9%86-%D8%AA%D8%A3%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D8%AA%D8%AD%D9%92%D8%B1%D9%8F%D8%B3%D9%87"
+        },
+        {
+          "title": "Ibb: The Old City in the Lap of the Green Province – Yemen Times",
+          "url": "https://yementimes.com/ibb-the-old-city-in-the-lap-of-the-green-province-archives2001-34-culture-3/"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Ibb%20city%2C%20Ibb%2C%20Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Ibb_city,_Ibb,_Yemen_01_(55539298045).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Ibb_city,_Ibb,_Yemen_02_(55539298015).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Ibb_city,_Ibb,_Yemen_03_(55539067614).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_of_Ibb_%E2%80%93_The_Grand_Mosque_(Al%E2%80%91Omari_Mosque)_and_Al%E2%80%91Asadiya_Mosque_and_School.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Ibb%20city%2C%20Ibb%2C%20Yemen.jpg?width=900",
+          "title": "Old Ibb city, Ibb, Yemen.jpg",
+          "author": "Fuad Al-Qrize from Yemen",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Ibb_city,_Ibb,_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Ibb_city,_Ibb,_Yemen_01_(55539298045).jpg?width=900",
+          "title": "Old Ibb city, Ibb, Yemen 01 (55539298045).jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Ibb_city,_Ibb,_Yemen_01_(55539298045).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Ibb_city,_Ibb,_Yemen_02_(55539298015).jpg?width=900",
+          "title": "Old Ibb city, Ibb, Yemen 02 (55539298015).jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Ibb_city,_Ibb,_Yemen_02_(55539298015).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Ibb_city,_Ibb,_Yemen_03_(55539067614).jpg?width=900",
+          "title": "Old Ibb city, Ibb, Yemen 03 (55539067614).jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Ibb_city,_Ibb,_Yemen_03_(55539067614).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_of_Ibb_%E2%80%93_The_Grand_Mosque_(Al%E2%80%91Omari_Mosque)_and_Al%E2%80%91Asadiya_Mosque_and_School.jpg?width=900",
+          "title": "Old City of Ibb – The Grand Mosque (Al‑Omari Mosque) and Al‑Asadiya Mosque and School.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_of_Ibb_%E2%80%93_The_Grand_Mosque_(Al%E2%80%91Omari_Mosque)_and_Al%E2%80%91Asadiya_Mosque_and_School.jpg"
+        }
+      ]
     },
     {
       "id": "jibla",
@@ -138,14 +707,79 @@
       "name": "مدينة جبلة التاريخية",
       "city": "إب",
       "shortDescription": "عاصمة الدولة الصليحية ومدينة الملكة أروى، على بعد كيلومترات من إب.",
-      "description": "مدينة جبلة التاريخية تقع جنوب غرب مدينة إب، وكانت عاصمة الدولة الصليحية منذ القرن الحادي عشر الميلادي، واتخذتها الملكة أروى بنت أحمد الصليحي مقراً لحكمها الطويل. تُعرف بمدينة النهرين لوقوعها بين واديين، وتضم جامع الملكة أروى وبقايا قصر دار العز وسواقي تاريخية، وبيوتها الحجرية متدرجة على سفوح الجبال الخضراء. المدينة مدرجة على القائمة التمهيدية للتراث العالمي لليونسكو.",
+      "description": "جبلة مدينة تاريخية جنوب غرب إب على سفوح جبل التعكر، لُقّبت بمدينة النهرين، وكانت عاصمة الدولة الصليحية وموطن الملكة أروى. بيوتها الحجرية البرجية ومدرجاتها الخضراء وجامع الملكة أروى تجعلها من أجمل مدن اليمن الإسلامية الباقية.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2004.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Jibla_04.jpg",
       "mapUrl": "",
       "lat": 13.91669,
       "lng": 44.14692,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "تذكر المصادر أن الأمير عبد الله بن محمد الصليحي أسسها/اختطها سنة 458هـ/1066م، واتُّخذت عاصمة للصليحيين سنة 473هـ/1081م تقريباً؛ مع إشارة UNESCO إلى سكن متواصل منذ القرن الرابع الهجري/العاشر الميلادي.",
+      "history": "نشأت جبلة بلدة عامرة بين نهرين على هضبة في السفح الشمالي لجبل التعكر، ثم غيّر انتقال المكرّم أحمد الصليحي وزوجته الملكة أروى إليها مصيرها، فأصبحت عاصمة الدولة الصليحية (1047–1138م) المرتبطة مذهبياً وسياسياً بالفاطميين في مصر. في عهد أروى، التي حكمت فعلياً من 1085م حتى وفاتها 1138م، ازدهرت المدينة عمرانياً وعلمياً، وبُني جامعها وقصر دار العز، وانتشرت المساجد والمدارس وقنوات الري. بعد سقوط الصليحيين تراجعت مكانتها السياسية لصالح مدن أخرى، لكنها بقيت مدينة علم وزراعة مأهولة، تحفظ بيوتها ومساجدها ذاكرة العصر الصليحي. اليوم تواجه زحفاً عمرانياً بالإسمنت يهدد طابعها والمدرجات المحيطة، وقد أُدرجت على القائمة التمهيدية لليونسكو سنة 2025. وبقيت جبلة بعد ذلك مدينة صغيرة هادئة تحفظ طابعها، يقصدها الباحثون والزوار لتتبع سيرة الملكة أروى ومعالم عصرها، بينما استمرت الزراعة في مدرجاتها وأوديتها مصدر عيش أساسياً لأهلها، وارتبط اسمها في الذاكرة اليمنية بالعلم والحكم الرشيد وجمال الطبيعة مجتمعة في مكان واحد نادراً ما يتكرر مثله.",
+      "architecture": "بيوت حجرية شاهقة تشبه الأبراج، يصل بعضها إلى ستة أو سبعة طوابق، مزخرفة بالجص والأبواب الخشبية المنحوتة، تتخللها أزقة ضيقة ومساجد عديدة أبرزها جامع الملكة أروى وقبة الزوم. تحيط بها مدرجات زراعية وسواقي وقنوات ري قديمة ونهرا واديين، في مشهد ثقافي يدمج العمارة بالطبيعة الخضراء وجبل التعكر المشرف عليها. وتتوزع المساجد والمدارس القديمة بين البيوت، وتخترق المدينة سواقٍ مائية تروي البساتين، فيما يمنحها موقعها بين الواديين هواءً عليلاً وماءً عذباً اشتهرت بهما، وتشكل المدرجات الخضراء حولها إطاراً طبيعياً يكمل صورتها التاريخية ويبرز انسجام بنائها الحجري مع بيئتها الجبلية الخصبة المحيطة بها من كل الجهات.",
+      "significance": "جبلة شاهد فريد على دولة الصليحيين وعلى حكم الملكة أروى، إحدى أشهر حاكمات اليمن والعالم الإسلامي. إدراجها على القائمة التمهيدية لليونسكو 2025 يعكس قيمتها العالمية المحتملة كمدينة إسلامية تقليدية مأهولة ضمن مشهد مدرجات حي. وحمايتها من البناء العشوائي بالإسمنت أولوية عاجلة، لأن تشويه نسيجها أو مدرجاتها يهدد فرص ترشيحها للتراث العالمي ويطمس شاهداً نادراً على عصر الصليحيين وملكة من أشهر حاكمات التاريخ الإسلامي كله.",
+      "facts": [
+        "تقع على بعد نحو 6–7 كم جنوب غرب مدينة إب بحسب UNESCO والمصادر المحلية",
+        "لُقّبت بمدينة النهرين لوقوعها بين مجريين مائيين",
+        "كانت عاصمة الدولة الصليحية التي دامت نحو 91 عاماً (1047–1138م)",
+        "أُدرجت على القائمة التمهيدية للتراث العالمي لليونسكو في 20 يونيو 2025 برقم 6863",
+        "فيها قصر الملكة أروى (دار العز) وتروي الروايات الشعبية أنه كان 360 غرفة، وهي رواية غير مؤكدة أثرياً"
+      ],
+      "sources": [
+        {
+          "title": "Jiblah city – UNESCO World Heritage Centre Tentative List 6863",
+          "url": "https://whc.unesco.org/en/tentativelists/6863/"
+        },
+        {
+          "title": "جامع وضريح الملكة أروى ذاكرة الدولة الصليحية – صحيفة الخليج",
+          "url": "https://www.alkhaleej.ae/2008-11-27/%D8%AC%D8%A7%D9%85%D8%B9-%D9%88%D8%B6%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A9-%D8%A3%D8%B1%D9%88%D9%89-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A%D8%A9/%D9%85%D9%84%D8%AD%D9%82-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D9%84%D9%84%D8%AD%D9%8A%D8%A7%D8%A9/%D9%85%D9%84%D8%A7%D8%AD%D9%82-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2004.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla_(Yemen).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla,_Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla_01.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_-_49222204591.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2004.jpg?width=900",
+          "title": "Jibla 04.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla_04.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla_(Yemen).jpg?width=900",
+          "title": "Jibla (Yemen).jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla_(Yemen).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla,_Yemen.jpg?width=900",
+          "title": "Jibla, Yemen.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla,_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla_01.jpg?width=900",
+          "title": "Jibla 01.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla_01.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_-_49222204591.jpg?width=900",
+          "title": "Yemen - 49222204591.jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen_-_49222204591.jpg"
+        }
+      ]
     },
     {
       "id": "queen-arwa-mosque",
@@ -154,14 +788,87 @@
       "name": "جامع الملكة أروى",
       "city": "إب",
       "shortDescription": "جامع تاريخي في جبلة ينسب إلى الملكة أروى الصليحي، من أهم آثار إب الإسلامية.",
-      "description": "جامع الملكة أروى بنت أحمد الصليحي في مدينة جبلة من أهم الآثار الإسلامية في اليمن، ويُنسب بناؤه إلى الملكة أروى التي حكمت اليمن في عهد الدولة الصليحية ونقلت عاصمتها إلى جبلة. بُني الجامع على ربوة في وسط المدينة ويحتفظ بعناصره المعمارية والزخرفية المتأثرة بالعمارة الفاطمية، وتعلوه مئذنتان، ويضم ضريح الملكة أروى.",
+      "description": "جامع الملكة أروى في قلب جبلة، ببياضه المتوهج ومئذنتيه، هو أبرز معالم العصر الصليحي في اليمن ويرتبط بسيرة الملكة أروى بنت أحمد الصليحي. يضم ضريحها، فهو جامع ومزار وذاكرة دولة في آن واحد.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2C%20Yemen%20%2815452313647%29.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Jibla,_Yemen_(15452313647).jpg",
       "mapUrl": "",
       "lat": 13.92208,
       "lng": 44.14594,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "بُني بأمر الملكة أروى بعد انتقالها إلى جبلة؛ تذكر المصادر تحويل دار العز الأول إلى جامع نحو 480هـ/1087م، وتؤرخه UNESCO بنحو 1088م، بينما تضع بعض الصفحات سنة 1111م، فالتاريخ الدقيق غير محسوم.",
+      "history": "ارتبط الجامع بانتقال الملكة أروى والمكرّم أحمد إلى جبلة واتخاذها عاصمة للصليحيين، إذ أمرت بتحويل دار العز الأول إلى جامع ينسب إليها، فصار مركز المدينة الديني والسياسي. عكس بناؤه صلات الدولة الصليحية الإسماعيلية بالخلافة الفاطمية في مصر، وتأثرت عناصره بالعمارة الفاطمية. حكمت أروى اليمن عقوداً طويلة ولُقّبت بالسيدة الحرة وبلقيس الصغرى، واشتهرت بالعلم والإدارة، وأوصت أن تُدفن في جامعها بجبلة، فهيأت موضع ضريحها فيه. بقي الجامع قائماً محتفظاً بكثير من عناصره المعمارية والزخرفية عبر قرون من الترميمات، وما يزال يصلى فيه ويُزار ضريحها، شاهداً على حضور المرأة في تاريخ الحكم اليمني. وظل الجامع عبر القرون مركزاً للصلاة والتعليم والزيارة، تتعاقب عليه الترميمات دون أن يفقد هويته، حتى صار اليوم أشهر معالم جبلة وأول ما تقع عليه عين الزائر ببياضه ومئذنتيه، ويربط أهل المدينة بينه وبين ذاكرة ملكتهم التي ما تزال حاضرة في وجدانهم وحكاياتهم المتوارثة حتى الآن.",
+      "architecture": "جامع مستطيل يتوسطه فناء مكشوف أبعاده نحو 17.80×20 متراً تحيط به أربعة أروقة، ومحرابه في الجدار الشمالي تجويف بعمق نحو 85 سم يعلوه عقد مدبب على عمودين مزخرفين. له مئذنتان في الجهة الجنوبية، الشرقية بقاعدة حجرية مربعة يعلوها بدن آجري من ستة عشر ضلعاً، ويقع ضريح الملكة في الركن الشمالي الغربي منه. ويجمع بناؤه بين الحجر والآجر والجص الأبيض الذي يمنحه إشراقه المميز، وتزين داخله زخارف نباتية وهندسية وكتابية تعكس ذوق العصر الصليحي وصلاته الفنية بمصر الفاطمية، بينما يمنح الفناء المكشوف المصلين ضوءاً وهواءً ويصل أروقة الجامع بعضها ببعض في تخطيط واضح بسيط.",
+      "significance": "يُعد الجامع وضريح أروى أهم أثر باقٍ من آثار الدولة الصليحية، ودليلاً مادياً على عمارة فاطمية التأثير في اليمن وعلى مكانة ملكة حكمت بلاداً واسعة. قيمته تاريخية ومعمارية ورمزية تتجاوز جبلة إلى ذاكرة اليمن الإسلامية كلها. وهو أيضاً دليل على دور النساء في العمارة والحكم في اليمن الوسيط، إذ لم يكن بناءً دينياً فحسب بل إعلاناً عن شرعية دولة وحضور ملكة جمعت بين العلم والسياسة والعمران في آن واحد.",
+      "facts": [
+        "يقع في مدينة جبلة التاريخية جنوب غرب إب",
+        "لُقّبت أروى بالسيدة الحرة وبلقيس الصغرى",
+        "حكمت فعلياً من 477هـ/1085م حتى 532هـ/1138م بحسب المصادر",
+        "للجامع مئذنتان وفناء مكشوف تحيط به أربعة أروقة",
+        "ضريحها في الركن الشمالي الغربي من الجامع وقد هيأته في حياتها بحسب المصادر"
+      ],
+      "sources": [
+        {
+          "title": "مسجد الملكة أروى بنت أحمد الصليحي – ويكيبيديا العربية",
+          "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A"
+        },
+        {
+          "title": "Jiblah city – UNESCO Tentative List",
+          "url": "https://whc.unesco.org/en/tentativelists/6863/"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2C%20Yemen%20%2815452313647%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Arwa_Mosque_-_Jibla.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla,_Mosque_of_Queen_Arwa_bint_Ahmad_al%E2%80%91Sulayhi.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Courtyard_Queen_Arwa_Mosque.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%AE%D9%84_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2C%20Yemen%20%2815452313647%29.jpg?width=900",
+          "title": "Jibla, Yemen (15452313647).jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla,_Yemen_(15452313647).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Arwa_Mosque_-_Jibla.jpg?width=900",
+          "title": "Queen Arwa Mosque - Jibla.jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Queen_Arwa_Mosque_-_Jibla.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla.jpg?width=900",
+          "title": "Jibla.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla,_Mosque_of_Queen_Arwa_bint_Ahmad_al%E2%80%91Sulayhi.jpg?width=900",
+          "title": "Jibla, Mosque of Queen Arwa bint Ahmad al‑Sulayhi.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla,_Mosque_of_Queen_Arwa_bint_Ahmad_al%E2%80%91Sulayhi.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Courtyard_Queen_Arwa_Mosque.jpg?width=900",
+          "title": "Courtyard Queen Arwa Mosque.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_Queen_Arwa_Mosque.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%AE%D9%84_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg?width=900",
+          "title": "داخل مسجد الملكة أروى بنت أحمد الصليحي.jpg",
+          "author": "Mr.FarFar",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%AE%D9%84_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg"
+        }
+      ]
     },
     {
       "id": "hisn-hub",
@@ -170,7 +877,7 @@
       "name": "حصن حب",
       "city": "إب",
       "shortDescription": "حصن تاريخي شهير في مديرية بعدان يشرف على أودية وقرى واسعة.",
-      "description": "حصن حب في مديرية بعدان من أشهر حصون محافظة إب وأهم معاقل اليمن التاريخية، وتعود نشأته إلى العصر الحميري ثم ازدهر في العصر الإسلامي. يقع الحصن على قمة جبل شاهق، له سور وبوابة واحدة، ويضم مباني وخزانات مياه ومدافن حبوب ومسجداً وحماماً ومعصرة، ويشرف على مساحة واسعة من الأودية والقرى والمدرجات الزراعية في بعدان.",
+      "description": "حصن حَبّ قلعة جبلية منيعة فوق قمة في مديرية بعدان شرق إب، تشرف على قرى ووديان ومدرجات خضراء واسعة. يُوصف بأنه من أمنع معاقل اليمن وأصعبها مرتقى، ويجمع أسواراً حجرية ومدافن حبوب وبرك ماء ومسجداً في مشهد طبيعي آسر.",
       "image": "images/hisn-hub/hisn-hub-1.jpg",
       "images": [
         "images/hisn-hub/hisn-hub-1.jpg",
@@ -185,7 +892,81 @@
       "lat": 13.97246,
       "lng": 44.24702,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "غير محسوم؛ تنسبه كتابات محلية إلى العصر الحميري وإلى القيل يريم ذي رعين دون دليل نقشي أو حفري منشور يحسم ذلك، بينما أوضح دليل تاريخي لبناء/إعادة تحصين قائم يعود إلى العصر الأيوبي أواخر القرن السادس الهجري على يد طغتكين بن أيوب.",
+      "history": "ارتبط حصن حب بصراع القوى على مرتفعات وسط اليمن؛ فتذكر المصادر أنه كان في حيازة الأمير الزريعي زياد بن حاتم، ثم استولى عليه سيف الإسلام طغتكين بن أيوب نحو 576–577هـ بعد أخذه التعكر، ونقلت دراسة أكاديمية عن ابن الديبع قوله «ثم بنى حصن حب». قبله وبعده تنازعته قوى الصليحيين والزريعيين والأيوبيين، ثم انطلق منه الملك المظفر يوسف بن عمر الرسولي في القرن السابع الهجري للسيطرة على المناطق الجبلية بعد مقتل والده، ودخل ضمن نفوذ الرسوليين ثم الطاهريين في بعدان بحسب مصادر محلية، قبل أن يعيد العثمانيون في غزوهم الأول بناء أسواره ويستخدموه حصناً عسكرياً، ثم سيطر عليه الأئمة ورمموه. وظل لقرون مخزناً آمناً للحبوب والغذاء في مدافن صخرية، ورمزاً للمقاومة، حتى صار اليوم مزاراً تاريخياً يحتاج توثيقاً وترميماً علمياً. وتروي المصادر المحلية أن الوصول إليه كان شاقاً عبر طريق متعرجة ودرج حجري طويل، وأن موقعه المشرف جعله عيناً ترصد القوافل والقرى والوديان، فتنافس عليه الحكام لا لقيمته العسكرية فقط بل لكونه مخزن غذاء آمناً يصعب اقتحامه في زمن الحروب والحصارات المتكررة على المنطقة.",
+      "architecture": "سور حجري طويل على حافة القمة من الجهتين الشرقية والجنوبية تتخلله أبراج نصف دائرية للحراسة، بينما تشكل المنحدرات الشاهقة شمالاً وغرباً تحصيناً طبيعياً، وله بوابة واحدة جنوبية مقوسة. يضم قصراً/مبنى رئيسياً من ثلاثة طوابق، ومسجداً صغيراً مقبباً، وحماماً ومعصرة زيوت، وبركاً وخزانات لمياه المطر، ومدافن حبوب منحوتة في الصخر، وسط مدرجات وقرى بعدان الخضراء. وتحيط به من الأسفل قرى ومدرجات خضراء ورياض غناء طوال العام، وتقابله جبال التعكر والمنار، فيبدو من بعيد كأنه خطيب قوم التفّت حوله القرى والهضاب النضرة، وهو وصف تكرر في كتابات المؤرخين عن مناعته وجمال موقعه الطبيعي الفريد في بعدان كلها.",
+      "significance": "حصن حب نموذج بارز للعمارة العسكرية اليمنية التي تستثمر التضاريس، وشاهد على صراعات الصليحيين والزريعيين والأيوبيين والرسوليين والعثمانيين على وسط اليمن. قيمته في موقعه ومكوناته الدفاعية والتخزينية وارتباطه بذاكرة بعدان وذي رعين. ويمثل اليوم فرصة لسياحة تراثية وطبيعية مسؤولة في بعدان إذا وُثّق ورُمّم علمياً، بدل بقائه معرضاً للانهيار والعبث وفقدان مكوناته النادرة من مدافن وبرك وأسوار شاهدة على قرون طويلة.",
+      "facts": [
+        "يقع في مديرية بعدان شرق مدينة إب ويشرف على بعدان والشعر",
+        "ارتفاعه مختلف فيه بشدة: تذكر مصادر 2200م وأخرى نحو 3200–3300م، فلا يُجزم برقم",
+        "له بوابة واحدة وسور شرقي وجنوبي وتحصين طبيعي شمالاً وغرباً",
+        "يضم مسجداً وحماماً ومعصرة وبرك ماء ومدافن حبوب صخرية",
+        "نقلت دراسة عن ابن الديبع أن طغتكين بن أيوب بنى/حصّن الحصن أواخر القرن السادس الهجري",
+        "تنسب روايات محلية قبر يريم ذي رعين إليه، وهي غير محسومة أثرياً"
+      ],
+      "sources": [
+        {
+          "title": "حصن حب التاريخي في جبل بعدان – تقرير يستند لدراسة أكاديمية عن العمارة الحربية الأيوبية",
+          "url": "https://www.yamanyoon.com/?p=459536"
+        },
+        {
+          "title": "The invincible Hab Fort – Yemen Times 2006",
+          "url": "https://yementimes.com/the-invincible-hab-fort-archives2006-934-culture/"
+        },
+        {
+          "title": "حصن حب متحف معلق – صحيفة الخليج",
+          "url": "https://www.alkhaleej.ae/node/100146"
+        },
+        {
+          "title": "أشهر الحصون اليمنية والتاريخية في مديرية بعدان – الجمهورية عبر يمرس",
+          "url": "https://www.yemeress.com/algomhoriah/2090538"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "images/hisn-hub/hisn-hub-1.jpg",
+          "title": "images/hisn-hub/hisn-hub-1.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": ""
+        },
+        {
+          "url": "images/hisn-hub/hisn-hub-2.jpg",
+          "title": "images/hisn-hub/hisn-hub-2.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": ""
+        },
+        {
+          "url": "images/hisn-hub/hisn-hub-3.jpg",
+          "title": "images/hisn-hub/hisn-hub-3.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": ""
+        },
+        {
+          "url": "images/hisn-hub/hisn-hub-4.jpg",
+          "title": "images/hisn-hub/hisn-hub-4.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": ""
+        },
+        {
+          "url": "images/hisn-hub/hisn-hub-5.jpg",
+          "title": "images/hisn-hub/hisn-hub-5.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": ""
+        },
+        {
+          "url": "images/hisn-hub/hisn-hub-6.jpg",
+          "title": "images/hisn-hub/hisn-hub-6.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": ""
+        }
+      ]
     },
     {
       "id": "al-mashna-waterfall",
@@ -194,14 +975,63 @@
       "name": "شلال المشنة",
       "city": "إب",
       "shortDescription": "شلال شهير ينحدر من جبل بعدان على أطراف مدينة إب.",
-      "description": "شلال المشنة من أجمل المواقع الطبيعية في محافظة إب وأقربها إلى المدينة، ينحدر من مرتفعات جبل بعدان ليصب قرب الأحياء الشرقية لمدينة إب. تغذيه ينابيع الجبل ومياه الأمطار، فيزداد تدفقه في موسم الأمطار، ويقصده الزوار من إب والمحافظات المجاورة للاستمتاع بمنظر الماء والخضرة المحيطة.",
+      "description": "شلال المشنة متنزه طبيعي قريب من قلب مدينة إب، يتدفق من سفوح جبل بعدان شرق المدينة وسط خضرة دائمة. يقصده الزوار طوال العام، ويبلغ ذروة جماله في موسم الأمطار حين تفيض مياهه القادمة من شعاب بعدان.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Mashnah%20Waterfal%20-%20Ibb.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Al-Mashnah_Waterfal_-_Ibb.jpg",
       "mapUrl": "",
       "lat": 13.97347,
       "lng": 44.19866,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "معلم طبيعي لا تاريخ تأسيس له؛ تشكل بفعل مياه ينابيع وشعاب جبل بعدان وانحدارها نحو مدينة إب، ولا توجد مصادر موثوقة تؤرخ تشكله الجيولوجي بدقة.",
+      "history": "ارتبط شلال المشنة بحياة مدينة إب ومدرجات بعدان، إذ تغذيه ينابيع الجبل بالمياه العذبة طوال العام بحسب تقارير محلية، وتزداد غزارته صيفاً مع أمطار المرتفعات الوسطى التي جعلت إب «اللواء الأخضر». كان وما يزال متنفساً طبيعياً لأهل المدينة وزوارها لقربه من مركزها، فيتحول في موسم المطر إلى مزار مكتظ. لم تطرأ عليه إنشاءات كبيرة، فبقي على طبيعته البكر، لكن التقارير الحديثة تشكو افتقاره للمرافق والخدمات الأساسية كالاستراحات ودورات المياه والإضاءة، رغم كونه من أبرز معالم المحافظة السياحية، ما يجعل حمايته وتنظيم زيارته ضرورة للحفاظ على جماله. ويزداد إقبال الناس عليه في الأعياد وعطل نهاية الأسبوع، حيث تجلس العائلات في أفياء الخضرة قرب الماء، ويلعب الأطفال في مجراه، بينما يوثق الزوار صوره وينشرونها فتزداد شهرته، رغم غياب تنظيم رسمي يحمي المكان من النفايات والعبث ويوفر حداً أدنى من السلامة والخدمات للزائرين القادمين من محافظات بعيدة أحياناً.",
+      "architecture": "ينحدر الماء من أعلى جبل بعدان عبر منحدرات صخرية خضراء في سفح الجبل بمديرية المشنة شرق إب، محاطاً بجبال ومدرجات وخضرة كثيفة وإطلالة على المدينة. طبيعته بكر بلا منشآت تذكر، وتتغير غزارة تدفقه بين موسم الأمطار وبقية العام مع بقاء ينابيعه مغذية له. وتتشكل حول مجراه برك صغيرة وتجمعات مائية بين الصخور، وتظلله أشجار ونباتات جبلية كثيفة تنتعش بأمطار الصيف، فيما يمنح صوت الماء المتدفق وبرودة الهواء المكان طابعاً منعشاً يختلف تماماً عن صخب شوارع المدينة القريبة منه أسفل الجبل مباشرة.",
+      "significance": "الشلال رمز لطبيعة إب المائية الخضراء ومتنفس قريب لسكان مدينة مكتظة، وقيمته بيئية وسياحية في آن. الحفاظ على نقاء مياهه ومحيطه دون تشويه عمراني شرط لبقائه وجهة طبيعية أصيلة. وتنظيمه كمتنزه طبيعي بخدمات بسيطة وحماية لمياهه من التلوث يمكن أن يحوله إلى مورد سياحي محلي مستدام دون إفساد طبيعته البكر التي هي سر جاذبيته الأولى والأهم.",
+      "facts": [
+        "يقع في سفح جبل بعدان بمديرية المشنة شرق مدينة إب",
+        "تغذيه ينابيع جبل بعدان طوال العام بحسب تقارير محلية",
+        "تزداد مياهه في موسم الأمطار الصيفي",
+        "قربه من مركز المدينة يجعله خيار النزهة الأول لأهل إب",
+        "تشكو تقارير 2023 من افتقاره للخدمات والمرافق السياحية"
+      ],
+      "sources": [
+        {
+          "title": "إب.. شلال المشنة متنزه طبيعي آسر يفتقر للخدمات – يمن شباب نت 2023",
+          "url": "https://www.yemen-shabab.com/reports/87352"
+        },
+        {
+          "title": "أجمل شلالات محافظة إب – إب7برس",
+          "url": "https://ibb7.org/2025/02/21/%D8%A3%D8%AC%D9%85%D9%84-%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A5%D8%A8-%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B7%D8%A8%D9%8A/"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Mashnah%20Waterfal%20-%20Ibb.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_District_-_waterfall_-_Ibb.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_waterfall_-_Panorama_360%C2%B0.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Mashnah%20Waterfal%20-%20Ibb.jpg?width=900",
+          "title": "Al-Mashnah Waterfal - Ibb.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Mashnah_Waterfal_-_Ibb.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_District_-_waterfall_-_Ibb.jpg?width=900",
+          "title": "Al Mashannah District - waterfall - Ibb.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_District_-_waterfall_-_Ibb.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_waterfall_-_Panorama_360%C2%B0.jpg?width=900",
+          "title": "Al Mashannah waterfall - Panorama 360°.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_waterfall_-_Panorama_360%C2%B0.jpg"
+        }
+      ]
     },
     {
       "id": "wadi-bana",
@@ -210,14 +1040,83 @@
       "name": "وادي بنا",
       "city": "إب",
       "shortDescription": "من أشهر أودية اليمن وأخصبها، يمر بمديرية السدة في إب بشلالاته ومياهه الدائمة.",
-      "description": "وادي بنا من أشهر أودية اليمن وأخصبها، يبدأ من مرتفعات مديرية السدة بمحافظة إب ويمر بقرى ريفية ومدرجات زراعية خضراء. يشتهر الوادي بشلالاته المتدفقة عبر طبقات صخرية متدرجة وبركه الصافية ومياهه العذبة الدائمة، ويُعد شرياناً زراعياً يروي مساحات واسعة من المحاصيل.",
+      "description": "وادي بنا من أشهر أودية اليمن وأخصبها، تنحدر مياهه من مرتفعات إب ويريم عبر السدة ودمت حتى دلتا أبين والبحر العربي. شلالاته وبركه ومزارعه الخضراء تجعله شريان حياة زراعياً وسياحياً لوسط اليمن وجنوبه.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Bana%20Waterfall%20-%20%D8%B4%D9%84%D8%A7%D9%84%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A8%D9%86%D8%A7%20-%20panoramio.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Wadi_Bana_Waterfall_-_%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio.jpg",
       "mapUrl": "",
       "lat": 14.14072,
       "lng": 44.39807,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "وادٍ طبيعي قديم لا تأسيس له؛ ذكره الهمداني في «صفة جزيرة العرب» ضمن مآتي وادي أبين من أرض رعين، ما يدل على معرفة تاريخية مبكرة بمجراه وروافده.",
+      "history": "تشكل وادي بنا من مساقط مرتفعات إب وبلاد يريم وجبال بني مسلم وظفار والمنار وبعدان، وتلتقي روافده أسفل قاع الحقل ثم تمر بمضايق نحو وادي دمت المشهور بحماماته المعدنية، وتنضم إليه أودية خبان وجبن ورداع والسوادية ويافع، حتى ينتهي في دلتا أبين بخنفر ويصب في البحر العربي. عرفه الجغرافيون العرب القدامى، وارتبطت به زراعة دلتا أبين التي عُدت سلة غذاء تاريخية، وبمشاريع ري وسدود مقترحة في العصر الحديث. في مديرية السدة بإب يشتهر شلاله ومساقطه المتدرجة وبركه الصافية، ويروي مزارع قمح وشعير وذرة، فهو في آن معلم طبيعي ومورد مائي استراتيجي تتقاسمه محافظات عدة. وارتبطت حياة القرى على ضفافه بالزراعة المروية وتربية المواشي وطواحين الماء قديماً، بينما صارت شلالاته وبركه مقصداً للسباحة والاستجمام والتصوير، خاصة في موسم الأمطار حين يفيض مجراه وتخضر ضفافه، فيجمع الوادي بين وظيفة اقتصادية حيوية وجمال طبيعي يجذب زواراً من داخل اليمن وخارجه كل عام.",
+      "architecture": "مجرى طويل متعرج بين جبال ومدرجات وقرى ريفية، تتخلله مساقط مائية متتالية على طبقات صخرية متدرجة تشكل بركاً صافية، خاصة في السدة. تحف به مزارع خصبة وخضرة دائمة على ضفافه، ويتحول جنوباً إلى سهول دلتا أبين الرسوبية الواسعة قبل البحر. وتتنوع تضاريسه من مضايق جبلية ضيقة في أعاليه إلى أودية أوسع مفتوحة على المزارع، وتغذيه روافد موسمية ودائمة تجعل جريانه مستمراً في أجزاء منه طوال العام، بينما ترسم المدرجات والقرى الحجرية على سفوحه مشهداً ريفياً يمنياً أصيلاً متكامل العناصر.",
+      "significance": "وادي بنا شريان مائي يربط مرتفعات إب بدلتا أبين، وقيمته زراعية وبيئية وسياحية نادرة في بلد يعاني شح المياه. حماية منابعه وترشيد ريّه يحفظان خصوبة أراضٍ واسعة وذاكرة زراعية ممتدة منذ القدم. وإدارته الرشيدة بين المحافظات التي يمر بها ضرورة بيئية واقتصادية، لأن أي تلوث أو استنزاف في أعاليه ينعكس مباشرة على مزارع دلتا أبين وحياة سكانها في الأسفل.",
+      "facts": [
+        "تبدأ مساقطه العليا من مرتفعات إب وبلاد يريم بحسب دراسات هيدرولوجية",
+        "يمر بوادي دمت وينتهي في دلتا أبين ثم البحر العربي",
+        "ذكره الهمداني ضمن مصادر وادي أبين من أرض رعين",
+        "شلاله في مديرية السدة من أبرز معالم إب الطبيعية",
+        "يروي مساحات زراعية واسعة في دلتا أبين مع وادي حسان"
+      ],
+      "sources": [
+        {
+          "title": "محافظة أبين والمنظومة الهيدرولوجية: وادي بنا – بيئة أبوظبي (دراسة تحليلية)",
+          "url": "https://abudhabienv.ae/%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d8%a3%d8%a8%d9%8a%d9%86-%d9%88%d8%ad%d9%84%d9%85-%d8%a7%d9%84%d9%87%d8%b1%d9%88%d8%a8-%d9%85%d9%86-%d9%83%d9%88%d8%a7%d8%b1%d8%aa-%d8%a7%d9%84%d8%aa%d8%ba%d9%8a/"
+        },
+        {
+          "title": "صفة جزيرة العرب للهمداني – ذكر بنا وأبين",
+          "url": "https://islamarchive.cc/ketab_content/54898/p-152"
+        },
+        {
+          "title": "شلال وادي بنا – موقع السياحة اليمنية",
+          "url": "https://yementourism.org/index.php/discover/ab/shlal_oady_bna_gohr_altbyaa_almtdfk_fy_klb_alymn"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Bana%20Waterfall%20-%20%D8%B4%D9%84%D8%A7%D9%84%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A8%D9%86%D8%A7%20-%20panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(1).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(2).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Bana%20Waterfall%20-%20%D8%B4%D9%84%D8%A7%D9%84%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A8%D9%86%D8%A7%20-%20panoramio.jpg?width=900",
+          "title": "Wadi Bana Waterfall - شلال وادي بنا - panoramio.jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Bana_Waterfall_-_%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio.jpg?width=900",
+          "title": "Wadi Bana - وادي بنا - panoramio.jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(1).jpg?width=900",
+          "title": "Wadi Bana - وادي بنا - panoramio (1).jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(1).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(2).jpg?width=900",
+          "title": "Wadi Bana - وادي بنا - panoramio (2).jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(2).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg?width=900",
+          "title": "شلال وادي بنا.jpg",
+          "author": "DevAhmedHasan",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg"
+        }
+      ]
     },
     {
       "id": "mashwara-park",
@@ -226,14 +1125,48 @@
       "name": "منتزه مشورة",
       "city": "إب",
       "shortDescription": "منتزه جبلي غرب مدينة إب يطل على وديان وقرى ريف إب الخضراء.",
-      "description": "منتزه مشورة يقع غرب مدينة إب على قمة جبل مرتفع، ويُعد من أشهر متنزهات المحافظة وإطلالاتها. من قمته تمتد المناظر على وديان خضراء وقرى ريف إب ومديريات العدين وحبيش وجبلة، وتغطي المنطقة الضباب والسحب في مواسم الأمطار، ما يجعله مقصداً محبباً للعائلات والزوار.",
-      "image": "",
+      "description": "منتزه مشورة شرفة جبلية غرب مدينة إب تطل على أودية العدين وريف إب وسلاسل جبلية لا تنتهي. في موسم الأمطار تكسو الخضرة والضباب مرتفعاته، فيغدو من أجمل متنفسات المدينة وإطلالاتها البانورامية.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B4%D9%88%D8%B1%D9%87_%D8%A7%D9%84%D9%85%D8%A8%D9%87%D8%AC%D8%A9.jpg?width=900",
       "imageSource": "",
       "mapUrl": "",
       "lat": 13.97123,
       "lng": 44.104,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "منتزه طبيعي حديث التهيئة؛ لا تاريخ تأسيس موثق له، وتذكر وكالة سبأ مشروع ترميم وتحسين منتجع مشورة السياحي سنة 2010، ما يدل على وجوده قبل ذلك دون سنة إنشاء محسومة.",
+      "history": "عُرفت مشورة قرية ومنطقة في عزلة ثواب أعلى بمديرية إب/ريف إب، واشتهرت شرفتها المرتفعة بإطلالتها الواسعة على العدين والجبلين والشهلي. مع نمو السياحة الداخلية في إب صارت متنزهاً يقصده الزوار للاستمتاع بالهواء البارد والمناظر الخضراء، وأُنشئت فيه مرافق بسيطة كشاليه وحديقة ألعاب، وارتبط بطريق مشورة–الجبلين–العدين السياحي البالغ نحو 15 كم الذي أعيد تأهيله في مشاريع لاحقة. بقيت بنيته التحتية محدودة وطريقه غير مكتمل الإسفلت في أجزاء منه بحسب تقارير محلية، لكنه يحتفظ بجاذبيته الطبيعية خاصة صيفاً حين تمتلئ الأودية تحته بالخضرة والسحب المنخفضة. ويقصده أهل إب خاصة في أمسيات الصيف وعطل نهاية الأسبوع هرباً من ازدحام المدينة، فيجلسون على شرفته الواسعة يراقبون السحب المنخفضة وهي تعبر الأودية أسفلهم، ويلتقطون صوراً لغروب الشمس فوق سلاسل العدين، بينما تنتشر حوله استراحات بسيطة تخدم الزوار في مواسم الإقبال المتزايد عليه كل عام.",
+      "architecture": "رأس جبل مرتفع غرب إب بنحو 5 كم، تذكر مصادر محلية ارتفاعه بنحو 2300 متر دون تحقق رسمي، تنحدر غرباً أودية سحيقة ووعرة نحو العدين. شرفة طويلة مفتوحة الأفق بلا حواجز، فيها شاليه وحديقة ألعاب ومساحات خضراء، تحيط بها قرى ومدرجات وسلاسل جبلية متتابعة. وتغطي سفوحه في موسم المطر خضرة كثيفة وأعشاب جبلية، ويلف قمته الضباب صباحاً فيمنحها برودة منعشة حتى في ذروة الصيف، بينما تبدو القرى والمدرجات أسفله كلوحة مصغرة متدرجة الألوان بين الأخضر والبني تحت سماء واسعة مفتوحة.",
+      "significance": "قيمة مشورة في إطلالتها النادرة على أودية العدين وريف إب، كونها متنفساً قريباً من المدينة يجمع الهواء البارد والمنظر الواسع. تطويره بخدمات خفيفة تحترم طبيعته يمكن أن يجعله وجهة سياحة بيئية مهمة للمحافظة. وهو نموذج لسياحة الإطلالات الجبلية التي تشتهر بها إب، وحماية أفقه من البناء العشوائي شرط أساسي لبقاء قيمته، لأن جماله كله في اتساع منظره وصفاء هوائه.",
+      "facts": [
+        "يقع غرب مدينة إب بنحو 5 كم بحسب دليل محلي",
+        "يتبع إدارياً مديرية ريف إب بحسب صحيفة الثورة",
+        "يطل على أودية العدين والشهلي والجبلين",
+        "فيه شاليه وحديقة ألعاب بحسب تقرير 2017",
+        "طريق مشورة–العدين السياحي نحو 15 كم بحسب سبأ",
+        "مصادره قليلة وغير رسمية غالباً، وأرقام ارتفاعه غير مؤكدة"
+      ],
+      "sources": [
+        {
+          "title": "شرفة مشورة بإب.. إطلالة الجمال والفضاءات الفسيحة – الثورة نت 2017",
+          "url": "https://althawrah.ye/archives/454259"
+        },
+        {
+          "title": "محافظ إب يطلع على مشروع منتجع مشورة السياحي – سبأ عبر يمرس 2010",
+          "url": "https://www.yemeress.com/sabanet/215367"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B4%D9%88%D8%B1%D9%87_%D8%A7%D9%84%D9%85%D8%A8%D9%87%D8%AC%D8%A9.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B4%D9%88%D8%B1%D9%87_%D8%A7%D9%84%D9%85%D8%A8%D9%87%D8%AC%D8%A9.jpg?width=900",
+          "title": "مشوره المبهجة.jpg",
+          "author": "Hamde7yahia",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B4%D9%88%D8%B1%D9%87_%D8%A7%D9%84%D9%85%D8%A8%D9%87%D8%AC%D8%A9.jpg"
+        }
+      ]
     },
     {
       "id": "jabal-badan",
@@ -242,14 +1175,47 @@
       "name": "جبل بعدان",
       "city": "إب",
       "shortDescription": "جبل شهير يطل على مدينة إب من الشرق، بمدرجاته وقراه وحصونه.",
-      "description": "جبل بعدان جبل مشهور في مديرية بعدان بمحافظة إب، يطل على مدينة إب من الجهة الشرقية. تنتشر على سفوحه المدرجات الزراعية والقرى والحصون التاريخية كحصن حب، وتجري فيه العيون والينابيع التي تغذي شلال المشنة، وتكسوه الخضرة طوال العام بفضل أمطار المحافظة الغزيرة.",
-      "image": "",
+      "description": "جبل بعدان جبل مشهور شرق مدينة إب، تكسوه المدرجات الخضراء والقرى والحصون، وينبع من سفوحه شلال المشنة. هو قلب مديرية بعدان وذاكرتها، يجمع الطبيعة الخصبة بالتاريخ الحميري والإسلامي وحصن حب الشامخ.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D9%85%D8%A7%D9%84_2.jpg?width=900",
       "imageSource": "",
       "mapUrl": "",
       "lat": 13.96667,
       "lng": 44.25,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "جبل طبيعي قديم؛ تُنسب تسميته في معاجم البلدان إلى بعدان بن جشم من نسل حمير بن سبأ، وهي نسبة تراثية غير محسومة علمياً، ولا تاريخ لتشكله الجيولوجي في المصادر المتاحة.",
+      "history": "ارتبط جبل بعدان ببلاد ذي رعين وحمير، ثم صار في العصر الإسلامي ضمن مناطق نفوذ الصليحيين فالزريعيين فالرسوليين فالطاهريين بحسب مصادر محلية، لما له من موقع حصين وخصوبة ومياه. على قممه وسفوحه قامت حصون كحصن حب وحصن المنار، وقرى معلقة ومدرجات زراعية أنتجت الحبوب والفواكه، وسواقٍ وعيون غذت الزراعة والاستيطان. ظل الجبل ممراً ومشرفاً على مدينة إب شرقاً وعلى وديان الشعر والسبرة، وشهد صراعات الدول الوسيطة والعثمانيين على حصونه. اليوم هو رمز طبيعة بعدان الخضراء ومقصد للزوار، لكنه يواجه تحديات الإهمال والزحف العمراني على مدرجاته وحصونه التاريخية. وارتبطت حياة سكانه بالمدرجات التي بنوها جيلاً بعد جيل على سفوحه الوعرة، يزرعونها حبوباً وفاكهة وبناً في بعض مناطقه، وتسقيها العيون والسواقي، بينما حمت حصونه قراهم ومخازنهم، فصار الجبل منظومة عيش متكاملة لا مجرد قمة صخرية، وما يزال أهله يحملون اسم بعدان هوية وانتماءً راسخاً.",
+      "architecture": "كتلة جبلية عالية تذكر ويكيبيديا ارتفاعها بنحو 3200 متر دون مصدر مساحي رسمي مؤكد، منحدراتها مدرجات زراعية خضراء وقرى حجرية وسواقي وعيون وأنهار صغيرة. يطل على مدينة إب من الشرق، ومن سفوحه ينحدر شلال المشنة، وعلى قممه حصون كحب والمنار تحرس الممرات والوديان. وتتخلل سفوحه شعاب ووديان صغيرة تنحدر منها المياه نحو إب والشعر والسبرة، وتتناثر على قممه وحوافه قرى حجرية معلقة تبدو من بعيد كأنها جزء من الصخر نفسه، فيما يمنحه ضباب الصباح وأمطار الصيف خضرة شبه دائمة نادرة في شبه الجزيرة العربية.",
+      "significance": "بعدان مشهد ثقافي متكامل: جبل ومدرجات وحصون وقرى ومياه، يلخص علاقة الإنسان اليمني بالمرتفعات الخصبة عبر آلاف السنين. حماية مدرجاته وحصونه وينابيعه تحفظ تراثاً طبيعياً وزراعياً ومعمارياً لا يتكرر. وهو بذلك ركيزة لهوية محافظة إب الخضراء وذاكرتها الزراعية، وأي تنمية سياحية فيه يجب أن تحترم مدرجاته وحصونه وقراه الحية بدل تحويله إلى منظر صامت بلا سكان.",
+      "facts": [
+        "يقع في مديرية بعدان بمحافظة إب ويطل على مدينة إب شرقاً",
+        "تذكر ويكيبيديا ارتفاعه 3200م وهو رقم يحتاج تحققاً رسمياً",
+        "منه ينبع شلال المشنة/شلال جبل بعدان",
+        "فيه قرى وحصون أشهرها حصن حب وحصن المنار",
+        "تُنسب تسميته تراثياً إلى بعدان بن جشم من حمير"
+      ],
+      "sources": [
+        {
+          "title": "جبل بعدان – ويكيبيديا العربية (نقلاً عن معجم البلدان والقبائل اليمنية للمقحفي)",
+          "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A8%D8%B9%D8%AF%D8%A7%D9%86"
+        },
+        {
+          "title": "أشهر الحصون اليمنية والتاريخية في مديرية بعدان – الجمهورية عبر يمرس",
+          "url": "https://www.yemeress.com/algomhoriah/2090538"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D9%85%D8%A7%D9%84_2.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D9%85%D8%A7%D9%84_2.jpg?width=900",
+          "title": "جمال 2.jpg",
+          "author": "Aadl57",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D9%85%D8%A7%D9%84_2.jpg"
+        }
+      ]
     },
     {
       "id": "shibam-hadhramaut",
@@ -258,14 +1224,80 @@
       "name": "شبام حضرموت",
       "city": "حضرموت",
       "shortDescription": "مدينة الأبراج الطينية الشهيرة، وتُلقب بناطحات السحاب الصحراوية.",
-      "description": "شبام مدينة تاريخية في وادي حضرموت تشتهر بمبانيها البرجية العالية المبنية من الطوب الطيني، والتي يصل ارتفاع بعضها إلى سبعة طوابق. تُعد من أقدم أمثلة التخطيط العمراني العمودي، وهي مدرجة ضمن قائمة التراث العالمي لليونسكو.",
+      "description": "مدينة مسوّرة في وادي حضرموت تُلقَّب بـ«مانهاتن الصحراء»، ترتفع فيها بيوت برجية من الطوب الطيني المجفف بالشمس فوق حافة الوادي. وهي من أقدم وأكمل أمثلة التخطيط العمراني القائم على البناء العمودي، وما تزال مدينة حية لا أطلالاً مهجورة.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Wadi%20Hadhramaut%20Yemen.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Shibam_Wadi_Hadhramaut_Yemen.jpg",
       "mapUrl": "",
       "lat": 15.9267,
       "lng": 48.6267,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "تذكر المصادر أن أقدم ذكر معروف لها يعود إلى القرن الثالث الميلادي، وأنها صارت عاصمة حضرموت بعد تدمير شبوة نحو عام 300م؛ أما المدينة المسوّرة القائمة اليوم فيُرجَّح أن معظمها من القرن السادس عشر بعد فيضان 1532-1533م، فلا يوجد تاريخ تأسيس واحد مؤكد.",
+      "history": "نشأت شبام في موقع محطة قوافل مهمة على طريق البخور والتوابل عبر هضبة جنوب الجزيرة العربية، وازدهرت بوصفها مركزاً سياسياً وتجارياً لوادي حضرموت. يذكر اليونسكو أن الاستيطان الأقدم يعود إلى ما قبل الإسلام، وأن المدينة أصبحت عاصمة حضرموت بعد تدمير العاصمة السابقة شبوة نحو عام 300م. وفي العصر الإسلامي بُني جامعها الكبير، الذي يعود معظمه إلى القرنين التاسع والعاشر، ثم قلعتها في القرن الثالث عشر. تعرّضت المدينة السابقة لفيضان مدمر في 1532-1533م، فأُعيد بناؤها على نتوء صخري مرتفع داخل سور، بشكلها البرجي المعروف. وفي أواخر القرن التاسع عشر جدّد تجار حضارم عائدون من آسيا أجزاء منها بثروات المهجر. أُدرجت في قائمة التراث العالمي عام 1982، ثم في قائمة التراث المعرّض للخطر عام 2015 بسبب النزاع والفيضانات وتدهور أنظمة إدارة المياه التقليدية. وما تزال جهود ترميم بيوتها الطينية قائمة رغم شح الموارد، لأن أي انقطاع في الصيانة الدورية يعرّض الطين للتشقق والانهيار.",
+      "architecture": "تتكون المدينة من شبكة شوارع وساحات شبه مستطيلة داخل سور، تتزاحم فيها نحو خمسمئة دار برجية من الطوب الطيني، تتراوح غالباً بين خمسة وأحد عشر طابقاً بحسب المصادر، وتكاد تخلو طوابقها السفلى من النوافذ لأسباب دفاعية. تُبنى الجدران من طين الوادي المخلوط بالقش، وتُكسى أحياناً بالجير، وتعلوها أسطح ونوافذ مزخرفة. ويكمل المشهد الجامع والقلعة وبساتين النخيل وأراضي الري بالسيول حولها. وتضيق الأزقة بين الكتل العالية فتظلّل الممرات وتخفف حرارة الشمس، بينما تفتح النوافذ العليا على الهواء والإطلالة فوق الوادي.",
+      "significance": "قيمتها أنها شاهد استثنائي على تنافس الأسر الحضرمية وحاجتها إلى الحماية، وعلى تخطيط عمراني عمودي مبكر تكيّف مع الفيضان وندرة الأرض الزراعية. كما تجسّد تقليداً حياً في البناء بالطين وعلاقة متكاملة بين المدينة والزراعة والطين المستخرج من الوادي، وهو ما جعلها تراثاً عالمياً منذ 1982. لذلك لا تُقرأ شبام بوصفها مباني منفردة، بل منظومة اجتماعية وبيئية متكاملة ما تزال تعمل حتى اليوم.",
+      "facts": [
+        "أُدرجت في قائمة اليونسكو للتراث العالمي عام 1982، وفي قائمة المعرّض للخطر عام 2015.",
+        "تُلقَّب بـ«مانهاتن الصحراء» أو «شيكاغو الصحراء» بسبب أبراجها الطينية.",
+        "تذكر المصادر نحو 500 بيت برجي، بارتفاعات تصل في بعض الروايات إلى 11 طابقاً.",
+        "يعود معظم جامعها الكبير إلى القرنين التاسع والعاشر الميلاديين بحسب اليونسكو.",
+        "دمّر فيضان 1532-1533م جزءاً كبيراً من المدينة السابقة قبل إعادة بنائها.",
+        "كانت محطة مهمة على طريق البخور والتوابل في جنوب الجزيرة العربية."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Old Walled City of Shibam",
+          "url": "https://whc.unesco.org/en/list/192"
+        },
+        {
+          "title": "Wikipedia – Shibam",
+          "url": "https://en.wikipedia.org/wiki/Shibam"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Wadi%20Hadhramaut%20Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/15_%C5%A0ibam_(2).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Mud-Skyscrapers_of_Shibam,_Hadramawt_Valley_(2286363119).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Walled_City_of_Shibam-109039.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam,_Yemen_03.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Wadi%20Hadhramaut%20Yemen.jpg?width=900",
+          "title": "Shibam Wadi Hadhramaut Yemen.jpg",
+          "author": "Jialiang Gao",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam_Wadi_Hadhramaut_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/15_%C5%A0ibam_(2).jpg?width=900",
+          "title": "15 Šibam (2).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:15_%C5%A0ibam_(2).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Mud-Skyscrapers_of_Shibam,_Hadramawt_Valley_(2286363119).jpg?width=900",
+          "title": "Medieval Mud-Skyscrapers of Shibam, Hadramawt Valley (2286363119).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Medieval_Mud-Skyscrapers_of_Shibam,_Hadramawt_Valley_(2286363119).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Walled_City_of_Shibam-109039.jpg?width=900",
+          "title": "Old Walled City of Shibam-109039.jpg",
+          "author": "Maria Gropa",
+          "license": "CC BY-SA 3.0 igo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Walled_City_of_Shibam-109039.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam,_Yemen_03.jpg?width=900",
+          "title": "Shibam, Yemen 03.jpg",
+          "author": "Hasso Hohmann",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_03.jpg"
+        }
+      ]
     },
     {
       "id": "socotra",
@@ -274,14 +1306,84 @@
       "name": "جزيرة سقطرى",
       "city": "سقطرى",
       "shortDescription": "جزيرة فريدة في بحر العرب تشتهر بشجرة دم الأخوين وتنوعها الطبيعي النادر.",
-      "description": "سقطرى أرخبيل يمني في بحر العرب يتميز بتنوع بيولوجي استثنائي ونباتات لا توجد في أي مكان آخر، وفي مقدمتها شجرة دم الأخوين ذات الشكل المظلي الشهير. تضم الجزيرة شواطئ بكراً وهضاباً كلسية وكهوفاً، وهي مدرجة ضمن قائمة التراث العالمي لليونسكو.",
+      "description": "أرخبيل يمني في المحيط الهندي، أكبر جزره سقطرى، يُلقَّب بـ«غلاباغوس المحيط الهندي» لانعزاله الطويل وتنوعه الحيوي الفريد. تنتشر فيه أشجار دم الأخوين ذات التاج المظلي، وأنواع نباتية وحيوانية كثيرة لا توجد في أي مكان آخر على الأرض.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_1.jpg",
       "mapUrl": "",
       "lat": 12.4634,
       "lng": 53.8237,
       "contact": "",
-      "featured": true
+      "featured": true,
+      "founded": "ليست مدينة مؤسسة بتاريخ واحد؛ يُرجَّح جيولوجياً أن الأرخبيل جزء قاري انفصل عن أفريقيا خلال الميوسين مع انفتاح خليج عدن. وتذكر المصادر أدوات حجرية قديمة قرب حديبو، وذكراً واضحاً في «الطواف حول البحر الإريتري» في القرن الأول الميلادي، دون تاريخ استيطان أول مؤكد.",
+      "history": "عرفت سقطرى منذ القدم بموقعها قرب مدخل خليج عدن وطرق الرياح الموسمية بين العربية وأفريقيا والهند، وبمنتجاتها من البخور والمرّ ودم الأخوين والصبر. وصفها «الطواف حول البحر الإريتري» في القرن الأول الميلادي باسم جزيرة ديوسقوريدس، وترك بحارة من مناطق متعددة نقوشاً ورسوماً في كهف حق بين القرن الأول قبل الميلاد والقرن السادس الميلادي. وفي العصور الوسطى تنازعتها قوى إقليمية وارتبطت بتجارة المحيط الهندي، ثم احتلها البرتغاليون لفترة قصيرة في مطلع القرن السادس عشر قبل أن تخضع لسلاطين المهرة. وفي أواخر القرن التاسع عشر دخلت ضمن الحماية البريطانية المرتبطة بعدن، ثم انضمت إلى اليمن المستقل في القرن العشرين. أُدرج الأرخبيل تراثاً طبيعياً عالمياً عام 2008، وأصبح محافظة يمنية مستقلة عام 2013 بحسب المصادر. ويعيش السقاطرة على الصيد والرعي والزراعة المحدودة، وتربطهم لغتهم السقطرية وتراثهم الشفهي ببيئة الجزيرة وتاريخها البحري الطويل.",
+      "architecture": "طبيعتها تجمع هضاباً كلسية وجبال حجهر وسهولاً ساحلية وكثباناً وبحيرات شاطئية وشعاباً مرجانية. نباتاتها متكيفة مع الجفاف، بأجذع مخزنة للماء مثل شجرة دم الأخوين وشجرة الخيار والوردة الصحراوية. يضم الأرخبيل أربع جزر رئيسية وجزراً صخرية صغيرة، وتشكل سقطرى الكبرى معظم مساحته، بينما تحمي محميات برية وبحرية أجزاء واسعة منه. وتتنوع موائلها بين غابات دم الأخوين على الهضاب، وأشجار اللبان والصبر، والكثبان البيضاء، وخلجان هادئة غنية بالأسماك والسلاحف والطيور البحرية.",
+      "significance": "أهميتها عالمية لأن 37% من نباتاتها و90% من زواحفها و95% من قواقعها البرية متوطنة بحسب اليونسكو، ما يجعلها مختبراً طبيعياً للتطور والانعزال. وهي الموقع الطبيعي الوحيد لليمن في قائمة التراث العالمي، وحمايتها ضرورية لأن كثيراً من أنواعها مهدد ولا بديل لموائلها. وحماية هذا التنوع تتطلب إدارة محلية مستدامة توازن بين معيشة السكان وصون الأنواع النادرة وموائلها الهشة.",
+      "facts": [
+        "أُدرج أرخبيل سقطرى في قائمة التراث العالمي الطبيعي عام 2008 وفق المعيار العاشر.",
+        "تذكر اليونسكو 825 نوعاً نباتياً، منها 307 أنواع متوطنة أي 37%.",
+        "90% من أنواع زواحفها و95% من قواقعها البرية لا توجد في مكان آخر بحسب اليونسكو.",
+        "شجرة دم الأخوين Dracaena cinnabari أشهر رموزها، ويُستخدم راتنجها الأحمر تاريخياً صبغة ودواء.",
+        "يضم كهف حق نحو 250 نصاً ورسماً لبحارة من ثقافات متعددة بحسب المصادر.",
+        "سكانها يتحدثون العربية والسقطرية، وهي لغة جنوبية عربية حديثة."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Decision 32 COM 8B.5 Socotra Archipelago",
+          "url": "https://whc.unesco.org/en/decisions/1463"
+        },
+        {
+          "title": "Wikipedia – Socotra Island",
+          "url": "https://en.wikipedia.org/wiki/Socotra_Island"
+        },
+        {
+          "title": "Wikipedia – History of Socotra",
+          "url": "https://en.wikipedia.org/wiki/History_of_Socotra"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon's_Blood_Trees_(30428033764).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Arher_dunes_(6408219309).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Homhil_Plateau,_Socotra,_Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Coastal_Mtns,_Socotra_Island_(10422018445).jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
+          "title": "Dragonblood tree in Socotra 1.jpg",
+          "author": "Alex38",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon's_Blood_Trees_(30428033764).jpg?width=900",
+          "title": "Dragon's Blood Trees (30428033764).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Blood_Trees_(30428033764).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arher_dunes_(6408219309).jpg?width=900",
+          "title": "Arher dunes (6408219309).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Arher_dunes_(6408219309).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homhil_Plateau,_Socotra,_Yemen.jpg?width=900",
+          "title": "Homhil Plateau, Socotra, Yemen.jpg",
+          "author": "Valerian Guillot",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Homhil_Plateau,_Socotra,_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coastal_Mtns,_Socotra_Island_(10422018445).jpg?width=900",
+          "title": "Coastal Mtns, Socotra Island (10422018445).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Coastal_Mtns,_Socotra_Island_(10422018445).jpg"
+        }
+      ]
     },
     {
       "id": "shaharah-bridge",
@@ -290,14 +1392,64 @@
       "name": "جسر شهارة",
       "city": "عمران",
       "shortDescription": "جسر حجري تاريخي يربط بين قمتي جبلين فوق وادٍ عميق.",
-      "description": "جسر شهارة جسر حجري مقوس بُني في القرن السابع عشر ليربط بين قريتي شهارة والأهنوم فوق أخدود عميق في محافظة عمران. يُعد من أشهر المعالم الهندسية التاريخية في اليمن ويطل على مناظر جبلية مهيبة.",
+      "description": "جسر قوسي حجري مذهل في جبال الأهنوم بمحافظة عمران، يصل بين جبلي شهارة الأمير وشهارة الفيش فوق أخدود عميق. طوله نحو عشرين متراً فقط، لكن موقعه على ارتفاع يقارب 2600 متر وصعوبة بنائه جعلاه من أشهر رموز الهندسة الجبلية اليمنية.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2002.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Shehara_02.jpg",
       "mapUrl": "",
       "lat": 16.1864,
       "lng": 43.7065,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "تاريخ بنائه غير مؤكد وتختلف فيه المصادر: تذكر روايات شائعة أنه بُني في القرن السابع عشر بعد الصراع مع العثمانيين، بينما تذكر مصادر أخرى أنه بُني عام 1323هـ/1905م وافتُتح نحو 1908م في عهد الإمام يحيى حميد الدين؛ لذلك يُصاغ التاريخ بحذر ولا يُجزم بأحدهما.",
+      "history": "ارتبطت شهارة بموقعها الحصين في جبال الأهنوم شمال صنعاء، وكانت بلدة جبلية يصعب الوصول إليها، منقسمة بين قمتين يفصل بينهما أخدود شديد الانحدار. قبل الجسر كان الأهالي يهبطون إلى قاع الوادي ثم يصعدون الجبل المقابل، وهو عبور مرهق وخطير خصوصاً لنقل المؤن. تنسب الروايات بناء الجسر إلى الأسطى صالح، وتذكر أنه استغرق نحو ثلاث سنوات وكلّف مبلغاً كبيراً قُدّر بمئة ألف ريال فرنسي، وهي أرقام متداولة لا يمكن التحقق منها بدقة. وتضيف حكايات شعبية أن أجزاء منه صُممت لتُفكك عند الغزو لقطع الطريق عن المهاجمين، وهي رواية دفاعية مشهورة لكنها غير موثقة بمعايير أثرية صارمة. ظل الجسر ممراً عملياً للسكان ومعلماً سياحياً ورمزاً وطنياً يظهر في الذاكرة البصرية اليمنية. ويعبره السكان والزوار حتى اليوم مشياً، فيجمع بين وظيفته اليومية وقيمته بوصفه مشهداً بصرياً يلخص علاقة الإنسان اليمني بالجبل.",
+      "architecture": "الجسر قوس واحد من الحجر الجيري المحلي، طوله نحو 20 متراً وعرضه نحو 3 أمتار، يمتد فوق أخدود يقدّر عمقه في المصادر بنحو 90 متراً، بينما تبالغ روايات أخرى في العمق. رُكّبت أحجاره بدقة بأساليب تقليدية دون وسائل حديثة، ويتصل بطريق حجري مرصوف يصعد الجبل. بساطة شكله تخفي تعقيداً هندسياً في نقل الحجر وتثبيت القوس فوق فراغ سحيق. وتزيد حدة الانحدار من رهبة العبور، إذ يبدو الجسر خطاً حجرياً رفيعاً معلقاً بين قمتين فوق فراغ واسع صامت.",
+      "significance": "أهميته أنه نموذج بارز للهندسة الشعبية الجبلية في اليمن، ودليل على قدرة البنائين المحليين على حل مشكلة عبور قاسية بمواد محلية. كما يمثل ذاكرة شهارة الدفاعية والاجتماعية، ويربط عملياً ورمزياً بين قسمي بلدة تاريخية ما تزال حية. كما أن غياب التوثيق الأثري الكامل يجعل حمايته ودراسته العلمية مهمتين قبل ضياع روايات بنائه وتقنياته.",
+      "facts": [
+        "يربط بين جبلي شهارة الأمير وشهارة الفيش في محافظة عمران.",
+        "طوله نحو 20 متراً وعرضه نحو 3 أمتار بحسب المصادر المتداولة.",
+        "يقع على ارتفاع يقارب 2600 متر فوق سطح البحر.",
+        "تنسب الروايات تصميمه وبناءه إلى الأسطى صالح.",
+        "تختلف المصادر بين القرن السابع عشر وعام 1905م تاريخاً لبنائه.",
+        "تذكر روايات شعبية إمكان تفكيك أجزاء منه دفاعياً، دون توثيق قاطع."
+      ],
+      "sources": [
+        {
+          "title": "ويكيبيديا العربية – جسر شهارة",
+          "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B4%D9%87%D8%A7%D8%B1%D8%A9"
+        },
+        {
+          "title": "Ancient Origins – Shaharah Bridge in Yemen",
+          "url": "https://www.ancient-origins.net/ancient-places-asia/how-prevent-invasion-build-bridge-shaharah-bridge-yemen-bridge-sighs-007654"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2002.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_bridge.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_Bridge.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2002.jpg?width=900",
+          "title": "Shehara 02.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shehara_02.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_bridge.jpg?width=900",
+          "title": "Shaharah bridge.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shaharah_bridge.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_Bridge.jpg?width=900",
+          "title": "Shaharah Bridge.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shaharah_Bridge.jpg"
+        }
+      ]
     },
     {
       "id": "zabid",
@@ -306,14 +1458,80 @@
       "name": "مدينة زبيد التاريخية",
       "city": "الحديدة",
       "shortDescription": "مدينة علمية تاريخية في تهامة اشتهرت بجامعتها ومساجدها القديمة.",
-      "description": "زبيد مدينة تاريخية في سهل تهامة كانت عاصمة لليمن في عصور متعددة ومركزاً علمياً مشهوراً بجامعتها الإسلامية. تضم المدينة مساجد ومدارس تاريخية وبيوتاً تقليدية، وهي مدرجة ضمن قائمة التراث العالمي لليونسكو.",
+      "description": "مدينة تاريخية دائرية مسوّرة في تهامة غرب اليمن، كانت عاصمة ومركزاً عالمياً للعلم الإسلامي لقرون. تشتهر بمساجدها الكثيرة ومدارسها الرسولية وبيوتها ذات الأفنية على طراز تهامة، وبجامع الأشاعر والجامع الكبير.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%2C%20Yemen.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/Category:Zabid",
       "mapUrl": "",
       "lat": 14.195,
       "lng": 43.315,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "يُرجَّح أن المدينة الحالية نشأت نحو عام 820م على يد محمد بن عبد الله بن زياد، مؤسس الدولة الزيادية، الذي أرسله الخليفة المأمون لإخماد تمرد؛ لكن تذكر المصادر أن الموضع كان مأهولاً ومزدهراً قبل ذلك عند قيام الإسلام في المنطقة في القرن السابع، فتاريخ التأسيس الأول غير مؤكد.",
+      "history": "كانت زبيد، المعروفة قديماً بالحصيب بحسب بعض المصادر، مركزاً في سهل تهامة الخصيب على طريق التجارة والحج بين عدن ومكة. نحو عام 820م جعلها ابن زياد عاصمة للزياديين، فأعطاها مخططاً دائرياً وحصّنها وأوصل إليها الماء بقنوات. تعاقب عليها النجاحيون والمهديون ثم الأيوبيون، وازدهر فيها التعليم في مساجدها ومدارسها. وفي العصر الرسولي، بين القرنين الثالث عشر والخامس عشر، كانت عاصمة اليمن أو مقراً شتوياً للسلاطين بحسب اختلاف الروايات، وبُنيت فيها مدارس كثيرة استقطبت طلاباً من أفريقيا والهند وإندونيسيا وغيرها. تراجعت سياسياً في العصر الطاهري ثم العثماني لصالح صنعاء، لكنها بقيت مدينة علم. أُدرجت تراثاً عالمياً عام 1993، ثم في قائمة الخطر عام 2000 لتدهور مبانيها. وما تزال حرف البناء بالآجر والزخرفة الجصية معروفة لدى بعض أبنائها، رغم تدهور بيوت كثيرة وتحول أجزاء من السوق إلى خارج المدينة القديمة.",
+      "architecture": "مخططها دائري تقريباً داخل سور بقيت منه أجزاء وأبراج مراقبة وقلعة وأربعة أبواب. في قلبها جامع الأشاعر، وإلى الغرب الجامع الكبير والسوق، وتنتشر نحو 86 مسجداً بحسب اليونسكو، منها 14 مدرسة رسولية. بيوتها من الآجر المحروق حول أفنية داخلية تحفظ الخصوصية وتخفف الحر، مع زخارف آجر وجص ملونة وأسقف مزينة في بعض الدور. وتتخلل النسيج ساحات صغيرة وأزقة مظللة ومداخل منكسرة تحجب الداخل عن المارة، في تطبيق عملي لمفهوم الخصوصية في العمارة الإسلامية التقليدية.",
+      "significance": "قيمتها في اجتماع مخطط إسلامي مبكر وعمارة سكنية وعسكرية تهامية ودور تاريخي في نشر العلم الإسلامي. وهي من أكمل الشواهد على مدينة جامعية وسيطة في جنوب الجزيرة العربية، وتراجعها الحالي يجعل صون نسيجها وبيوتها ومدارسها أولوية تراثية ملحة. وصونها يتطلب ترميم البيوت والمدارس وإحياء الحرف والخدمات، لا الاكتفاء بترميم المعالم المنفردة دون سكانها.",
+      "facts": [
+        "أُدرجت مدينة زبيد التاريخية في قائمة التراث العالمي عام 1993، وفي قائمة الخطر عام 2000.",
+        "تذكر اليونسكو أن فيها نحو 86 مسجداً، أعلى تركيز للمساجد في اليمن.",
+        "14 من مبانيها مدارس من العصر الرسولي، وهي أكبر مجموعة باقية من هذا العصر في اليمن بحسب اليونسكو.",
+        "كانت عاصمة اليمن بين القرنين الثالث عشر والخامس عشر بحسب اليونسكو.",
+        "ارتبط جامع الأشاعر فيها بأبي موسى الأشعري في الروايات التراثية.",
+        "بيوتها ذات الأفنية هي المثال الأبرز لطراز تهامة السكني."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Historic Town of Zabid",
+          "url": "https://whc.unesco.org/en/list/611"
+        },
+        {
+          "title": "Archnet – Zabid",
+          "url": "https://www.archnet.org/authorities/4070?media_content_id=99916"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%2C%20Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_Town_of_Zabid-111651.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Streets_of_Zabid_(8683416670).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D9%84%D8%B9%D8%A9_%D8%B2%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid.JPG?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%2C%20Yemen.jpg?width=900",
+          "title": "Zabid, Yemen.jpg",
+          "author": "Ahron de Leeuw from Amsterdam, Netherlands",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Zabid,_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_Town_of_Zabid-111651.jpg?width=900",
+          "title": "Historic Town of Zabid-111651.jpg",
+          "author": "Maria Gropa",
+          "license": "CC BY-SA 3.0 igo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_Town_of_Zabid-111651.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Streets_of_Zabid_(8683416670).jpg?width=900",
+          "title": "Streets of Zabid (8683416670).jpg",
+          "author": "Julien Harneis from Sana'a, Yemen",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Zabid_(8683416670).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D9%84%D8%B9%D8%A9_%D8%B2%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9.jpg?width=900",
+          "title": "قلعة زبيد التاريخية.jpg",
+          "author": "Dhiaa.zabid",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%B2%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid.JPG?width=900",
+          "title": "Zabid.JPG",
+          "author": "Beloubet",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Zabid.JPG"
+        }
+      ]
     },
     {
       "id": "al-qahira-castle-taiz",
@@ -322,14 +1540,88 @@
       "name": "قلعة القاهرة",
       "city": "تعز",
       "shortDescription": "قلعة تاريخية تطل على مدينة تعز من سفح جبل صبر.",
-      "description": "قلعة القاهرة معلم تاريخي يقع على مرتفع صخري في السفح الشمالي لجبل صبر ويطل على مدينة تعز. تعود نشأتها إلى العهد الصليحي في القرن الثاني عشر الميلادي، وتضم قصوراً وأبراجاً وخزانات مياه، وتُعد نواة مدينة تعز القديمة.",
+      "description": "قلعة حصينة على السفح الشمالي لجبل صبر تطل على مدينة تعز القديمة، وتُعد نواة المدينة ورمزها التاريخي الأبرز. جمعت بين الحصن العسكري ومقر الحكم والقصور والحدائق، واسمها «القاهرة» يوحي بالقوة والمنعة.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz%20city%20from%20AlQahirah%20Castle.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Taiz_city_from_AlQahirah_Castle.jpg",
       "mapUrl": "",
       "lat": 13.5725,
       "lng": 44.0175,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "تذكر المصادر أن القلعة بصورتها التاريخية أُسست في النصف الأول من القرن الثاني عشر الميلادي بأمر عبد الله بن محمد الصليحي، ووسّعها أخوه علي بن محمد الصليحي؛ وتشير روايات أخرى إلى استيطان أقدم في الموضع، لكن نسبته وتاريخه الدقيق غير مؤكدين.",
+      "history": "قامت القلعة على تل صخري فوق تعز، فكانت نقطة تحكم في المدينة والطرق المحيطة بها. في العصر الصليحي أصبحت نواة تعز القديمة، ثم ازدادت أهميتها في العصرين الأيوبي والرسولي، إذ اتخذها الملك المظفر يوسف مقراً لحكمه في القرن الثالث عشر، وبُنيت داخلها قصور وحدائق ومنشآت مائية. تعاقبت عليها دول وصراعات لاحقة، واستُخدمت في فترات سجناً سياسياً ومعسكراً، ما يعكس موقعها الاستراتيجي أكثر مما يعكس وظيفة واحدة ثابتة. خضعت لترميم واسع بين 2002 و2012 بحسب المصادر، ثم تضررت بشدة في حرب اليمن، إذ ذكرت تقارير منسوبة لليونسكو ضربتين جويتين في مايو 2015 ألحقتا بها أضراراً كبيرة، قبل أن تعود لسيطرة الحكومة المعترف بها دولياً عام 2018 وتُفتح جزئياً للزوار. ويظل ترميمها الكامل تحدياً كبيراً بسبب حجم الأضرار واتساع الموقع والحاجة إلى دراسات إنشائية وأثرية دقيقة قبل أي إعادة بناء.",
+      "architecture": "تتألف من قسمين رئيسيين تذكرهما المصادر: العدينة والمغربة، وتضم قصوراً مثل دار الأدب ودار الشجرة ودار العدل ودار الإمارة، وحدائق مدرجة وخزانات وسدوداً صغيرة وأبراج حراسة ومخازن. يحيط بها سور يتصل بسور تعز القديم ذي الأبواب الأربعة المشهورة. موقعها المرتفع، نحو 1500 متر فوق سطح البحر بحسب تقديرات متداولة، منحها إطلالة ودفاعاً طبيعياً. وتتوزع المنشآت على مصاطب صخرية متدرجة تصل بينها ممرات وأدراج، فتبدو القلعة مدينة صغيرة متكاملة فوق تعز لا مجرد برج مراقبة.",
+      "significance": "أهميتها أنها قلب تعز التاريخي وشاهد على تحول المدينة من حصن إلى عاصمة رسوليّة مزدهرة، وعلى عمارة القصور والتحصين في اليمن الوسيط. كما أن أضرار الحرب الأخيرة جعلتها رمزاً لهشاشة التراث اليمني والحاجة إلى توثيق وترميم علمي عاجل. لذلك فهي وثيقة معمارية وسياسية لتعز، وخسارتها تعني فقدان جزء مركزي من ذاكرة المدينة وهويتها البصرية.",
+      "facts": [
+        "تقع على السفح الشمالي لجبل صبر وتطل على تعز القديمة.",
+        "تُنسب نشأتها التاريخية إلى الصليحيين في القرن الثاني عشر الميلادي.",
+        "اتخذها الملك الرسولي المظفر مقراً لحكمه في القرن الثالث عشر.",
+        "تذكر المصادر أربعة قصور رئيسية داخلها، منها دار الأدب ودار العدل.",
+        "تضررت في ضربتين في 10 و21 مايو 2015 بحسب تقرير منسوب لليونسكو.",
+        "أُعيد فتحها للزوار بعد استعادتها عام 2018 عقب إغلاق دام سنوات."
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Al-Qahira Castle",
+          "url": "https://en.wikipedia.org/wiki/Cairo_Castle"
+        },
+        {
+          "title": "Smithsonian Magazine – Yemen's Al-Qahira Castle",
+          "url": "https://www.smithsonianmag.com/history/yemens-al-qahira-castle-survived-centuries-of-war-and-neglect-can-it-survive-its-own-restoration-180986777/"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz%20city%20from%20AlQahirah%20Castle.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qalat_al_Qahira_Fort,_Yemen_(12743502025).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/The_castle_above_Taiz_(8683935588).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz_(15095300476)_(cropped).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/27_Taizz_(2).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qlatt_alqahera-taiz_city.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz%20city%20from%20AlQahirah%20Castle.jpg?width=900",
+          "title": "Taiz city from AlQahirah Castle.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taiz_city_from_AlQahirah_Castle.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalat_al_Qahira_Fort,_Yemen_(12743502025).jpg?width=900",
+          "title": "Qalat al Qahira Fort, Yemen (12743502025).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qalat_al_Qahira_Fort,_Yemen_(12743502025).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_castle_above_Taiz_(8683935588).jpg?width=900",
+          "title": "The castle above Taiz (8683935588).jpg",
+          "author": "Julien Harneis from Sana'a, Yemen",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_castle_above_Taiz_(8683935588).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz_(15095300476)_(cropped).jpg?width=900",
+          "title": "Taiz (15095300476) (cropped).jpg",
+          "author": "المصور أنس الحاج",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taiz_(15095300476)_(cropped).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/27_Taizz_(2).jpg?width=900",
+          "title": "27 Taizz (2).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:27_Taizz_(2).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qlatt_alqahera-taiz_city.jpg?width=900",
+          "title": "Qlatt alqahera-taiz city.jpg",
+          "author": "AHMAD ALSHIBANI",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qlatt_alqahera-taiz_city.jpg"
+        }
+      ]
     },
     {
       "id": "aden-cisterns",
@@ -338,14 +1630,88 @@
       "name": "صهاريج عدن",
       "city": "عدن",
       "shortDescription": "خزانات مياه تاريخية منحوتة في صخور جبال كريتر بعدن.",
-      "description": "صهاريج عدن (صهاريج الطويلة) سلسلة خزانات تاريخية بُنيت لتجميع مياه الأمطار المنحدرة من جبال كريتر وحماية المدينة من السيول. تُعد من أبرز المعالم الأثرية في عدن وشاهداً على هندسة إدارة المياه في اليمن القديم.",
+      "description": "منظومة مائية قديمة في حي كريتر بعدن، حُفرت خزاناتها في صخور جبل شمسان البركانية لتجميع مياه الأمطار وحماية المدينة من السيول. تُعرف بصهاريج الطويلة، وهي من أبرز شواهد عبقرية إدارة الماء في جنوب الجزيرة العربية.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns%20of%20Tawila.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/Category:Cisterns_of_Tawila",
       "mapUrl": "",
       "lat": 12.7758,
       "lng": 45.0367,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "تاريخ بنائها وبناتها غير مؤكدين، إذ لم تُعثر نقوش تأسيسية بحسب المصادر. يُرجَّح غالباً أنها من عمل الحميريين في الألفية الأولى قبل الميلاد، بينما تذكر ملفات تراثية رسمية أن أقدم صهريج يعود إلى ما بين 1500 و3000 قبل الميلاد، وهي تقديرات متباينة يجب عرضها بحذر.",
+      "history": "نشأت عدن ميناءً مهماً داخل فوهة بركان خامد، لكنها افتقرت إلى مصادر ماء ثابتة، فكانت السيول النادرة نعمة وخطراً في آن واحد. لذلك طوّر سكانها عبر قرون منظومة متدرجة تحجز مياه الأمطار المنحدرة من هضبة عدن وجبل شمسان وتخزنها وتوزع فائضها نحو البحر. نُسبت المنظومة شعبياً إلى عصور ملكة سبأ أو سليمان، لكن لا دليل تاريخياً قاطعاً على ذلك، والأرجح أنها تراكمت مراحل بنائها في عهود متعاقبة. يُعتقد أنها تدهورت في فترات لاحقة مع الاعتماد على الآبار، ثم أعاد البريطانيون اكتشافها وترميمها ابتداءً من 1856 بعد تقرير بلايفير عام 1854. واليوم تُذكر ضمن ملف «مدينة عدن التاريخية» في القائمة التمهيدية لليونسكو المقدم عام 2025، لا بوصفها موقعاً مدرجاً نهائياً. وتستعيد المنظومة أهميتها مع كل مطر غزير، إذ تذكّر سكان كريتر بأن تصريف السيول في عدن مسألة سلامة يومية لا مجرد أثر سياحي.",
+      "architecture": "تتكون المنظومة من ثلاثة عناصر: الهضبة العليا لتنظيم الجريان، والصهاريج المحفورة في الصخر البركاني، وقنوات «السايلة» لتصريف الفائض إلى الشاطئ. بُطّنت الخزانات بملاط وجص مقاوم للماء، ورُبطت بسدود وقنوات ومصارف متدرجة تستفيد من انحدار الوادي. تذكر تقديرات متداولة أن سعتها عند الامتلاء قد تصل إلى نحو 20 مليون غالون، وهو رقم تقريبي. ويظهر تدرج الخزانات من الأعلى إلى الأسفل كيف حوّل المهندسون القدامى قوة الماء المدمرة إلى مخزون منظم يمكن الانتفاع به.",
+      "significance": "أهميتها أنها حل هندسي متكامل لمشكلتين متلازمتين: ندرة الماء وخطر الفيضان في مدينة مينائية بركانية. وهي شاهد نادر على تقاليد إدارة السيول في جنوب الجزيرة العربية، وعلى استمرار وظيفة منشأة قديمة في حماية عدن وتزويدها بالماء عبر قرون طويلة. كما تربط الصهاريج تاريخ عدن البحري بتاريخها المائي، فالميناء العظيم احتاج إلى هندسة ماء لا تقل أهمية عن أسواره ومرافئه.",
+      "facts": [
+        "تقع صهاريج الطويلة في كريتر عند رأس وادي الطويلة أسفل جبل شمسان.",
+        "لا توجد نقوش معروفة تحدد بناتها أو تاريخ إنشائها بدقة.",
+        "يُرجَّح نسبتها إلى الحميريين في الألفية الأولى قبل الميلاد دون جزم.",
+        "بدأ ترميمها في العهد البريطاني عام 1856 بحسب المصادر.",
+        "تُقدَّر سعتها القصوى بنحو 20 مليون غالون في تقديرات متداولة.",
+        "أُدرجت عدن التاريخية، ومنها الصهاريج، في القائمة التمهيدية لليونسكو عام 2025."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – The Historic City of Aden (Tentative List)",
+          "url": "https://whc.unesco.org/en/tentativelists/6858/"
+        },
+        {
+          "title": "History Today – Aden's Pipe Dream",
+          "url": "https://www.historytoday.com/archive/adens-pipe-dream"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns%20of%20Tawila.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns_of_Tawila_-_%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86_-_panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns_of_Tawila_-_%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86_-_panoramio_(1).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/24_Aden_(1)_cisterne.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/24_Aden_(3)_cisterne.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CisternsofTawila.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns%20of%20Tawila.jpg?width=900",
+          "title": "Cisterns of Tawila.jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/Category:Cisterns_of_Tawila"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns_of_Tawila_-_%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86_-_panoramio.jpg?width=900",
+          "title": "Cisterns of Tawila - صهاريج عدن - panoramio.jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cisterns_of_Tawila_-_%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns_of_Tawila_-_%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86_-_panoramio_(1).jpg?width=900",
+          "title": "Cisterns of Tawila - صهاريج عدن - panoramio (1).jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cisterns_of_Tawila_-_%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86_-_panoramio_(1).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/24_Aden_(1)_cisterne.jpg?width=900",
+          "title": "24 Aden (1) cisterne.jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:24_Aden_(1)_cisterne.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/24_Aden_(3)_cisterne.jpg?width=900",
+          "title": "24 Aden (3) cisterne.jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:24_Aden_(3)_cisterne.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CisternsofTawila.jpg?width=900",
+          "title": "CisternsofTawila.jpg",
+          "author": "Ahmedxalkatheri",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:CisternsofTawila.jpg"
+        }
+      ]
     },
     {
       "id": "wadi-dawan",
@@ -354,14 +1720,88 @@
       "name": "وادي دوعن",
       "city": "حضرموت",
       "shortDescription": "وادٍ حضرمي شهير بقراه الطينية المعلقة على سفوح الجبال وبساتين النخيل.",
-      "description": "وادي دوعن من أشهر أودية حضرموت، تحف به قرى تاريخية ببيوت طينية عالية تتشبث بسفوح الجبال، وبساتين نخيل تمتد على ضفافه. يشتهر الوادي بعسله المعروف وبقصوره الطينية مثل قصر بقشان في قرية خيلة.",
+      "description": "وادٍ عميق متفرع في حضرموت، تصطف على جنباته بلدات وقرى طينية برجية وبساتين نخيل وسدر، وأشهرها حيد الجزيل القائمة فوق صخرة درامية. يشتهر الوادي بعسل السدر وبعمارته الحضرمية وبأسر تجارية هاجرت إلى الخليج وآسيا.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Dawan%20%282286469907%29.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/Category:Wadi_Dawan",
       "mapUrl": "",
       "lat": 15.1167,
       "lng": 48.35,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "لا يوجد تاريخ تأسيس واحد للوادي؛ تذكر المصادر استيطاناً وزراعة منذ عصور ما قبل الإسلام، وموقع ريبون الأثري الذي يعود إلى نحو القرن الثالث الميلادي بحسب ملف اليونسكو التمهيدي. أما حيد الجزيل فيُرجَّح في تقارير صحفية أن عمرها نحو خمسة قرون، دون تاريخ مؤكد.",
+      "history": "كان وادي دوعن أحد أهم أودية حضرموت، بمجراه المتفرع إلى ذراعين أيمن وأيسر، وبلداته المتصلة بالزراعة والحرف والتجارة. ضم مواقع قديمة مثل ريبون، الذي نقّبت فيه بعثة روسية في الثمانينيات بحسب ملف الترشيح، وبلدات تاريخية مثل الهجرين والخريبة وقيدون ورباط باعشن وحيد الجزيل. عاش سكانه على زراعة النخيل والحبوب وتربية النحل، واشتهر عسل السدر الدوعاني بجودته في اليمن والخليج. كما خرجت من الوادي أسر تجارية بارزة استقرت في الخليج، فانعكست ثروات المهجر على قصور وقرى الوادي وعمارته المزخرفة. في 20 يونيو 2025 قدّمت اليمن «حيد الجزيل ووادي دوعن» إلى القائمة التمهيدية لليونسكو، وهو ترشيح أولي لا يعني الإدراج النهائي في قائمة التراث العالمي. وما تزال قرى الوادي مأهولة بدرجات متفاوتة، بينما تعاني بيوت طينية مهجورة، خصوصاً في حيد الجزيل، من الأمطار وانقطاع الصيانة الدورية اللازمة للطين.",
+      "architecture": "عمارته من الطين والقش وألياف النخيل وجذوعه وخشب السدر، في بيوت وقصور وحصون برجية متلاصقة على منحدرات الوادي وقمم صخرية. تتميز الأبواب والنوافذ والأسقف المنحوتة، والزخارف الجصية والطينية، وتدرّج المباني مع التضاريس. تحيط بها بساتين وحقول على قاع الوادي، في مشهد ثقافي يجمع السكن والزراعة والماء الشحيح. وتطل القرى على بساتين النخيل والسدر في قاع الوادي، فتتشكل لوحة عمودية من الحجر والطين والخضرة تحت جروف جافة شاهقة.",
+      "significance": "قيمته في كونه مشهداً ثقافياً حياً يربط العمارة الطينية بالزراعة وتربية النحل وهجرة التجار الحضارم. وهو شاهد على استمرارية الاستيطان في أودية حضرموت منذ ما قبل الإسلام، وعلى حرف بناء محلية ما تزال قابلة للصون إذا توفرت الصيانة والموارد. وصون الوادي يعني دعم سكانه وحرفييه ونحاليه، لأن المشهد التراثي يفقد معناه إذا فرغ من حياته اليومية.",
+      "facts": [
+        "قدّمت اليمن حيد الجزيل ووادي دوعن إلى القائمة التمهيدية لليونسكو في 20 يونيو 2025.",
+        "من بلداته الهجرين والخريبة وقيدون ورباط باعشن وحيد الجزيل.",
+        "يشتهر الوادي بإنتاج بعض أجود عسل السدر في اليمن بحسب ملف اليونسكو.",
+        "يُستخدم خشب السدر في أبواب ونوافذ وأسقف بيوته الطينية.",
+        "موقع ريبون الأثري يعود إلى نحو القرن الثالث الميلادي بحسب ملف الترشيح.",
+        "خرجت منه أسر تجارية حضرمية بارزة استقرت في الخليج."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Haid Al-Jazil and Wadi Daw'an, Hadramout (Tentative List)",
+          "url": "https://whc.unesco.org/en/tentativelists/6849/"
+        },
+        {
+          "title": "Archiqoo – Haid Al-Jazil and Wadi Daw'an",
+          "url": "https://archiqoo.com/unesco/unesco_natural_sub_lists.php?uw_country=yemen&subsite=haid_al_jazil_wadi_dawan"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Dawan%20%282286469907%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Dawan_(2286466609).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/161_Vadi_Doan_(3).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Architecture_of_Wadi_Dawan.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr_Bugshan.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sif,_Wadi_Dawan_(2286411283).jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Dawan%20%282286469907%29.jpg?width=900",
+          "title": "Wadi Dawan (2286469907).jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/Category:Wadi_Dawan"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Dawan_(2286466609).jpg?width=900",
+          "title": "Wadi Dawan (2286466609).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Dawan_(2286466609).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/161_Vadi_Doan_(3).jpg?width=900",
+          "title": "161 Vadi Doan (3).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:161_Vadi_Doan_(3).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architecture_of_Wadi_Dawan.jpg?width=900",
+          "title": "Architecture of Wadi Dawan.jpg",
+          "author": "Hans Gebhardt @ Deutsch-Jemenitische Gesellschaft",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Architecture_of_Wadi_Dawan.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr_Bugshan.jpg?width=900",
+          "title": "Qasr Bugshan.jpg",
+          "author": "Hans Gebhardt @ Deutsch-Jemenitische Gesellschaft",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qasr_Bugshan.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sif,_Wadi_Dawan_(2286411283).jpg?width=900",
+          "title": "Sif, Wadi Dawan (2286411283).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sif,_Wadi_Dawan_(2286411283).jpg"
+        }
+      ]
     },
     {
       "id": "thula",
@@ -370,14 +1810,80 @@
       "name": "مدينة ثلاء التاريخية",
       "city": "عمران",
       "shortDescription": "مدينة حجرية مسوّرة تعلوها قلعة حصن الغراب شمال غرب صنعاء.",
-      "description": "ثلاء مدينة تاريخية مسوّرة في محافظة عمران، بيوتها حجرية متعددة الطوابق وأزقتها مرصوفة بالحجر، وتعلوها قلعة حصن الغراب على قمة الجبل. المدينة مدرجة على القائمة التمهيدية للتراث العالمي لليونسكو.",
+      "description": "مدينة حجرية مسوّرة في محافظة عمران، تقع عند سفح جرف وردي تعلوه قلعة حصن الغراب. بيوتها الحجرية من ثلاثة إلى خمسة طوابق وأزقتها الضيقة ومساجدها وسوقها تجعلها من أكمل المدن التاريخية حفظاً في اليمن.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thula%20city.JPG?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/Category:Thula",
       "mapUrl": "",
       "lat": 15.5733,
       "lng": 43.8994,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "تذكر المصادر أن ثلاء تعود إلى العصر الحميري، الممتد تقريباً بين 110 قبل الميلاد والقرن السادس الميلادي، وأن تحقيقات أثرية وجدت بقايا سبئية أقدم تحت الطبقات الحميرية؛ لكن تاريخ تأسيس دقيقاً للمدينة غير مؤكد، ومعظم نسيجها القائم وسيط ولاحق.",
+      "history": "نشأت ثلاء في مرتفعات غرب اليمن قرب صنعاء، على ارتفاع يقارب 2600 متر بحسب ملف اليونسكو، في موقع دفاعي عند سفح جرف تحميه قلعة في الأعلى. تعود جذورها إلى عصور جنوب الجزيرة العربية القديمة، إذ تشير المصادر إلى طبقات سبئية وحميرية، ثم أصبحت مدينة إسلامية وسيطة بمساجد وقصور أئمة وسوق حرفيين وحمامات وخزانات ماء. حافظ سورها وأبراجها وأبوابها على طابعها المتماسك لأن البناء ظل بالحجر المحلي وبالأسلوب نفسه لقرون. أُدرجت في القائمة التمهيدية لليونسكو في 8 يوليو 2002 ضمن فئة التراث الثقافي، دون أن تُسجَّل نهائياً في قائمة التراث العالمي. وبين 2004 و2011 رُممت عناصر منها باب المياه وأبراج مراقبة ومسارات وخزان تقليدي وأجزاء من الحصن بحسب المصادر. وما تزال المدينة مأهولة وحية بسوقها ومساجدها وبيوتها، وهو ما يمنح تراثها قيمة اجتماعية تتجاوز جمال الحجر والزخرفة وحدهما.",
+      "architecture": "يحيط بها سور يذكر ملف اليونسكو أن طوله نحو 2000 متر وارتفاعه 5 إلى 7 أمتار، وفيه 26 برج مراقبة و9 أبواب. داخلها نحو 600 بيت حجري من ثلاثة إلى خمسة طوابق، بواجهات من الحجر الرملي المزخرف ونوافذ مميزة وأزقة مرصوفة ضيقة. تضم مسجداً كبيراً يعود إلى القرن الثاني عشر، وحماماً يُرجَّح أنه من القرن الخامس عشر، وسوقاً تقليدياً وخزانات وقلعة فوق الجرف. وتزين واجهات كثيرة أشرطة حجرية منحوتة ونوافذ صغيرة مقوسة، بينما تحفظ الجدران السميكة حرارة الداخل في ليالي المرتفعات الباردة.",
+      "significance": "أهميتها في سلامة نسيجها العمراني ووحدة أسلوبها الحجري، بما يقدم صورة نادرة لمدينة جبلية يمنية وسيطة ما تزال مأهولة. كما تجمع طبقات سبئية وحميرية وإسلامية في موقع واحد، ما يجعلها شاهداً مهماً على استمرارية الاستيطان والتحصين في المرتفعات. وهي لذلك نموذج مهم لدراسة المدن الجبلية اليمنية وسبل ترميمها دون إفراغها من سكانها أو تشويه طابعها.",
+      "facts": [
+        "أُضيفت ثلاء إلى القائمة التمهيدية لليونسكو في 8 يوليو 2002.",
+        "تقع في محافظة عمران على ارتفاع يقارب 2600 متر بحسب ملف اليونسكو.",
+        "يذكر الملف سوراً بطول نحو 2000 متر و26 برجاً و9 أبواب.",
+        "بيوتها الحجرية غالباً من ثلاثة إلى خمسة طوابق.",
+        "مسجدها الأكبر يعود إلى القرن الثاني عشر، وحمامها يُرجَّح أنه من القرن الخامس عشر.",
+        "وجدت تحقيقات أثرية بقايا سبئية تحت الطبقات الحميرية بحسب المصادر."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – The Historic City of Thula (Tentative List)",
+          "url": "https://whc.unesco.org/en/tentativelists/1719/"
+        },
+        {
+          "title": "Wikipedia – Thula",
+          "url": "https://en.wikipedia.org/wiki/Thula"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thula%20city.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thula_Village,_Yemen_(12740003103).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thula_fortification.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/06_Thula_(2).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thula_Street,_Yemen_(13097461913).jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thula%20city.JPG?width=900",
+          "title": "Thula city.JPG",
+          "author": "Ibrahem Qasim",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Thula_city.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thula_Village,_Yemen_(12740003103).jpg?width=900",
+          "title": "Thula Village, Yemen (12740003103).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Thula_Village,_Yemen_(12740003103).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thula_fortification.jpg?width=900",
+          "title": "Thula fortification.jpg",
+          "author": "Almuhammedi",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Thula_fortification.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/06_Thula_(2).jpg?width=900",
+          "title": "06 Thula (2).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:06_Thula_(2).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thula_Street,_Yemen_(13097461913).jpg?width=900",
+          "title": "Thula Street, Yemen (13097461913).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Thula_Street,_Yemen_(13097461913).jpg"
+        }
+      ]
     },
     {
       "id": "kawkaban",
@@ -386,14 +1892,88 @@
       "name": "شبام كوكبان",
       "city": "المحويت",
       "shortDescription": "بلدة جبلية تاريخية تتربع على قمة جبل وتطل على شبام أسفلها.",
-      "description": "كوكبان بلدة تاريخية على قمة جبل في محافظة المحويت، بيوتها الحجرية تطل على مدينة شبام في الأسفل وعلى وديان خضراء واسعة. تشتهر بسورها القديم وأبوابها الحجرية وإطلالاتها الجبلية.",
+      "description": "مدينة مزدوجة شمال غرب صنعاء: شبام في الأسفل عند حافة سهل زراعي، وكوكبان الحصينة فوق جبل شاهق يطل عليها. يربط بينهما درج حجري طويل، وتجمع المدينة بين آثار سبئية وحميرية وعمارة إسلامية وبيوت حجرية حمراء مميزة.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban%20-73%20%28353669022%29.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Kawkaban_-73_(353669022).jpg",
       "mapUrl": "",
       "lat": 15.4997,
       "lng": 43.9011,
       "contact": "",
-      "featured": false
+      "featured": false,
+      "founded": "تذكر ملفات اليونسكو أن أصول شبام كوكبان تعود إلى العصر السبئي المبكر، بنقوش من القرن السابع قبل الميلاد، بينما تشير مصادر أخرى إلى أقدم ذكر واضح في نقوش القرن الثالث الميلادي؛ لذلك يُرجَّح قِدَم الاستيطان دون تاريخ تأسيس واحد مؤكد.",
+      "history": "كانت شبام كوكبان مركزاً مهماً في المرتفعات الغربية لقربها من صنعاء وخصوبة أراضيها ومناعة حصن كوكبان. في العصور القديمة ارتبطت بقبائل وممالك سبأ وحمير، وكانت مقراً لأقيال وملوك محليين بحسب ملف الترشيح، وتشهد قبورها الصخرية على معتقدات وممارسات جنائزية قديمة. وبعد الإسلام أصبحت عاصمة الدولة اليعفرية بين 847 و997م تقريباً، فبُنيت فيها مساجد ومنشآت ما تزال آثارها قائمة، وعُرفت بشبام يحبس. وفي القرن السادس عشر وما بعده كانت معقلاً لآل شرف الدين الزيديين، وقاومت نفوذاً عثمانياً في فترات مختلفة بحسب الروايات. تراجعت كوكبان العليا سكانياً في العصر الحديث مع انتقال كثيرين إلى الأسفل، لكن شبام بقيت بلدة سوق حية. وفي 20 يونيو 2025 قُدمت إلى القائمة التمهيدية لليونسكو. وما يزال الصعود إليها عبر الدرج القديم أو الطريق الحديث تجربة تكشف تدرج السهل والجبل والحصن في مشهد واحد مترابط.",
+      "architecture": "تفصل بين المدينتين نحو 586 متراً من الارتفاع بحسب ملف اليونسكو، ويربطهما درج مرصوف يذكر الملف أنه من 1050 درجة حجرية. كوكبان العليا مسوّرة من جهة ومحصنة طبيعياً بالجروف من جهات أخرى، وبيوتها وقصورها من حجر رسوبي يميل إلى الحمرة. تضم مساجد قديمة مثل المدرسة والمنصور والشريفة، وقبوراً منحوتة في الصخر غرب الجبل. وتطل كوكبان على سهول وقرى واسعة، فكانت عيناً عسكرية وسياسية على الطرق المؤدية إلى صنعاء والمناطق المحيطة بها.",
+      "significance": "قيمتها في اجتماع مدينة سوق وحصن جبلي في منظومة واحدة، وفي طبقاتها السبئية والحميرية والإسلامية المتصلة. وهي شاهد على تاريخ المرتفعات اليمنية السياسي والديني، وعلى عمارة حجرية وتحصينات طبيعية وبشرية نادرة تستحق التوثيق والصون قبل مزيد من التدهور. وحمايتها تتطلب صون المدينتين معاً، لأن قيمة شبام السوقية لا تنفصل عن قيمة كوكبان الحصينة فوقها.",
+      "facts": [
+        "تتكون من شبام السفلى وكوكبان العليا في محافظة المحويت شمال غرب صنعاء.",
+        "يذكر ملف اليونسكو درجاً من 1050 درجة وفرق ارتفاع يقارب 586 متراً.",
+        "كانت عاصمة الدولة اليعفرية بين 847 و997م تقريباً.",
+        "تذكر المصادر نقوشاً قديمة تربطها بالعصرين السبئي والحميري.",
+        "فيها قبور منحوتة في الصخر تعود إلى عصور ما قبل الإسلام بحسب ملف الترشيح.",
+        "قُدمت إلى القائمة التمهيدية لليونسكو في 20 يونيو 2025."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre – Shibam Kawkaban (Tentative List)",
+          "url": "https://whc.unesco.org/en/tentativelists/6847/"
+        },
+        {
+          "title": "Wikipedia – Shibam Kawkaban",
+          "url": "https://en.wikipedia.org/wiki/Shibam_Kawkaban"
+        }
+      ],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban%20-73%20%28353669022%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban,_Yemen_(9661626495).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A9_%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D9%8A%D8%A9_%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%83%D9%88%D9%83%D8%A8%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9_%D8%B9%D9%84%D9%89_%D8%AD%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%AC%D8%A8%D9%84_Panoramic_view_of_Kawkaban_city_perched_on_the_mountain_cliff.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban_View,_Yemen_(11449578805).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/03_Kavkaban_(7).jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban%20-73%20%28353669022%29.jpg?width=900",
+          "title": "Kawkaban -73 (353669022).jpg",
+          "author": "",
+          "license": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kawkaban_-73_(353669022).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban.jpg?width=900",
+          "title": "Kawkaban.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kawkaban.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban,_Yemen_(9661626495).jpg?width=900",
+          "title": "Kawkaban, Yemen (9661626495).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kawkaban,_Yemen_(9661626495).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A9_%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D9%8A%D8%A9_%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%83%D9%88%D9%83%D8%A8%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9_%D8%B9%D9%84%D9%89_%D8%AD%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%AC%D8%A8%D9%84_Panoramic_view_of_Kawkaban_city_perched_on_the_mountain_cliff.jpg?width=900",
+          "title": "إطلالة بانورامية لمدينة كوكبان المعلقة على حافة الجبل Panoramic view of Kawkaban city perched on the mountain cliff.jpg",
+          "author": "Ayah Alakwaa",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A9_%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D9%8A%D8%A9_%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%83%D9%88%D9%83%D8%A8%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9_%D8%B9%D9%84%D9%89_%D8%AD%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%AC%D8%A8%D9%84_Panoramic_view_of_Kawkaban_city_perched_on_the_mountain_cliff.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban_View,_Yemen_(11449578805).jpg?width=900",
+          "title": "Kawkaban View, Yemen (11449578805).jpg",
+          "author": "Rod Waddington from Kergunyah, Australia",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kawkaban_View,_Yemen_(11449578805).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/03_Kavkaban_(7).jpg?width=900",
+          "title": "03 Kavkaban (7).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:03_Kavkaban_(7).jpg"
+        }
+      ]
     }
   ]
 }

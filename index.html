@@ -49,12 +49,12 @@
   <main class="wrap">
     <div class="section-tabs" role="tablist" aria-label="أقسام التطبيق">
       <button class="section-tab active" id="placesTab" type="button" role="tab" aria-selected="true" data-section="places">
-        <span class="section-tab-icon" aria-hidden="true">🏛️</span>
+        <span class="section-tab-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 42V16l4-6 3 4 3-5 3 5 3-4 4 6v26"/><path d="M8 42h32"/><path d="M20 42V30a4 4 0 0 1 8 0v12"/><rect x="21" y="17" width="6" height="6" rx="3"/><path d="M14 24h20"/></svg></span>
         <span class="section-tab-label">المعالم السياحية</span>
         <span class="section-tab-count" id="placesTabCount"></span>
       </button>
       <button class="section-tab" id="hotelsTab" type="button" role="tab" aria-selected="false" data-section="hotels">
-        <span class="section-tab-icon" aria-hidden="true">🏨</span>
+        <span class="section-tab-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 42V12a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v30"/><path d="M6 42h36"/><path d="M20 42v-8a4 4 0 0 1 8 0v8"/><path d="M16 17h4M28 17h4M16 24h4M28 24h4"/><path d="M24 4l1.2 2.4L28 7l-2 1.9.5 2.8L24 10.3l-2.5 1.4L22 8.9 20 7l2.8-.6z" fill="currentColor" stroke="none"/></svg></span>
         <span class="section-tab-label">الفنادق</span>
         <span class="section-tab-count" id="hotelsTabCount"></span>
       </button>
@@ -89,7 +89,7 @@
     </div>
   </footer>
 
-  <dialog class="details" id="detailsDialog" aria-label="تفاصيل المكان"></dialog>
+  <section class="detail-page hidden" id="detailPage" aria-label="صفحة تفاصيل المكان"></section>
 
   <dialog class="auth-dialog" id="authDialog" aria-label="تسجيل الدخول">
     <button class="close-btn" id="authCloseBtn" type="button" aria-label="إغلاق">✕</button>

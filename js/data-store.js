@@ -64,6 +64,27 @@ function normalizePlace(raw, index) {
     currency: String(p.currency || "").trim(),
     bookingStartDate: /^\d{4}-\d{2}-\d{2}$/.test(rawBookingDate) ? rawBookingDate : "",
     bookingStatus: String(p.bookingStatus || "").trim(),
+    /* Rich landmark content (history sections); hotels leave these empty. */
+    founded: String(p.founded || "").trim(),
+    history: String(p.history || "").trim(),
+    architecture: String(p.architecture || "").trim(),
+    significance: String(p.significance || "").trim(),
+    facts: (Array.isArray(p.facts) ? p.facts : String(p.facts || "").split(/\r?\n/))
+      .map((f) => String(f || "").trim()).filter(Boolean),
+    sources: (Array.isArray(p.sources) ? p.sources : [])
+      .map((src) => ({
+        title: String((src && src.title) || "").trim(),
+        url: String((src && src.url) || "").trim()
+      }))
+      .filter((src) => /^https?:\/\//i.test(src.url)),
+    imageCredits: (Array.isArray(p.imageCredits) ? p.imageCredits : [])
+      .map((c) => ({
+        url: String((c && c.url) || "").trim(),
+        title: String((c && c.title) || "").trim(),
+        author: String((c && c.author) || "").trim(),
+        license: String((c && c.license) || "").trim(),
+        pageUrl: String((c && c.pageUrl) || "").trim()
+      })),
     featured: Boolean(p.featured)
   };
 }

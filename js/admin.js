@@ -50,6 +50,12 @@ const els = {
     currency: document.getElementById("fCurrency"),
     bookingStatus: document.getElementById("fBookingStatus"),
     bookingStartDate: document.getElementById("fBookingStartDate"),
+    founded: document.getElementById("fFounded"),
+    history: document.getElementById("fHistory"),
+    architecture: document.getElementById("fArchitecture"),
+    significance: document.getElementById("fSignificance"),
+    facts: document.getElementById("fFacts"),
+    sources: document.getElementById("fSources"),
     lat: document.getElementById("fLat"),
     lng: document.getElementById("fLng")
   }
@@ -271,6 +277,9 @@ function syncHotelFields() {
   document.querySelectorAll(".hotel-field").forEach((field) => {
     field.classList.toggle("hidden", !isHotel);
   });
+  document.querySelectorAll(".place-field").forEach((field) => {
+    field.classList.toggle("hidden", isHotel);
+  });
 }
 
 function resetForm() {
@@ -297,6 +306,13 @@ function fillForm(place) {
   els.f.city.value = place.city;
   els.f.short.value = place.shortDescription;
   els.f.desc.value = place.description;
+  els.f.founded.value = place.founded || "";
+  els.f.history.value = place.history || "";
+  els.f.architecture.value = place.architecture || "";
+  els.f.significance.value = place.significance || "";
+  els.f.facts.value = (place.facts || []).join("\n");
+  els.f.sources.value = (place.sources || [])
+    .map((src) => (src.title ? src.title + " | " : "") + src.url).join("\n");
   const allImages = placeImages(place);
   /* Device-uploaded photos (data URLs) return to the upload preview so
      they can be reordered/deleted and are preserved on save. URL photos
@@ -399,6 +415,22 @@ els.form.addEventListener("submit", (event) => {
     city,
     shortDescription: els.f.short.value,
     description: els.f.desc.value || els.f.short.value,
+    founded: type === "hotel" ? "" : els.f.founded.value,
+    history: type === "hotel" ? "" : els.f.history.value,
+    architecture: type === "hotel" ? "" : els.f.architecture.value,
+    significance: type === "hotel" ? "" : els.f.significance.value,
+    facts: type === "hotel" ? [] : els.f.facts.value,
+    sources: type === "hotel" ? [] : els.f.sources.value.split(/\r?\n/)
+      .map((line) => {
+        const parts = line.split("|").map((part) => part.trim());
+        return parts.length > 1
+          ? { title: parts[0], url: parts.slice(1).join("|") }
+          : { title: "", url: parts[0] || "" };
+      })
+      .filter((src) => /^https?:\/\//i.test(src.url)),
+    imageCredits: editingId
+      ? ((places.find((p) => p.id === editingId) || {}).imageCredits || [])
+      : [],
     image: mergedImages.image,
     images: mergedImages.images,
     imageSource: els.f.imageSource.value,

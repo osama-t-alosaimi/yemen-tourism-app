@@ -32,7 +32,7 @@ const els = {
   hotelsGrid: document.getElementById("hotelsGrid"),
   hotelsCount: document.getElementById("hotelsCount"),
   hotelsEmpty: document.getElementById("hotelsEmpty"),
-  dialog: document.getElementById("detailsDialog")
+  detailPage: document.getElementById("detailPage")
 };
 
 function isFavorite(id) {
@@ -235,89 +235,166 @@ function switchSection(section) {
   render();
 }
 
-/* Thumbnail strip under the large details photo. Only rendered when a
-   place has more than one photo; thumbs are small and lazy so opening
-   the dialog stays fast. */
-function galleryHtml(place, selectedIndex) {
-  const images = placeImages(place);
-  if (images.length < 2) return "";
-  return '<div class="gallery-thumbs" role="group" aria-label="صور ' +
-    escapeHtml(place.name) + '">' +
-    images.map((src, i) =>
-      '<button type="button" class="gallery-thumb' + (i === selectedIndex ? " active" : "") +
-        '" data-gallery-index="' + i + '" aria-pressed="' + (i === selectedIndex) +
-        '" aria-label="صورة ' + (i + 1) + " من " + images.length + '">' +
-        '<img src="' + escapeHtml(imageAtWidth(src, 320)) + '" alt="" width="76" height="58" ' +
-          'loading="lazy" decoding="async" fetchpriority="low" onerror="this.remove()">' +
-      "</button>"
-    ).join("") +
-  "</div>";
+/* ---- Full detail page (replaces the old small dialog) ---- */
+const SECTION_ICONS = {
+  founded: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  history: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h13a1 1 0 0 1 1 1v15H6a1 1 0 0 1-1-1z"/><path d="M5 17a1 1 0 0 1 1-1h13"/><path d="M9 8h6"/></svg>',
+  architecture: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V8l2.5-3L12 8l2.5-3L17 8v13"/><path d="M4 21h16"/><path d="M10 21v-5a2 2 0 0 1 4 0v5"/></svg>',
+  significance: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8z"/></svg>',
+  facts: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/></svg>',
+  sources: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 1 0-6-6l-1.5 1.5"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 1 0 6 6L12.5 17.5"/></svg>'
+};
+
+function detailSection(icon, title, bodyHtml) {
+  if (!bodyHtml) return "";
+  return '<section class="detail-section"><h3><span class="detail-section-icon">' +
+    SECTION_ICONS[icon] + "</span>" + title + "</h3>" + bodyHtml + "</section>";
 }
 
-function openDetails(place, selectedIndex) {
+function galleryPageHtml(place) {
   const images = placeImages(place);
-  const index = Math.min(Math.max(selectedIndex || 0, 0), Math.max(images.length - 1, 0));
+  if (!images.length) {
+    return '<div class="detail-gallery detail-gallery-empty">' +
+      mediaHtml(place, "detail-slide-media", 900) + "</div>";
+  }
+  const slides = images.map((src, i) =>
+    '<div class="detail-slide">' +
+      '<img src="' + escapeHtml(imageAtWidth(src, 1200)) + '" alt="' +
+        escapeHtml(place.name) + " — صورة " + (i + 1) + '" ' +
+        (i === 0 ? 'fetchpriority="high"' : 'loading="lazy"') +
+        ' decoding="async" onerror="this.remove()">' +
+      '<span class="fallback-letter" aria-hidden="true">' +
+        escapeHtml((place.name || "ي").trim().charAt(0)) + "</span>" +
+    "</div>").join("");
+  const dots = images.length > 1
+    ? '<div class="gallery-dots">' + images.map((_, i) =>
+        '<button type="button" class="gallery-dot' + (i === 0 ? " active" : "") +
+        '" data-dot="' + i + '" aria-label="الصورة ' + (i + 1) + '"></button>').join("") + "</div>"
+    : "";
+  const arrows = images.length > 1
+    ? '<button type="button" class="gallery-arrow prev" id="galleryPrev" aria-label="الصورة السابقة">›</button>' +
+      '<button type="button" class="gallery-arrow next" id="galleryNext" aria-label="الصورة التالية">‹</button>'
+    : "";
+  return '<div class="detail-gallery">' +
+    '<div class="detail-gallery-track" id="galleryTrack" dir="ltr">' + slides + "</div>" +
+    arrows +
+    '<span class="gallery-counter" id="galleryCounter">1 / ' + images.length + "</span>" +
+    dots + "</div>";
+}
+
+function creditsHtml(place) {
+  const credits = (place.imageCredits || []).filter((c) => c.author || c.license || c.pageUrl);
+  if (credits.length) {
+    return '<div class="image-credits"><h4>مصادر الصور وتراخيصها</h4><ul>' +
+      credits.map((c) => "<li>" +
+        (c.pageUrl
+          ? '<a href="' + escapeHtml(c.pageUrl) + '" target="_blank" rel="noopener">' +
+            escapeHtml(c.title || "صورة") + "</a>"
+          : escapeHtml(c.title || "صورة")) +
+        (c.author ? " — " + escapeHtml(c.author) : "") +
+        (c.license ? " (" + escapeHtml(c.license) + ")" : "") +
+      "</li>").join("") + "</ul></div>";
+  }
+  if (!place.imageSource) return "";
+  return /^https?:\/\//i.test(place.imageSource)
+    ? '<p class="image-source">مصدر الصورة: <a href="' + escapeHtml(place.imageSource) +
+      '" target="_blank" rel="noopener">Wikimedia Commons</a></p>'
+    : '<p class="image-source">مصدر الصور: ' + escapeHtml(place.imageSource) + "</p>";
+}
+
+let detailOpen = false;
+function closeDetails() {
+  if (!detailOpen) return;
+  detailOpen = false;
+  els.detailPage.classList.add("hidden");
+  els.detailPage.innerHTML = "";
+  document.body.classList.remove("detail-open");
+}
+window.addEventListener("popstate", closeDetails);
+
+function openDetails(place) {
   const fav = isFavorite(place.id);
+  const isHotel = place.type === "hotel";
   const contactBtn = place.contact
     ? '<a class="btn gold" href="tel:' + escapeHtml(place.contact.replace(/\s+/g, "")) +
       '">📞 ' + escapeHtml(place.contact) + "</a>"
     : "";
-  /* imageSource may be a source-page URL or a plain credit line such as
-     «صور أرسلها صاحب التطبيق»; render each appropriately. */
-  const source = place.imageSource
-    ? (/^https?:\/\//i.test(place.imageSource)
-      ? '<p class="image-source">مصدر الصورة: <a href="' + escapeHtml(place.imageSource) +
-        '" target="_blank" rel="noopener">' +
-        (place.imageSource.includes("commons.wikimedia.org") ? "Wikimedia Commons" : "رابط المصدر") +
-        "</a></p>"
-      : '<p class="image-source">مصدر الصور: ' + escapeHtml(place.imageSource) + "</p>")
-    : "";
+  const archTitle = place.category === "طبيعة" ? "طبيعته وتضاريسه" : "عمارته ومكوناته";
+  const rich = isHotel ? "" :
+    detailSection("founded", "متى بُني؟",
+      place.founded ? "<p>" + escapeHtml(place.founded) + "</p>" : "") +
+    detailSection("history", "قصته عبر التاريخ",
+      place.history ? "<p>" + escapeHtml(place.history) + "</p>" : "") +
+    detailSection("architecture", archTitle,
+      place.architecture ? "<p>" + escapeHtml(place.architecture) + "</p>" : "") +
+    detailSection("significance", "أهميته التراثية",
+      place.significance ? "<p>" + escapeHtml(place.significance) + "</p>" : "") +
+    detailSection("facts", "حقائق سريعة",
+      place.facts && place.facts.length
+        ? '<ul class="facts-list">' + place.facts.map((f) =>
+            "<li>" + escapeHtml(f) + "</li>").join("") + "</ul>"
+        : "") +
+    detailSection("sources", "المصادر",
+      place.sources && place.sources.length
+        ? '<ul class="sources-list">' + place.sources.map((src) =>
+            '<li><a href="' + escapeHtml(src.url) + '" target="_blank" rel="noopener">' +
+            escapeHtml(src.title || src.url) + "</a></li>").join("") + "</ul>"
+        : "");
 
-  els.dialog.innerHTML =
-    '<div style="position:relative">' +
-      mediaHtml(place, "details-media", 900, images[index], "detailsMainImage") +
-      '<button class="close-btn" id="closeDialog" aria-label="إغلاق">✕</button>' +
-    "</div>" +
-    galleryHtml(place, index) +
-    '<div class="details-body">' +
+  els.detailPage.innerHTML =
+    '<div class="detail-topbar"><button type="button" class="btn ghost small" id="detailBack">→ رجوع</button>' +
+      '<span class="detail-topbar-title">' + escapeHtml(place.name) + "</span></div>" +
+    galleryPageHtml(place) +
+    '<div class="detail-body wrap">' +
       "<h2>" + escapeHtml(place.name) + "</h2>" +
       '<div class="details-meta">' +
         '<span class="meta-pill">📍 ' + escapeHtml(place.city) + "</span>" +
-        '<span class="meta-pill">' + escapeHtml(place.type === "hotel" ? "فندق" : place.category) + "</span>" +
+        '<span class="meta-pill">' + escapeHtml(isHotel ? "فندق" : place.category) + "</span>" +
       "</div>" +
       '<p class="details-desc">' + escapeHtml(place.description) + "</p>" +
       hotelFactsHtml(place, "hotel-facts details-facts") +
       '<div class="details-actions">' +
         '<a class="btn" href="' + escapeHtml(mapLink(place)) + '" target="_blank" rel="noopener">🗺️ الموقع على الخريطة</a>' +
         contactBtn +
-        '<button class="btn ghost" id="dialogFav">' + (fav ? "♥ في المفضلة" : "♡ أضف للمفضلة") + "</button>" +
+        '<button class="btn ghost" id="detailFav">' + (fav ? "♥ في المفضلة" : "♡ أضف للمفضلة") + "</button>" +
       "</div>" +
-      source +
+      rich +
+      creditsHtml(place) +
     "</div>";
 
-  document.getElementById("closeDialog").addEventListener("click", () => els.dialog.close());
-  document.getElementById("dialogFav").addEventListener("click", () => {
-    toggleFavorite(place.id);
-    openDetails(place, index);
+  detailOpen = true;
+  els.detailPage.classList.remove("hidden");
+  els.detailPage.scrollTop = 0;
+  document.body.classList.add("detail-open");
+  try { history.pushState({ detail: place.id }, ""); } catch (e) { /* file:// */ }
+
+  document.getElementById("detailBack").addEventListener("click", () => {
+    closeDetails();
+    try { history.back(); } catch (e) { /* noop */ }
   });
-  els.dialog.querySelectorAll("[data-gallery-index]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const next = Number(btn.dataset.galleryIndex);
-      const main = document.getElementById("detailsMainImage");
-      if (!main || !images[next]) return;
-      main.src = imageAtWidth(images[next], 900);
-      els.dialog.querySelectorAll("[data-gallery-index]").forEach((thumb) => {
-        const active = Number(thumb.dataset.galleryIndex) === next;
-        thumb.classList.toggle("active", active);
-        thumb.setAttribute("aria-pressed", String(active));
-      });
-    });
+  document.getElementById("detailFav").addEventListener("click", () => {
+    toggleFavorite(place.id);
+    const btn = document.getElementById("detailFav");
+    if (btn) btn.textContent = isFavorite(place.id) ? "♥ في المفضلة" : "♡ أضف للمفضلة";
   });
 
-  if (typeof els.dialog.showModal === "function") {
-    if (!els.dialog.open) els.dialog.showModal();
-  } else {
-    els.dialog.setAttribute("open", "");
+  const track = document.getElementById("galleryTrack");
+  if (track) {
+    const total = placeImages(place).length;
+    const counter = document.getElementById("galleryCounter");
+    const dots = els.detailPage.querySelectorAll(".gallery-dot");
+    const goTo = (i) => track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+    track.addEventListener("scroll", () => {
+      const i = Math.min(total - 1, Math.max(0, Math.round(track.scrollLeft / track.clientWidth)));
+      if (counter) counter.textContent = (i + 1) + " / " + total;
+      dots.forEach((d, di) => d.classList.toggle("active", di === i));
+    }, { passive: true });
+    dots.forEach((d) => d.addEventListener("click", () => goTo(Number(d.dataset.dot))));
+    const prev = document.getElementById("galleryPrev");
+    const next = document.getElementById("galleryNext");
+    const current = () => Math.round(track.scrollLeft / track.clientWidth);
+    if (prev) prev.addEventListener("click", () => goTo(Math.max(0, current() - 1)));
+    if (next) next.addEventListener("click", () => goTo(Math.min(total - 1, current() + 1)));
   }
 }
 
@@ -369,8 +446,8 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-els.dialog.addEventListener("click", (event) => {
-  if (event.target === els.dialog) els.dialog.close();
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && detailOpen) closeDetails();
 });
 
 (async function init() {
