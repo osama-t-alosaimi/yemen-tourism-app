@@ -56,19 +56,26 @@
     return host || "مصدر موثق";
   }
 
-  /* Dedupe identical label+url pairs, keep order. */
+  /* One compact bottom section only: at most four famous trusted
+     bodies, best first, one badge per body. */
+  var RANK = ["UNESCO", "Britannica", "Smithsonian", "ArchNet", "OCHA",
+    "الجهاز المركزي للإحصاء", "المركز الوطني للمعلومات", "البنك الدولي",
+    "UNDP", "FAO", "WHO", "مجلس الترويج السياحي", "History Today",
+    "Wikimedia Commons", "ويكيبيديا"];
   function badgeItems(sources) {
-    var seen = {};
-    var items = [];
+    var byLabel = {};
     (sources || []).forEach(function (src) {
       if (!src || !src.url) return;
       var label = sourceLabel(src);
-      var key = label + "|" + src.url;
-      if (seen[key]) return;
-      seen[key] = true;
-      items.push({ label: label, url: src.url, title: src.title || label });
+      if (!byLabel[label]) {
+        byLabel[label] = { label: label, url: src.url, title: src.title || label };
+      }
     });
-    return items;
+    return Object.keys(byLabel).map(function (k) { return byLabel[k]; })
+      .sort(function (a, b) {
+        var ra = RANK.indexOf(a.label), rb = RANK.indexOf(b.label);
+        return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb);
+      }).slice(0, 4);
   }
 
   /* Full end-of-page block: content sources + photo credits as badges. */
@@ -98,18 +105,14 @@
         seenCredit[key] = true;
         return true;
       });
-      html += '<p class="sources-badges-subtitle">مصادر الصور وتراخيصها</p>' +
-        '<div class="badges-row">' + credits.map(function (c) {
+      html += '<p class="sources-photo-line">الصور: ' + credits.map(function (c) {
           var label = (c.author || "Wikimedia Commons") +
             (c.license ? " · " + c.license : "");
-          var inner = '<span class="source-badge-check" aria-hidden="true">✓</span>' +
-            escapeHtml(label);
           return c.pageUrl
-            ? '<a class="source-badge photo" href="' + escapeHtml(c.pageUrl) +
-              '" target="_blank" rel="noopener" title="' +
-              escapeHtml(c.title || label) + '">' + inner + "</a>"
-            : '<span class="source-badge photo">' + inner + "</span>";
-        }).join("") + "</div>";
+            ? '<a href="' + escapeHtml(c.pageUrl) + '" target="_blank" rel="noopener" title="' +
+              escapeHtml(c.title || label) + '">' + escapeHtml(label) + "</a>"
+            : escapeHtml(label);
+        }).join("، ") + "</p>";
     }
     return html + "</section>";
   }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 4,
+  "dataVersion": 5,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -45,14 +45,17 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Sana'a_skyline.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Of_Sanaa_(95129511).jpeg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Street,_Sana'a,_Yemen.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%BA%D8%B1%D9%88%D8%A8_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%BA%D8%B1%D9%88%D8%A8_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%2C%20Sana%27a%2C%20Yemen%20-%20panoramio%20-%20%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D9%8A.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sanaa%2C%20Yemen%20%287%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Sanaa%2C%20Yemen%20%2810732756906%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
           "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
           "title": "Old City Sana'a skyline.jpg",
-          "author": "",
-          "license": "",
+          "author": "Matt May",
+          "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_Sana%27a_skyline.jpg"
         },
         {
@@ -89,6 +92,27 @@
           "author": "عمرو الصلوي",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%BA%D8%B1%D9%88%D8%A8_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%2C%20Sana%27a%2C%20Yemen%20-%20panoramio%20-%20%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D9%8A.jpg?width=1200",
+          "title": "Old City, Sana'a, Yemen - panoramio - الدياني.jpg",
+          "author": "الدياني",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City%2C_Sana%27a%2C_Yemen_-_panoramio_-_%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D9%8A.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanaa%2C%20Yemen%20%287%29.jpg?width=1200",
+          "title": "Sanaa, Yemen (7).jpg",
+          "author": "Hasso Hohmann",
+          "license": "CC BY",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sanaa%2C_Yemen_(7).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Sanaa%2C%20Yemen%20%2810732756906%29.jpg?width=1200",
+          "title": "Old Sanaa, Yemen (10732756906).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Sanaa%2C_Yemen_(10732756906).jpg"
         }
       ]
     },
@@ -137,7 +161,8 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_Al_Yemen_Sanaa_Yemen.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Bab-ul-Yemen,_Sana'a_(2286002741).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_04.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_04.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Al%20Yemen%20quarter%20in%20Sana%27a.JPG?width=1200"
       ],
       "imageCredits": [
         {
@@ -174,6 +199,13 @@
           "author": "LBM1948",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a_1987_04.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Al%20Yemen%20quarter%20in%20Sana%27a.JPG?width=1200",
+          "title": "Bab Al Yemen quarter in Sana'a.JPG",
+          "author": "Shoestring",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bab_Al_Yemen_quarter_in_Sana%27a.JPG"
         }
       ]
     },
@@ -219,7 +251,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al_hajar.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Al_Hajar,_Wadi_Dhahr,_Yemen_(4325704846).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al-Hajar_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B5%D8%B1_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%85%D8%B9_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%BA%D8%A7%D9%86%D9%81%D9%8A%D9%84%D9%8A%D8%A7_Historic_Dar_al-Hajar_palace_with_bougainvillea_trees.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B5%D8%B1_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%85%D8%B9_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%BA%D8%A7%D9%86%D9%81%D9%8A%D9%84%D9%8A%D8%A7_Historic_Dar_al-Hajar_palace_with_bougainvillea_trees.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Interior%2C%20Dar%20al%20Hajar%2C%20Yemen%20%2816481530632%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al%20Hajar%20%28%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%29%2C%20Wadi%20Dhahr%20-%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B8%D9%87%D8%B1%20%282286455307%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al%20Hajar%20%28%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%29%2C%20Wadi%20Dhahr%20-%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B8%D9%87%D8%B1%20%282286465341%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -256,6 +291,27 @@
           "author": "Ayah Alakwaa",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%85%D8%B9_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%BA%D8%A7%D9%86%D9%81%D9%8A%D9%84%D9%8A%D8%A7_Historic_Dar_al-Hajar_palace_with_bougainvillea_trees.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior%2C%20Dar%20al%20Hajar%2C%20Yemen%20%2816481530632%29.jpg?width=1200",
+          "title": "Interior, Dar al Hajar, Yemen (16481530632).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Interior%2C_Dar_al_Hajar%2C_Yemen_(16481530632).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al%20Hajar%20%28%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%29%2C%20Wadi%20Dhahr%20-%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B8%D9%87%D8%B1%20%282286455307%29.jpg?width=1200",
+          "title": "Dar al Hajar (دار الحجر), Wadi Dhahr - وادي ظهر (2286455307).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_al_Hajar_(%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1)%2C_Wadi_Dhahr_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B8%D9%87%D8%B1_(2286455307).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al%20Hajar%20%28%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%29%2C%20Wadi%20Dhahr%20-%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B8%D9%87%D8%B1%20%282286465341%29.jpg?width=1200",
+          "title": "Dar al Hajar (دار الحجر), Wadi Dhahr - وادي ظهر (2286465341).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_al_Hajar_(%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1)%2C_Wadi_Dhahr_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B8%D9%87%D8%B1_(2286465341).jpg"
         }
       ]
     },
@@ -391,7 +447,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4325078672).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4325016717).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4324333157).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325159944%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325073196%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -428,6 +486,20 @@
           "author": "NamiaAli",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325159944%29.jpg?width=1200",
+          "title": "Souk Al Milh, Sana, Yemen (4325159944).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh%2C_Sana%2C_Yemen_(4325159944).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325073196%29.jpg?width=1200",
+          "title": "Souk Al Milh, Sana, Yemen (4325073196).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh%2C_Sana%2C_Yemen_(4325073196).jpg"
         }
       ]
     },
@@ -474,7 +546,11 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_National_Museum,_Sana'a_(13102881435).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_Museum.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_00.JPG?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_07.JPG?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'_national_museum_07.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2004.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2005.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2006.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sabaic%20inscription%20%28YM%20371%29%20in%20the%20National%20Museum%20of%20Yemen.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -518,6 +594,34 @@
           "author": "Email4mobile",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27_national_museum_07.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2004.jpg?width=1200",
+          "title": "Sana' national museum 04.jpg",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27_national_museum_04.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2005.jpg?width=1200",
+          "title": "Sana' national museum 05.jpg",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27_national_museum_05.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27%20national%20museum%2006.jpg?width=1200",
+          "title": "Sana' national museum 06.jpg",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27_national_museum_06.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sabaic%20inscription%20%28YM%20371%29%20in%20the%20National%20Museum%20of%20Yemen.jpg?width=1200",
+          "title": "Sabaic inscription (YM 371) in the National Museum of Yemen.jpg",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sabaic_inscription_(YM_371)_in_the_National_Museum_of_Yemen.jpg"
         }
       ]
     },
@@ -741,7 +845,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla_(Yemen).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla,_Yemen.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla_01.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_-_49222204591.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen_-_49222204591.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2002.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%20IMG%205662.JPG?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2C%20Yemen%20%2814159866964%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -778,6 +885,27 @@
           "author": "Rod Waddington",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen_-_49222204591.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2002.jpg?width=1200",
+          "title": "Jibla 02.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla_02.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%20IMG%205662.JPG?width=1200",
+          "title": "Jibla IMG 5662.JPG",
+          "author": "Waleed uuw",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla_IMG_5662.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2C%20Yemen%20%2814159866964%29.jpg?width=1200",
+          "title": "Jibla, Yemen (14159866964).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla%2C_Yemen_(14159866964).jpg"
         }
       ]
     },
@@ -1007,7 +1135,12 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Mashnah%20Waterfal%20-%20Ibb.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_District_-_waterfall_-_Ibb.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_waterfall_-_Panorama_360%C2%B0.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Mashannah_waterfall_-_Panorama_360%C2%B0.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%2C%20Ibb.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%2C%20Ibb%20%2855538748331%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%20%282021%29%20Ibb.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%20District%20-%20Ibb.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1030,6 +1163,41 @@
           "author": "Fuad Al-Qrize",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_waterfall_-_Panorama_360%C2%B0.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%2C%20Ibb.jpg?width=1200",
+          "title": "Al Mashannah, Ibb.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah%2C_Ibb.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%2C%20Ibb%20%2855538748331%29.jpg?width=1200",
+          "title": "Al Mashannah, Ibb (55538748331).jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah%2C_Ibb_(55538748331).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah.jpg?width=1200",
+          "title": "Al Mashannah.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%20%282021%29%20Ibb.jpg?width=1200",
+          "title": "Al Mashannah (2021) Ibb.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_(2021)_Ibb.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%20District%20-%20Ibb.jpg?width=1200",
+          "title": "Al Mashannah District - Ibb.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_District_-_Ibb.jpg"
         }
       ]
     },
@@ -1259,7 +1427,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/15_%C5%A0ibam_(2).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Mud-Skyscrapers_of_Shibam,_Hadramawt_Valley_(2286363119).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Walled_City_of_Shibam-109039.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam,_Yemen_03.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam,_Yemen_03.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Yemen%20Interior.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%2C%20Yemen%2016.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%2C%20Yemen%2024.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1296,6 +1467,27 @@
           "author": "Hasso Hohmann",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_03.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Yemen%20Interior.jpg?width=1200",
+          "title": "Shibam Yemen Interior.jpg",
+          "author": "Jialiang Gao",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam_Yemen_Interior.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%2C%20Yemen%2016.jpg?width=1200",
+          "title": "Shibam, Yemen 16.jpg",
+          "author": "Hasso Hohmann",
+          "license": "CC BY",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam%2C_Yemen_16.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%2C%20Yemen%2024.jpg?width=1200",
+          "title": "Shibam, Yemen 24.jpg",
+          "author": "Hasso Hohmann",
+          "license": "CC BY",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam%2C_Yemen_24.jpg"
         }
       ]
     },
@@ -1345,7 +1537,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon's_Blood_Trees_(30428033764).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Arher_dunes_(6408219309).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Homhil_Plateau,_Socotra,_Yemen.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Coastal_Mtns,_Socotra_Island_(10422018445).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Coastal_Mtns,_Socotra_Island_(10422018445).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%202.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dixam%20plateau%20%286407168437%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dixam%20canyon%20%286407166887%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1382,6 +1577,27 @@
           "author": "Rod Waddington from Kergunyah, Australia",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Coastal_Mtns,_Socotra_Island_(10422018445).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%202.jpg?width=1200",
+          "title": "Dragonblood tree in Socotra 2.jpg",
+          "author": "Alex38",
+          "license": "CC BY",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dixam%20plateau%20%286407168437%29.jpg?width=1200",
+          "title": "Dixam plateau (6407168437).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dixam_plateau_(6407168437).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dixam%20canyon%20%286407166887%29.jpg?width=1200",
+          "title": "Dixam canyon (6407166887).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dixam_canyon_(6407166887).jpg"
         }
       ]
     },
@@ -1425,7 +1641,9 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2002.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_bridge.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_Bridge.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_Bridge.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah%2001.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2001.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1448,6 +1666,20 @@
           "author": "Bernard Gagnon",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Shaharah_Bridge.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah%2001.jpg?width=1200",
+          "title": "Shaharah 01.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shaharah_01.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2001.jpg?width=1200",
+          "title": "Shehara 01.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shehara_01.jpg"
         }
       ]
     },
@@ -1493,7 +1725,8 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_Town_of_Zabid-111651.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Streets_of_Zabid_(8683416670).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D9%84%D8%B9%D8%A9_%D8%B2%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid.JPG?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%20flickr01.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1530,6 +1763,13 @@
           "author": "Beloubet",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Zabid.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%20flickr01.jpg?width=1200",
+          "title": "Zabid flickr01.jpg",
+          "author": "txago",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Zabid_flickr01.jpg"
         }
       ]
     },
@@ -1576,7 +1816,8 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/The_castle_above_Taiz_(8683935588).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz_(15095300476)_(cropped).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/27_Taizz_(2).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Qlatt_alqahera-taiz_city.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qlatt_alqahera-taiz_city.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Taizz%20flicr02.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1620,6 +1861,13 @@
           "author": "AHMAD ALSHIBANI",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Qlatt_alqahera-taiz_city.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taizz%20flicr02.jpg?width=1200",
+          "title": "Taizz flicr02.jpg",
+          "author": "ai@ce",
+          "license": "CC BY",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taizz_flicr02.jpg"
         }
       ]
     },
@@ -1756,7 +2004,11 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/161_Vadi_Doan_(3).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Architecture_of_Wadi_Dawan.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr_Bugshan.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Sif,_Wadi_Dawan_(2286411283).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sif,_Wadi_Dawan_(2286411283).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bait%20Bugshan%2C%20Khaylla%20%282286475725%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sif%20%282286414389%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Vernacular%20architecture%20in%20Wadi%20Dawan%20%282286475323%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Dawan%20%282286467921%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1800,6 +2052,34 @@
           "author": "Dan from Brussels, Europe",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sif,_Wadi_Dawan_(2286411283).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bait%20Bugshan%2C%20Khaylla%20%282286475725%29.jpg?width=1200",
+          "title": "Bait Bugshan, Khaylla (2286475725).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bait_Bugshan%2C_Khaylla_(2286475725).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sif%20%282286414389%29.jpg?width=1200",
+          "title": "Sif (2286414389).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sif_(2286414389).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vernacular%20architecture%20in%20Wadi%20Dawan%20%282286475323%29.jpg?width=1200",
+          "title": "Vernacular architecture in Wadi Dawan (2286475323).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vernacular_architecture_in_Wadi_Dawan_(2286475323).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Dawan%20%282286467921%29.jpg?width=1200",
+          "title": "Wadi Dawan (2286467921).jpg",
+          "author": "Dan from Brussels, Europe",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Dawan_(2286467921).jpg"
         }
       ]
     },
@@ -1928,7 +2208,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban,_Yemen_(9661626495).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A9_%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D9%8A%D8%A9_%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%83%D9%88%D9%83%D8%A8%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9_%D8%B9%D9%84%D9%89_%D8%AD%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%AC%D8%A8%D9%84_Panoramic_view_of_Kawkaban_city_perched_on_the_mountain_cliff.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban_View,_Yemen_(11449578805).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/03_Kavkaban_(7).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/03_Kavkaban_(7).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20Kawkaban%20Fortress%20Town%2C%20Yemen%20%2811450070656%29.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20from%20Kawkaban%2C%20Haraz%20Mountains%2C%20Yemen%20%284324900403%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -1972,6 +2254,20 @@
           "author": "Ljuba brank",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:03_Kavkaban_(7).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20Kawkaban%20Fortress%20Town%2C%20Yemen%20%2811450070656%29.jpg?width=1200",
+          "title": "Entrance Kawkaban Fortress Town, Yemen (11450070656).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Kawkaban_Fortress_Town%2C_Yemen_(11450070656).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20from%20Kawkaban%2C%20Haraz%20Mountains%2C%20Yemen%20%284324900403%29.jpg?width=1200",
+          "title": "Shibam from Kawkaban, Haraz Mountains, Yemen (4324900403).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Shibam_from_Kawkaban%2C_Haraz_Mountains%2C_Yemen_(4324900403).jpg"
         }
       ]
     },
@@ -2023,10 +2319,19 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Mana%E2%80%98mah%2C%20Dalal%2C%20Ba%E2%80%98dan%20District%2C%20Ibb.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%E1%B8%A8ays%C4%81n%2C%20Jabal%20al%E2%80%91Duqayq%2C%20Ba%27dan%20%28Ibb%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Harth%20-%20Islah%20in%20Ba%27dan%20District%20in%20Ibb.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Harth%20-%20Islah%20in%20Ba%27dan%20District%20in%20Ibb%202.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Harth%20-%20Islah%20in%20Ba%27dan%20District%20in%20Ibb%202.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%20%282021%29%20Ba%27dan%2C%20Ibb.jpg?width=1200"
       ],
       "imageSource": "Wikimedia Commons",
-      "imageCredits": []
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mashannah%20%282021%29%20Ba%27dan%2C%20Ibb.jpg?width=1200",
+          "title": "Al Mashannah (2021) Ba'dan, Ibb.jpg",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_(2021)_Ba%27dan%2C_Ibb.jpg"
+        }
+      ]
     },
     {
       "id": "hisn-al-manar-baadan",
@@ -2119,10 +2424,28 @@
           "url": "https://exa.ai/library/place/0yfyxksvbz2"
         }
       ],
-      "image": "",
-      "images": [],
-      "imageSource": "",
-      "imageCredits": []
+      "image": "https://cdnintech.com/media/chapter/1198882/1786621532-888261956/media/F2.png",
+      "images": [
+        "https://cdnintech.com/media/chapter/1198882/1786621532-888261956/media/F2.png",
+        "https://cdnintech.com/media/chapter/1198882/1786621532-888261956/media/F3.png"
+      ],
+      "imageSource": "https://www.intechopen.com/chapters/1198882",
+      "imageCredits": [
+        {
+          "url": "https://cdnintech.com/media/chapter/1198882/1786621532-888261956/media/F2.png",
+          "title": "Al-Jalalia higher school structure",
+          "author": "Mohamed Saleh Al-Haj and Lily Filson",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://www.intechopen.com/chapters/1198882"
+        },
+        {
+          "url": "https://cdnintech.com/media/chapter/1198882/1786621532-888261956/media/F3.png",
+          "title": "Al-Jalalia minaret and surrounding houses",
+          "author": "Mohamed Saleh Al-Haj and Lily Filson",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://www.intechopen.com/chapters/1198882"
+        }
+      ]
     },
     {
       "id": "hisn-al-taakar",
@@ -2618,7 +2941,8 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Marib.JPG?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/08_Marib_(10).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/08_Marib_(12).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/08_Marib_(14).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/08_Marib_(14).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient%20Ma%27rib%2002.jpg?width=1200"
       ],
       "imageSource": "Wikimedia Commons",
       "mapUrl": "",
@@ -2691,6 +3015,13 @@
           "author": "Ljuba brank",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:08_Marib_(14).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient%20Ma%27rib%2002.jpg?width=1200",
+          "title": "Ancient Ma'rib 02.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Ma%27rib_02.jpg"
         }
       ]
     },

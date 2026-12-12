@@ -781,9 +781,8 @@ body.detail-open { overflow: hidden; }
 .sources-badges-title {
   margin: 0 0 10px; font-weight: 800; color: #5a3a1a; font-size: .9rem;
 }
-.sources-badges-subtitle {
-  margin: 14px 0 8px; font-weight: 700; color: #8a5a12; font-size: .8rem;
-}
+.sources-photo-line { margin: 10px 0 0; font-size: .72rem; line-height: 1.7; color: #8a7355; }
+.sources-photo-line a { color: #8a5a12; text-decoration: none; }
 .badges-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .source-badge {
   display: inline-flex; align-items: center; gap: 6px;
