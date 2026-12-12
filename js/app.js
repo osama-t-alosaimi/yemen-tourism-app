@@ -194,6 +194,12 @@ function render() {
   renderTabs();
   renderCityChips();
   renderChips();
+  /* Governorate profile card follows the selected city (landmarks only). */
+  if (window.YemenGovernorates && window.YemenGovernorates.renderCard) {
+    window.YemenGovernorates.renderCard(
+      state.section === "places" && state.city !== ALL_CITIES ? state.city : null
+    );
+  }
   const results = filteredPlaces();
   const showPlaces = state.section === "places";
   const showHotels = state.section === "hotels";
@@ -334,12 +340,7 @@ function openDetails(place) {
         ? '<ul class="facts-list">' + place.facts.map((f) =>
             "<li>" + escapeHtml(f) + "</li>").join("") + "</ul>"
         : "") +
-    detailSection("sources", "المصادر",
-      place.sources && place.sources.length
-        ? '<ul class="sources-list">' + place.sources.map((src) =>
-            '<li><a href="' + escapeHtml(src.url) + '" target="_blank" rel="noopener">' +
-            escapeHtml(src.title || src.url) + "</a></li>").join("") + "</ul>"
-        : "");
+    ""; /* Sources render as badges at the very end of the page. */
 
   els.detailPage.innerHTML =
     '<div class="detail-topbar"><button type="button" class="btn ghost small" id="detailBack">→ رجوع</button>' +
@@ -359,7 +360,13 @@ function openDetails(place) {
         '<button class="btn ghost" id="detailFav">' + (fav ? "♥ في المفضلة" : "♡ أضف للمفضلة") + "</button>" +
       "</div>" +
       rich +
-      creditsHtml(place) +
+      /* Visitor comments belong to landmarks (as requested); hotel pages
+         keep their booking/contact layout unchanged. */
+      (isHotel ? "" : '<div id="commentsMount"></div>') +
+      /* Trusted sources last of all: small badges, content first. */
+      (window.YemenSources
+        ? window.YemenSources.badgesHtml(place.sources, place.imageCredits)
+        : creditsHtml(place)) +
     "</div>";
 
   detailOpen = true;
@@ -372,10 +379,20 @@ function openDetails(place) {
     closeDetails();
     try { history.back(); } catch (e) { /* noop */ }
   });
+  /* Comments unlock for signed-in visitors who pressed the heart. */
+  let commentsView = null;
+  const commentsMount = document.getElementById("commentsMount");
+  if (commentsMount && window.YemenComments && window.YemenComments.mount) {
+    commentsView = window.YemenComments.mount(commentsMount, place, {
+      isFavorite: () => isFavorite(place.id)
+    });
+  }
+
   document.getElementById("detailFav").addEventListener("click", () => {
     toggleFavorite(place.id);
     const btn = document.getElementById("detailFav");
     if (btn) btn.textContent = isFavorite(place.id) ? "♥ في المفضلة" : "♡ أضف للمفضلة";
+    if (commentsView) commentsView.refresh();
   });
 
   const track = document.getElementById("galleryTrack");

@@ -6,7 +6,7 @@
    Bump CACHE_VERSION when the shell changes; old caches are deleted on
    activate so users are never stuck on an old version. */
 
-const CACHE_VERSION = "v7";
+const CACHE_VERSION = "v8";
 const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
 const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
 
@@ -20,6 +20,9 @@ const APP_SHELL = [
   "js/admin.js",
   "js/auth-config.js",
   "js/auth.js",
+  "js/source-badges.js",
+  "js/comments.js",
+  "js/governorates.js",
   "js/pwa.js",
   "manifest.webmanifest",
   "admin.webmanifest",
@@ -28,6 +31,7 @@ const APP_SHELL = [
   "icons/icon-maskable-512.png",
   "icons/apple-touch-icon.png",
   "data/places.json",
+  "data/governorates.json",
   /* Hisn Hub gallery thumbnails (small); full photos cache on first view. */
   "images/hisn-hub/thumbs/hisn-hub-1.jpg",
   "images/hisn-hub/thumbs/hisn-hub-2.jpg",

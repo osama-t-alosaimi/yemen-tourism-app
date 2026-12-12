@@ -1,0 +1,120 @@
+/* Yemen Tourism App — trusted-source badges.
+ *
+ * Sources sit at the very end of a landmark/governorate page as small
+ * elegant badges naming the trusted body (UNESCO, الجهاز المركزي
+ * للإحصاء, OCHA, …) under «مستخلص وموثق من جهات موثوقة». Each badge is
+ * a link to the source; long link lists never interrupt the content.
+ */
+(function (global) {
+  "use strict";
+
+  var DOMAIN_LABELS = [
+    [/unesco\.org$/, "UNESCO"],
+    [/cso-yemen|cso\.gov\.ye|yemencso/, "الجهاز المركزي للإحصاء"],
+    [/ocha|reliefweb\.int$/, "OCHA"],
+    [/yemen-nic|yemennic|nic\.gov\.ye/, "المركز الوطني للمعلومات"],
+    [/wikipedia\.org$/, "ويكيبيديا"],
+    [/wikimedia\.org$/, "Wikimedia Commons"],
+    [/britannica\.com$/, "Britannica"],
+    [/archnet\.org$/, "ArchNet"],
+    [/althawrah\.ye$/, "صحيفة الثورة"],
+    [/yementimes\.com$/, "Yemen Times"],
+    [/alkhaleej\.ae$/, "صحيفة الخليج"],
+    [/historytoday\.com$/, "History Today"],
+    [/smithsonianmag\.com$/, "Smithsonian"],
+    [/mapcarta\.com$/, "Mapcarta"],
+    [/geonames\.org$/, "GeoNames"],
+    [/yementourism\.org$/, "مجلس الترويج السياحي"],
+    [/who\.int$/, "WHO"],
+    [/worldbank\.org$/, "البنك الدولي"],
+    [/undp\.org$/, "UNDP"],
+    [/fao\.org$/, "FAO"]
+  ];
+
+  function escapeHtml(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  function hostOf(url) {
+    var match = String(url || "").match(/^https?:\/\/([^\/:?#]+)/i);
+    return match ? match[1].toLowerCase().replace(/^www\./, "") : "";
+  }
+
+  /* Short trusted-body name for a source: known domains map to the
+     organisation; otherwise the first title segment, trimmed. */
+  function sourceLabel(source) {
+    source = source || {};
+    var host = hostOf(source.url);
+    for (var i = 0; i < DOMAIN_LABELS.length; i++) {
+      if (DOMAIN_LABELS[i][0].test(host)) return DOMAIN_LABELS[i][1];
+    }
+    var title = String(source.title || "").trim();
+    var head = title.split(/[–—|:-]/)[0].trim();
+    if (head && head.length <= 42) return head;
+    return host || "مصدر موثق";
+  }
+
+  /* Dedupe identical label+url pairs, keep order. */
+  function badgeItems(sources) {
+    var seen = {};
+    var items = [];
+    (sources || []).forEach(function (src) {
+      if (!src || !src.url) return;
+      var label = sourceLabel(src);
+      var key = label + "|" + src.url;
+      if (seen[key]) return;
+      seen[key] = true;
+      items.push({ label: label, url: src.url, title: src.title || label });
+    });
+    return items;
+  }
+
+  /* Full end-of-page block: content sources + photo credits as badges. */
+  function badgesHtml(sources, imageCredits) {
+    var items = badgeItems(sources);
+    var credits = (imageCredits || []).filter(function (c) {
+      return c && (c.pageUrl || c.author || c.license);
+    });
+    if (!items.length && !credits.length) return "";
+    var html = '<section class="sources-badges" aria-label="المصادر الموثوقة">' +
+      '<p class="sources-badges-title">مستخلص وموثق من جهات موثوقة</p>';
+    if (items.length) {
+      html += '<div class="badges-row">' + items.map(function (item) {
+        return '<a class="source-badge" href="' + escapeHtml(item.url) +
+          '" target="_blank" rel="noopener" title="' + escapeHtml(item.title) + '">' +
+          '<span class="source-badge-check" aria-hidden="true">✓</span>' +
+          escapeHtml(item.label) + "</a>";
+      }).join("") + "</div>";
+    }
+    if (credits.length) {
+      html += '<p class="sources-badges-subtitle">مصادر الصور وتراخيصها</p>' +
+        '<div class="badges-row">' + credits.map(function (c) {
+          var label = (c.author || "Wikimedia Commons") +
+            (c.license ? " · " + c.license : "");
+          var inner = '<span class="source-badge-check" aria-hidden="true">✓</span>' +
+            escapeHtml(label);
+          return c.pageUrl
+            ? '<a class="source-badge photo" href="' + escapeHtml(c.pageUrl) +
+              '" target="_blank" rel="noopener" title="' +
+              escapeHtml(c.title || label) + '">' + inner + "</a>"
+            : '<span class="source-badge photo">' + inner + "</span>";
+        }).join("") + "</div>";
+    }
+    return html + "</section>";
+  }
+
+  var api = {
+    escapeHtml: escapeHtml,
+    hostOf: hostOf,
+    sourceLabel: sourceLabel,
+    badgeItems: badgeItems,
+    badgesHtml: badgesHtml
+  };
+
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = api;
+  }
+  global.YemenSources = api;
+})(typeof window !== "undefined" ? window : globalThis);
