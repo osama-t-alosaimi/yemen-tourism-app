@@ -779,17 +779,17 @@ body.detail-open { overflow: hidden; }
   margin-top: 26px; padding-top: 18px; border-top: 1px dashed #e2d2ac;
 }
 .sources-badges-title {
-  margin: 0 0 12px; font-weight: 800; color: #5a3a1a; font-size: .98rem;
+  margin: 0 0 10px; font-weight: 800; color: #5a3a1a; font-size: .9rem;
 }
 .sources-badges-subtitle {
-  margin: 16px 0 10px; font-weight: 700; color: #8a5a12; font-size: .88rem;
+  margin: 14px 0 8px; font-weight: 700; color: #8a5a12; font-size: .8rem;
 }
 .badges-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .source-badge {
   display: inline-flex; align-items: center; gap: 6px;
   background: linear-gradient(150deg, #fff8e8, #f3e3ba);
   border: 1px solid #d9b96a; border-radius: 999px;
-  padding: 6px 13px; font-size: .84rem; font-weight: 700; color: #5a3a1a;
+  padding: 5px 11px; font-size: .8rem; font-weight: 700; color: #5a3a1a;
   text-decoration: none; box-shadow: 0 2px 6px rgba(61,39,24,.07);
   transition: transform .15s ease, box-shadow .15s ease;
 }
@@ -799,4 +799,4 @@ a.source-badge:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(
   width: 16px; height: 16px; border-radius: 50%; flex: 0 0 auto;
   background: #8a5a12; color: #fff8e8; font-size: .68rem; font-weight: 900;
 }
-.source-badge.photo { background: #fffdf7; border-color: #eadfc6; font-weight: 600; }
+.source-badge.photo { background: #fffdf7; border-color: #eadfc6; font-weight: 600; font-size: .76rem; padding: 4px 10px; }

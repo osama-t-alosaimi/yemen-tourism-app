@@ -289,17 +289,18 @@ function galleryPageHtml(place) {
 }
 
 function creditsHtml(place) {
-  const credits = (place.imageCredits || []).filter((c) => c.author || c.license || c.pageUrl);
+  /* Compact fallback only if source-badges.js failed to load: never a
+     big link list. Photo credits stay one small line. */
+  const credits = (place.imageCredits || []).filter((c) => c.author || c.license);
   if (credits.length) {
-    return '<div class="image-credits"><h4>مصادر الصور وتراخيصها</h4><ul>' +
-      credits.map((c) => "<li>" +
-        (c.pageUrl
-          ? '<a href="' + escapeHtml(c.pageUrl) + '" target="_blank" rel="noopener">' +
-            escapeHtml(c.title || "صورة") + "</a>"
-          : escapeHtml(c.title || "صورة")) +
-        (c.author ? " — " + escapeHtml(c.author) : "") +
-        (c.license ? " (" + escapeHtml(c.license) + ")" : "") +
-      "</li>").join("") + "</ul></div>";
+    const seen = new Set();
+    const parts = [];
+    credits.forEach((c) => {
+      const label = (c.author || "Wikimedia Commons") + (c.license ? " · " + c.license : "");
+      if (!seen.has(label)) { seen.add(label); parts.push(label); }
+    });
+    return '<p class="image-source">مصادر الصور وتراخيصها: ' +
+      escapeHtml(parts.join("، ")) + "</p>";
   }
   if (!place.imageSource) return "";
   return /^https?:\/\//i.test(place.imageSource)
@@ -357,7 +358,7 @@ function openDetails(place) {
       '<div class="details-actions">' +
         '<a class="btn" href="' + escapeHtml(mapLink(place)) + '" target="_blank" rel="noopener">🗺️ الموقع على الخريطة</a>' +
         contactBtn +
-        '<button class="btn ghost" id="detailFav">' + (fav ? "♥ في المفضلة" : "♡ أضف للمفضلة") + "</button>" +
+        '<button class="btn ghost" id="detailFav">' + (fav ? "♥ في المفضلة — اكتب تعليقك" : "♡ أضف للمفضلة وعلّق") + "</button>" +
       "</div>" +
       rich +
       /* Visitor comments belong to landmarks (as requested); hotel pages
@@ -391,8 +392,13 @@ function openDetails(place) {
   document.getElementById("detailFav").addEventListener("click", () => {
     toggleFavorite(place.id);
     const btn = document.getElementById("detailFav");
-    if (btn) btn.textContent = isFavorite(place.id) ? "♥ في المفضلة" : "♡ أضف للمفضلة";
+    if (btn) btn.textContent = isFavorite(place.id) ? "♥ في المفضلة — اكتب تعليقك" : "♡ أضف للمفضلة وعلّق";
     if (commentsView) commentsView.refresh();
+    if (isFavorite(place.id) && commentsMount) {
+      commentsMount.scrollIntoView({ behavior: "smooth", block: "start" });
+      const box = commentsMount.querySelector("textarea");
+      if (box) setTimeout(() => box.focus({ preventScroll: true }), 450);
+    }
   });
 
   const track = document.getElementById("galleryTrack");

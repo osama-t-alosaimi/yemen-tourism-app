@@ -6,7 +6,7 @@
    Bump CACHE_VERSION when the shell changes; old caches are deleted on
    activate so users are never stuck on an old version. */
 
-const CACHE_VERSION = "v8";
+const CACHE_VERSION = "v9";
 const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
 const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
 
@@ -62,7 +62,15 @@ self.addEventListener("activate", (event) => {
 });
 
 function isDataRequest(url) {
-  return url.pathname.endsWith("/data/places.json");
+  return url.pathname.endsWith("/data/places.json") ||
+    url.pathname.endsWith("/data/governorates.json");
+}
+
+/* JS/CSS are network-first too: stale-while-revalidate served the old
+   shell for one whole visit, which left users on outdated rendering
+   (e.g. the old big sources list) after an update was published. */
+function isCodeRequest(url) {
+  return /\.(?:js|css)$/.test(url.pathname);
 }
 
 function isPageRequest(request, url) {
@@ -129,7 +137,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (isPageRequest(request, url) || isDataRequest(url)) {
+  if (isPageRequest(request, url) || isDataRequest(url) || isCodeRequest(url)) {
     event.respondWith(networkFirst(request));
   } else {
     event.respondWith(staleWhileRevalidate(request));

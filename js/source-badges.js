@@ -89,6 +89,15 @@
       }).join("") + "</div>";
     }
     if (credits.length) {
+      /* Aggregate identical author+license credits into one small badge;
+         full file titles stay in the badge tooltip/link only. */
+      var seenCredit = {};
+      credits = credits.filter(function (c) {
+        var key = (c.author || "") + "|" + (c.license || "");
+        if (seenCredit[key]) return false;
+        seenCredit[key] = true;
+        return true;
+      });
       html += '<p class="sources-badges-subtitle">مصادر الصور وتراخيصها</p>' +
         '<div class="badges-row">' + credits.map(function (c) {
           var label = (c.author || "Wikimedia Commons") +
