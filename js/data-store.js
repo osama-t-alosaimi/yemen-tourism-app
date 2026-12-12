@@ -1,0 +1,150 @@
+/* Yemen Tourism App — shared data layer.
+   Data lives in data/places.json (published) and can be overridden locally
+   from the admin panel, which saves to localStorage on this device only. */
+
+const PLACES_KEY = "yemenTourism.places.v1";
+const FAVORITES_KEY = "yemenTourism.favorites.v1";
+
+const CATEGORIES = ["الكل", "معالم أثرية", "طبيعة", "مدن تاريخية", "فنادق", "المفضلة"];
+
+function normalizePlace(raw, index) {
+  const p = raw && typeof raw === "object" ? raw : {};
+  const type = p.type === "hotel" ? "hotel" : "place";
+  const lat = Number(p.lat);
+  const lng = Number(p.lng);
+  const rawPrice = p.pricePerNight !== undefined ? p.pricePerNight : p.price;
+  const price = Number(rawPrice);
+  const rawBookingDate = String(p.bookingStartDate || p.bookingStart || "").trim();
+  return {
+    id: String(p.id || "place-" + Date.now() + "-" + (index || 0)),
+    type,
+    category: String(p.category || (type === "hotel" ? "فنادق" : "معالم أثرية")),
+    name: String(p.name || "").trim(),
+    city: String(p.city || "").trim(),
+    shortDescription: String(p.shortDescription || "").trim(),
+    description: String(p.description || p.shortDescription || "").trim(),
+    image: String(p.image || "").trim(),
+    imageSource: String(p.imageSource || "").trim(),
+    mapUrl: String(p.mapUrl || "").trim(),
+    lat: Number.isFinite(lat) && p.lat !== null && p.lat !== "" ? lat : null,
+    lng: Number.isFinite(lng) && p.lng !== null && p.lng !== "" ? lng : null,
+    contact: String(p.contact || "").trim(),
+    /* Hotel-only optional fields. Older imported data without them
+       normalizes to empty values instead of breaking. */
+    pricePerNight: Number.isFinite(price) && price >= 0 &&
+      rawPrice !== null && rawPrice !== "" && rawPrice !== undefined ? price : null,
+    currency: String(p.currency || "").trim(),
+    bookingStartDate: /^\d{4}-\d{2}-\d{2}$/.test(rawBookingDate) ? rawBookingDate : "",
+    bookingStatus: String(p.bookingStatus || "").trim(),
+    featured: Boolean(p.featured)
+  };
+}
+
+function normalizePlaces(list) {
+  if (!Array.isArray(list)) return [];
+  return list.map(normalizePlace).filter((p) => p.name);
+}
+
+function extractPlaces(data) {
+  if (Array.isArray(data)) return normalizePlaces(data);
+  if (data && Array.isArray(data.places)) return normalizePlaces(data.places);
+  return null;
+}
+
+function readLocalPlaces() {
+  try {
+    const raw = localStorage.getItem(PLACES_KEY);
+    if (!raw) return null;
+    return extractPlaces(JSON.parse(raw));
+  } catch (err) {
+    return null;
+  }
+}
+
+function saveLocalPlaces(places) {
+  localStorage.setItem(PLACES_KEY, JSON.stringify({ version: 1, places }));
+}
+
+function clearLocalPlaces() {
+  localStorage.removeItem(PLACES_KEY);
+}
+
+async function fetchSeedPlaces() {
+  const res = await fetch("data/places.json", { cache: "no-cache" });
+  if (!res.ok) throw new Error("places.json HTTP " + res.status);
+  const data = await res.json();
+  const places = extractPlaces(data);
+  if (!places) throw new Error("places.json: unexpected format");
+  return places;
+}
+
+/* Returns { places, source: "local" | "seed" } */
+async function loadPlaces() {
+  const local = readLocalPlaces();
+  if (local && local.length) return { places: local, source: "local" };
+  const seed = await fetchSeedPlaces();
+  return { places: seed, source: "seed" };
+}
+
+function readFavorites() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(FAVORITES_KEY) || "[]");
+    return Array.isArray(raw) ? raw.map(String) : [];
+  } catch (err) {
+    return [];
+  }
+}
+
+function saveFavorites(ids) {
+  localStorage.setItem(FAVORITES_KEY, JSON.stringify(ids));
+}
+
+function mapLink(place) {
+  if (place.mapUrl) return place.mapUrl;
+  /* With verified coordinates, link straight to directions to the place
+     itself instead of a generic name search. */
+  if (place.lat !== null && place.lng !== null) {
+    return "https://www.google.com/maps/dir/?api=1&destination=" +
+      encodeURIComponent(place.lat + "," + place.lng);
+  }
+  const query = [place.name, place.city, "اليمن"].filter(Boolean).join(" ");
+  return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
+}
+
+function hotelPriceLabel(place) {
+  if (!place || place.type !== "hotel" || place.pricePerNight === null) return "";
+  const amount = Number(place.pricePerNight).toLocaleString("ar-YE-u-nu-latn");
+  return "سعر الليلة: " + amount + (place.currency ? " " + place.currency : "");
+}
+
+function hotelBookingLabel(place) {
+  if (!place || place.type !== "hotel") return "";
+  const parts = [];
+  if (place.bookingStatus) parts.push(place.bookingStatus);
+  if (place.bookingStartDate) parts.push("بداية الحجز: " + place.bookingStartDate);
+  return parts.join(" · ");
+}
+
+function escapeHtml(value) {
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+let toastTimer = null;
+function showToast(message) {
+  let toast = document.querySelector(".toast");
+  if (!toast) {
+    toast = document.createElement("div");
+    toast.className = "toast";
+    toast.setAttribute("role", "status");
+    document.body.appendChild(toast);
+  }
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 3200);
+}
