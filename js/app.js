@@ -94,12 +94,14 @@ function filteredPlaces() {
     .map((entry) => entry.p);
 }
 
-function mediaHtml(place, cssClass, width) {
+function mediaHtml(place, cssClass, width, srcOverride, imgId) {
   const letter = escapeHtml((place.name || "ي").trim().charAt(0) || "ي");
+  const src = srcOverride || place.image;
   /* Cards load a 480px-wide thumb (~1.5 MiB for all 21 images instead of
      ~4.4 MiB at 900px); the details dialog keeps the full stored image. */
-  const img = place.image
-    ? '<img src="' + escapeHtml(imageAtWidth(place.image, width || 480)) +
+  const img = src
+    ? '<img' + (imgId ? ' id="' + escapeHtml(imgId) + '"' : "") +
+      ' src="' + escapeHtml(imageAtWidth(src, width || 480)) +
       '" alt="' + escapeHtml(place.name) +
       '" loading="lazy" decoding="async" onerror="this.remove()">'
     : "";
@@ -196,24 +198,50 @@ function render() {
   els.hotelsEmpty.classList.toggle("hidden", hotels.length > 0 || !showHotels);
 }
 
-function openDetails(place) {
+/* Thumbnail strip under the large details photo. Only rendered when a
+   place has more than one photo; thumbs are small and lazy so opening
+   the dialog stays fast. */
+function galleryHtml(place, selectedIndex) {
+  const images = placeImages(place);
+  if (images.length < 2) return "";
+  return '<div class="gallery-thumbs" role="group" aria-label="صور ' +
+    escapeHtml(place.name) + '">' +
+    images.map((src, i) =>
+      '<button type="button" class="gallery-thumb' + (i === selectedIndex ? " active" : "") +
+        '" data-gallery-index="' + i + '" aria-pressed="' + (i === selectedIndex) +
+        '" aria-label="صورة ' + (i + 1) + " من " + images.length + '">' +
+        '<img src="' + escapeHtml(imageAtWidth(src, 320)) + '" alt="" width="76" height="58" ' +
+          'loading="lazy" decoding="async" fetchpriority="low" onerror="this.remove()">' +
+      "</button>"
+    ).join("") +
+  "</div>";
+}
+
+function openDetails(place, selectedIndex) {
+  const images = placeImages(place);
+  const index = Math.min(Math.max(selectedIndex || 0, 0), Math.max(images.length - 1, 0));
   const fav = isFavorite(place.id);
   const contactBtn = place.contact
     ? '<a class="btn gold" href="tel:' + escapeHtml(place.contact.replace(/\s+/g, "")) +
       '">📞 ' + escapeHtml(place.contact) + "</a>"
     : "";
+  /* imageSource may be a source-page URL or a plain credit line such as
+     «صور أرسلها صاحب التطبيق»; render each appropriately. */
   const source = place.imageSource
-    ? '<p class="image-source">مصدر الصورة: <a href="' + escapeHtml(place.imageSource) +
-      '" target="_blank" rel="noopener">' +
-      (place.imageSource.includes("commons.wikimedia.org") ? "Wikimedia Commons" : "رابط المصدر") +
-      "</a></p>"
+    ? (/^https?:\/\//i.test(place.imageSource)
+      ? '<p class="image-source">مصدر الصورة: <a href="' + escapeHtml(place.imageSource) +
+        '" target="_blank" rel="noopener">' +
+        (place.imageSource.includes("commons.wikimedia.org") ? "Wikimedia Commons" : "رابط المصدر") +
+        "</a></p>"
+      : '<p class="image-source">مصدر الصور: ' + escapeHtml(place.imageSource) + "</p>")
     : "";
 
   els.dialog.innerHTML =
     '<div style="position:relative">' +
-      mediaHtml(place, "details-media", 900) +
+      mediaHtml(place, "details-media", 900, images[index], "detailsMainImage") +
       '<button class="close-btn" id="closeDialog" aria-label="إغلاق">✕</button>' +
     "</div>" +
+    galleryHtml(place, index) +
     '<div class="details-body">' +
       "<h2>" + escapeHtml(place.name) + "</h2>" +
       '<div class="details-meta">' +
@@ -233,7 +261,20 @@ function openDetails(place) {
   document.getElementById("closeDialog").addEventListener("click", () => els.dialog.close());
   document.getElementById("dialogFav").addEventListener("click", () => {
     toggleFavorite(place.id);
-    openDetails(place);
+    openDetails(place, index);
+  });
+  els.dialog.querySelectorAll("[data-gallery-index]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const next = Number(btn.dataset.galleryIndex);
+      const main = document.getElementById("detailsMainImage");
+      if (!main || !images[next]) return;
+      main.src = imageAtWidth(images[next], 900);
+      els.dialog.querySelectorAll("[data-gallery-index]").forEach((thumb) => {
+        const active = Number(thumb.dataset.galleryIndex) === next;
+        thumb.classList.toggle("active", active);
+        thumb.setAttribute("aria-pressed", String(active));
+      });
+    });
   });
 
   if (typeof els.dialog.showModal === "function") {

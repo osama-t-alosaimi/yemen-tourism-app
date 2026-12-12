@@ -6,7 +6,7 @@
    Bump CACHE_VERSION when the shell changes; old caches are deleted on
    activate so users are never stuck on an old version. */
 
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
 const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
 
@@ -24,7 +24,14 @@ const APP_SHELL = [
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",
   "icons/apple-touch-icon.png",
-  "data/places.json"
+  "data/places.json",
+  /* Hisn Hub gallery thumbnails (small); full photos cache on first view. */
+  "images/hisn-hub/thumbs/hisn-hub-1.jpg",
+  "images/hisn-hub/thumbs/hisn-hub-2.jpg",
+  "images/hisn-hub/thumbs/hisn-hub-3.jpg",
+  "images/hisn-hub/thumbs/hisn-hub-4.jpg",
+  "images/hisn-hub/thumbs/hisn-hub-5.jpg",
+  "images/hisn-hub/thumbs/hisn-hub-6.jpg"
 ];
 
 self.addEventListener("install", (event) => {

@@ -31,6 +31,7 @@ const els = {
     short: document.getElementById("fShort"),
     desc: document.getElementById("fDesc"),
     image: document.getElementById("fImage"),
+    images: document.getElementById("fImages"),
     imageSource: document.getElementById("fImageSource"),
     mapUrl: document.getElementById("fMapUrl"),
     contact: document.getElementById("fContact"),
@@ -68,6 +69,19 @@ function thumbHtml(place) {
   return '<div class="admin-thumb">' + letter + img + "</div>";
 }
 
+/* Small lazy thumbnails for places with a photo gallery, so the admin
+   can see all photos at a glance without slowing the list down. */
+function galleryStripHtml(place) {
+  const images = placeImages(place);
+  if (images.length < 2) return "";
+  return '<div class="admin-gallery" aria-label="صور ' + escapeHtml(place.name) + '">' +
+    images.map((src) =>
+      '<img src="' + escapeHtml(imageAtWidth(src, 160)) + '" alt="" width="42" height="32" ' +
+        'loading="lazy" decoding="async" fetchpriority="low" onerror="this.remove()">'
+    ).join("") +
+  "</div>";
+}
+
 function renderList() {
   const q = els.search.value.trim().toLowerCase();
   const visible = places.filter((p) =>
@@ -81,7 +95,7 @@ function renderList() {
         " · " + escapeHtml(p.city) +
         (hotelPriceLabel(p) ? " · " + escapeHtml(hotelPriceLabel(p)) : "") +
         (hotelBookingLabel(p) ? " · " + escapeHtml(hotelBookingLabel(p)) : "") +
-        "</div></div>" +
+        "</div>" + galleryStripHtml(p) + "</div>" +
       '<div class="row-actions">' +
         '<button class="btn ghost small" type="button" data-edit="' + escapeHtml(p.id) + '">✏️ تعديل</button>' +
         '<button class="btn danger small" type="button" data-delete="' + escapeHtml(p.id) + '">🗑️ حذف</button>' +
@@ -125,6 +139,11 @@ function fillForm(place) {
   els.f.short.value = place.shortDescription;
   els.f.desc.value = place.description;
   els.f.image.value = place.image;
+  /* Extra gallery photos, one per line, excluding the main image which
+     has its own field above; saving re-joins them so none are lost. */
+  els.f.images.value = placeImages(place)
+    .filter((src) => src !== place.image)
+    .join("\n");
   els.f.imageSource.value = place.imageSource;
   els.f.mapUrl.value = place.mapUrl;
   els.f.contact.value = place.contact;
@@ -185,6 +204,7 @@ els.form.addEventListener("submit", (event) => {
     shortDescription: els.f.short.value,
     description: els.f.desc.value || els.f.short.value,
     image: els.f.image.value,
+    images: els.f.images.value,
     imageSource: els.f.imageSource.value,
     mapUrl: els.f.mapUrl.value,
     contact: els.f.contact.value,

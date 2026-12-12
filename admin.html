@@ -98,13 +98,18 @@
             <textarea id="fDesc" placeholder="اكتب وصفاً أطول عن المكان وتاريخه وأهميته…"></textarea>
           </div>
           <div class="field full">
-            <label for="fImage">رابط الصورة</label>
-            <input id="fImage" type="url" dir="ltr" placeholder="https://…">
+            <label for="fImage">رابط الصورة الرئيسية</label>
+            <input id="fImage" type="text" dir="ltr" placeholder="https://…">
             <div class="sub">اتركه فارغاً وستظهر بطاقة ملوّنة بالحرف الأول من الاسم. يُفضّل استخدام صور برخص حرة مثل Wikimedia Commons.</div>
           </div>
           <div class="field full">
-            <label for="fImageSource">رابط مصدر الصورة (اختياري)</label>
-            <input id="fImageSource" type="url" dir="ltr" placeholder="https://commons.wikimedia.org/wiki/File:…">
+            <label for="fImages">روابط صور إضافية للمعرض (اختياري)</label>
+            <textarea id="fImages" dir="ltr" placeholder="رابط صورة في كل سطر"></textarea>
+            <div class="sub">تظهر كمصغرات تحت الصورة الكبيرة في تفاصيل المكان، والضغط عليها يبدّل الصورة. الصورة الرئيسية لا تحتاج تكرارها هنا.</div>
+          </div>
+          <div class="field full">
+            <label for="fImageSource">مصدر الصورة (اختياري)</label>
+            <input id="fImageSource" type="text" placeholder="رابط صفحة المصدر أو نص مثل: صور أرسلها صاحب التطبيق">
           </div>
           <div class="field">
             <label for="fMapUrl">رابط الخريطة (اختياري)</label>

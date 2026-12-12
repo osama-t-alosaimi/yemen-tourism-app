@@ -15,6 +15,21 @@ function normalizePlace(raw, index) {
   const rawPrice = p.pricePerNight !== undefined ? p.pricePerNight : p.price;
   const price = Number(rawPrice);
   const rawBookingDate = String(p.bookingStartDate || p.bookingStart || "").trim();
+  /* Gallery images: accept an array (published data) or one URL per line
+     (admin form / older exports), trim, and de-duplicate while keeping
+     order. The main image leads the gallery. */
+  const rawImages = Array.isArray(p.images)
+    ? p.images
+    : String(p.images || "").split(/[\r\n,]+/);
+  const gallery = [];
+  rawImages.forEach((src) => {
+    const clean = String(src || "").trim();
+    if (clean && !gallery.includes(clean)) gallery.push(clean);
+  });
+  const mainImage = String(p.image || "").trim() || gallery[0] || "";
+  const images = mainImage
+    ? [mainImage].concat(gallery.filter((src) => src !== mainImage))
+    : gallery;
   return {
     id: String(p.id || "place-" + Date.now() + "-" + (index || 0)),
     type,
@@ -23,7 +38,8 @@ function normalizePlace(raw, index) {
     city: String(p.city || "").trim(),
     shortDescription: String(p.shortDescription || "").trim(),
     description: String(p.description || p.shortDescription || "").trim(),
-    image: String(p.image || "").trim(),
+    image: mainImage,
+    images,
     imageSource: String(p.imageSource || "").trim(),
     mapUrl: String(p.mapUrl || "").trim(),
     lat: Number.isFinite(lat) && p.lat !== null && p.lat !== "" ? lat : null,
@@ -69,6 +85,19 @@ function clearLocalPlaces() {
   localStorage.removeItem(PLACES_KEY);
 }
 
+/* All photos for a place, main image first, de-duplicated. Works for
+   places with a gallery (images) and older data with a single image. */
+function placeImages(place) {
+  if (!place) return [];
+  const list = [];
+  [place.image].concat(Array.isArray(place.images) ? place.images : [])
+    .forEach((src) => {
+      const clean = String(src || "").trim();
+      if (clean && !list.includes(clean)) list.push(clean);
+    });
+  return list;
+}
+
 /* Return a smaller Wikimedia thumbnail for list/card display without
    changing the stored image URL. Wikimedia rounds widths up to standard
    buckets, so width=160 serves a ~250px thumb and width=480 a ~500px one.
@@ -76,6 +105,12 @@ function clearLocalPlaces() {
 function imageAtWidth(url, width) {
   const src = String(url || "").trim();
   if (!src || !width) return src;
+  /* Local Hisn Hub photos ship with 320px thumbnails next to the full
+     images, so list/gallery thumbs stay light. */
+  if (width <= 320) {
+    const local = src.match(/^images\/hisn-hub\/(hisn-hub-\d+\.jpg)$/);
+    if (local) return "images/hisn-hub/thumbs/" + local[1];
+  }
   if (/commons\.wikimedia\.org\/wiki\/Special:FilePath\//i.test(src)) {
     if (/[?&]width=\d+/i.test(src)) {
       return src.replace(/([?&]width=)\d+/i, "$1" + width);

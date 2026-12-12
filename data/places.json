@@ -170,8 +170,16 @@
       "city": "إب",
       "shortDescription": "حصن تاريخي شهير في مديرية بعدان يشرف على أودية وقرى واسعة.",
       "description": "حصن حب في مديرية بعدان من أشهر حصون محافظة إب وأهم معاقل اليمن التاريخية، وتعود نشأته إلى العصر الحميري ثم ازدهر في العصر الإسلامي. يقع الحصن على قمة جبل شاهق، له سور وبوابة واحدة، ويضم مباني وخزانات مياه ومدافن حبوب ومسجداً وحماماً ومعصرة، ويشرف على مساحة واسعة من الأودية والقرى والمدرجات الزراعية في بعدان.",
-      "image": "",
-      "imageSource": "",
+      "image": "images/hisn-hub/hisn-hub-1.jpg",
+      "images": [
+        "images/hisn-hub/hisn-hub-1.jpg",
+        "images/hisn-hub/hisn-hub-2.jpg",
+        "images/hisn-hub/hisn-hub-3.jpg",
+        "images/hisn-hub/hisn-hub-4.jpg",
+        "images/hisn-hub/hisn-hub-5.jpg",
+        "images/hisn-hub/hisn-hub-6.jpg"
+      ],
+      "imageSource": "صور أرسلها صاحب التطبيق",
       "mapUrl": "",
       "lat": 13.97246,
       "lng": 44.24702,
