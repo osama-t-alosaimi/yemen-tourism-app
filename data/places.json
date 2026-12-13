@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 19,
+  "dataVersion": 20,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -12609,10 +12609,27 @@
       "city": "عدن",
       "short": "خورمكسر، ساحل أبين جوار المطار",
       "description": "فندق بانوراما في خورمكسر على ساحل أبين قرب مطار عدن الدولي، قريب من قلعة صيرة والساحل الذهبي.",
-      "image": "",
-      "images": [],
+      "image": "https://panorama-ye.com/wp-content/uploads/2025/02/777777777777777777.jpg",
+      "images": [
+        "https://panorama-ye.com/wp-content/uploads/2025/04/matar.png"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "url": "https://panorama-ye.com/wp-content/uploads/2025/02/777777777777777777.jpg",
+          "title": "فندق بانوراما عدن",
+          "author": "فندق بانوراما عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://panorama-ye.com/"
+        },
+        {
+          "url": "https://panorama-ye.com/wp-content/uploads/2025/04/matar.png",
+          "title": "فندق بانوراما عدن",
+          "author": "فندق بانوراما عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://panorama-ye.com/"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -12661,10 +12678,43 @@
       "city": "عدن",
       "short": "عدن",
       "description": "فندق W عدن من فنادق عدن الحديثة، قريب من صهاريج عدن وكريتر.",
-      "image": "",
-      "images": [],
+      "image": "https://whoteladen.com/imgs/hero-bg-2.jpg",
+      "images": [
+        "https://whoteladen.com/imgs/gate.jpg",
+        "https://whoteladen.com/imgs2/rr1.jpg",
+        "https://whoteladen.com/imgs/pool7.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "url": "https://whoteladen.com/imgs/hero-bg-2.jpg",
+          "title": "فندق W عدن",
+          "author": "فندق W عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://whoteladen.com/"
+        },
+        {
+          "url": "https://whoteladen.com/imgs/gate.jpg",
+          "title": "فندق W عدن",
+          "author": "فندق W عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://whoteladen.com/"
+        },
+        {
+          "url": "https://whoteladen.com/imgs2/rr1.jpg",
+          "title": "فندق W عدن",
+          "author": "فندق W عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://whoteladen.com/"
+        },
+        {
+          "url": "https://whoteladen.com/imgs/pool7.jpg",
+          "title": "فندق W عدن",
+          "author": "فندق W عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://whoteladen.com/"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -12713,10 +12763,35 @@
       "city": "عدن",
       "short": "خورمكسر، ساحل أبين",
       "description": "فندق على ساحل أبين في خورمكسر قرب قلعة صيرة. الاسم تجاري محلي ولا علاقة مؤكدة له بسلسلة ماريوت العالمية.",
-      "image": "",
-      "images": [],
+      "image": "https://marriottaden.com/assets/uploads/abba8b3c30aee2a79337f0a12c9095891602637464.jpg",
+      "images": [
+        "https://marriottaden.com/assets/uploads/85009c0ba9db60111422a71709c66d801598682993.JPG",
+        "https://marriottaden.com/assets/uploads/ca042281e55b8cfa3cdc31875a7f007e1585420282.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "url": "https://marriottaden.com/assets/uploads/abba8b3c30aee2a79337f0a12c9095891602637464.jpg",
+          "title": "فندق ماريوت عدن السياحي",
+          "author": "فندق ماريوت عدن السياحي",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://marriottaden.com/"
+        },
+        {
+          "url": "https://marriottaden.com/assets/uploads/85009c0ba9db60111422a71709c66d801598682993.JPG",
+          "title": "فندق ماريوت عدن السياحي",
+          "author": "فندق ماريوت عدن السياحي",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://marriottaden.com/"
+        },
+        {
+          "url": "https://marriottaden.com/assets/uploads/ca042281e55b8cfa3cdc31875a7f007e1585420282.jpg",
+          "title": "فندق ماريوت عدن السياحي",
+          "author": "فندق ماريوت عدن السياحي",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://marriottaden.com/"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -12765,10 +12840,35 @@
       "city": "عدن",
       "short": "ساحل أبين",
       "description": "فندق على ساحل أبين قرب قلعة صيرة والساحل الذهبي. الاسم تجاري محلي على الأرجح.",
-      "image": "",
-      "images": [],
+      "image": "https://fairmontaden.com/public/storage/public/pageSliders/T9Mr4G9wLinpLTvAynPEhC1ZRy2aGIIC55EGUUyf.webp",
+      "images": [
+        "https://fairmontaden.com/public/storage/public/pageSliders/ZeaB0hfalLQLpQH31vkRO8E6tqc4oeaH8wjIThZ0.webp",
+        "https://fairmontaden.com/public/storage/public/pageSliders/Gmamz3fp4ds0aFXMb7qjZByPe73zvvBDSjOweJDU.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "url": "https://fairmontaden.com/public/storage/public/pageSliders/T9Mr4G9wLinpLTvAynPEhC1ZRy2aGIIC55EGUUyf.webp",
+          "title": "فندق فيرمونت عدن",
+          "author": "فندق فيرمونت عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://fairmontaden.com/"
+        },
+        {
+          "url": "https://fairmontaden.com/public/storage/public/pageSliders/ZeaB0hfalLQLpQH31vkRO8E6tqc4oeaH8wjIThZ0.webp",
+          "title": "فندق فيرمونت عدن",
+          "author": "فندق فيرمونت عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://fairmontaden.com/"
+        },
+        {
+          "url": "https://fairmontaden.com/public/storage/public/pageSliders/Gmamz3fp4ds0aFXMb7qjZByPe73zvvBDSjOweJDU.jpg",
+          "title": "فندق فيرمونت عدن",
+          "author": "فندق فيرمونت عدن",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://fairmontaden.com/"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
