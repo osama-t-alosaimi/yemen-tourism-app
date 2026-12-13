@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "4b28281d6dcf1cc20e61a937d90fe37302ef168ea0733a905a15e8607e950b49",
+      "bytes": 12449
+    },
+    {
+      "path": "privacy.html",
+      "sha256": "92a66d4f401c77180b239f1b62b88e5d2476036cf087ff1ff4e3536de97d05cc",
+      "bytes": 5412
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "879aa38cdaac7f22716e7773fb049dbef94392c549fab5b32d3b0c4c43dde413",
+      "bytes": 736
+    },
+    {
+      "path": "sw.js",
+      "sha256": "4e6097a75f06d5ff0456a1476b146ae69cf8b0b8d3430da9e83e9f9d1d6b76c8",
+      "bytes": 5226
+    },
+    {
+      "path": "css/style.css",
+      "sha256": "adc76f64133b2753f2c0f82eab0349cbd9871e2274b67105622e7d8d62b9e8d9",
+      "bytes": 43020
+    },
+    {
+      "path": "js/data-store.js",
+      "sha256": "3d08dd0e2f85069e5f7acf9fd39bb305ceaeebe685cae302ad87a09cc207c28b",
+      "bytes": 20418
+    },
+    {
+      "path": "js/auth-config.js",
+      "sha256": "bdef1ca7c898c074135775e2c928c9aa5b8ffefcb083390b308bb629ea407186",
+      "bytes": 605
+    },
+    {
+      "path": "js/analytics.js",
+      "sha256": "00a2ca249e69386398bc2bbd42568a9fb633691a5ffbd4649791776a4d6abd07",
+      "bytes": 16553
+    },
+    {
+      "path": "js/auth.js",
+      "sha256": "e46ce8dc1af6bb82717810112bec082a5321a49124dfd64b0764881f53c43563",
+      "bytes": 16915
+    },
+    {
+      "path": "js/source-badges.js",
+      "sha256": "529ca369839379257e53c4c5eae6f9888f8af8f5d87925b9d1936064af91f82a",
+      "bytes": 5845
+    },
+    {
+      "path": "js/comments.js",
+      "sha256": "59dff2e3335c2ddeb95eb70525a416008c39c648a1ad95df221ebe63be026413",
+      "bytes": 14592
+    },
+    {
+      "path": "js/governorates.js",
+      "sha256": "926c25a9e5e0a43c2d82ef6fbe86174f5bab7529c3c3689812f255b668ee319e",
+      "bytes": 10223
+    },
+    {
+      "path": "js/features.js",
+      "sha256": "63adad8937a772debac05f017ef314dd8645ede876feeb3dfc3345fefbd801bb",
+      "bytes": 20341
+    },
+    {
+      "path": "js/visitor.js",
+      "sha256": "6cd189948ce550b08b08e52a1c9bb69b0f4905b336c0c0319a969d7834f4c852",
+      "bytes": 13405
+    },
+    {
+      "path": "js/app.js",
+      "sha256": "103091fad4829ba5718365be91c7cfc6de1c217ba7798e9fa14a7f246b794d9b",
+      "bytes": 44313
+    },
+    {
+      "path": "js/pwa.js",
+      "sha256": "d383d11d0ef475102fcc48fb9d36c496f61221fe46b3db564a36a28389647649",
+      "bytes": 2145
+    },
+    {
+      "path": "data/places.json",
+      "sha256": "8d044525c4420101b324f601275c473b43b8963c9376794e1dcdc3d0e3bc7767",
+      "bytes": 990417
+    },
+    {
+      "path": "data/governorates.json",
+      "sha256": "078a6de1edbf876dc72a8266acf9bf483beb3b91183f182c9989dcf24868c7e6",
+      "bytes": 124219
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "a67c28ad6bc544ca9a6cbf789f0bf6c33efd01f7dd3c62b08c5f9a87e28f7a03",
+      "bytes": 18784
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "f57ad7f18d910c41ff68dc8f6b7b777f8261a1209b8d3d1d8e98968c6dfec94a",
+      "bytes": 45227
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "sha256": "586bbcab333744750a7a7e5d667b3919038171f560c94e40fc3461d24c5f778f",
+      "bytes": 37924
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "95053b1bbec09da5afb142127db780c72a0a70cfd11b550e6426bb2ef6dddbed",
+      "bytes": 16929
+    }
+  ]
+}
