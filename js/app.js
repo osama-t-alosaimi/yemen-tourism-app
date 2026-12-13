@@ -617,6 +617,41 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && detailOpen) closeDetails();
 });
 
+/* Hero slideshow: rotate beautiful landmark photos with a slow
+   crossfade and the place name, so the home page feels alive. */
+function startHeroSlideshow() {
+  const wrap = document.querySelector(".hero-photo");
+  if (!wrap) return;
+  const picks = state.places
+    .filter((p) => p.type === "place" && p.image && /^https:/.test(p.image))
+    .filter((p) => p.featured)
+    .concat(state.places.filter((p) => p.type === "place" && p.image && /^https:/.test(p.image) && !p.featured))
+    .slice(0, 14);
+  if (picks.length < 2) return;
+  const caption = document.createElement("div");
+  caption.className = "hero-caption";
+  document.querySelector(".hero").appendChild(caption);
+  let idx = 0;
+  const show = () => {
+    const place = picks[idx % picks.length];
+    const img = document.createElement("img");
+    img.alt = "";
+    img.decoding = "async";
+    img.src = imageAtWidth(place.image, 1400);
+    img.className = "hero-slide";
+    img.onload = () => {
+      wrap.appendChild(img);
+      requestAnimationFrame(() => img.classList.add("visible"));
+      caption.textContent = "📍 " + place.name + " — " + place.city;
+      const old = wrap.querySelectorAll("img:not(.hero-slide), .hero-slide:not(:last-child)");
+      setTimeout(() => old.forEach((o) => o.remove()), 1600);
+    };
+    idx += 1;
+  };
+  show();
+  setInterval(() => { if (!document.hidden) show(); }, 5000);
+}
+
 (async function init() {
   let seedVersion = 0;
   try {
@@ -635,6 +670,7 @@ document.addEventListener("keydown", (event) => {
     return;
   }
   render();
+  startHeroSlideshow();
   if (window.YemenVisitor) {
     window.YemenVisitor.init({
       seedVersion,

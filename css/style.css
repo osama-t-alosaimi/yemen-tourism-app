@@ -947,3 +947,9 @@ body { overflow-x:hidden; }
 .booking-form label { display:flex; flex-direction:column; gap:4px; font-weight:700; font-size:.9rem; }
 .booking-form input { padding:10px 12px; border:1.5px solid var(--line); border-radius:12px; font:inherit; }
 .booking-note { margin:0; font-size:.85rem; color:var(--muted, #777); }
+
+/* Hero slideshow */
+.hero-slide { opacity:0; transition:opacity 1.4s ease; }
+.hero-slide.visible { opacity:1; }
+.hero-caption { position:absolute; bottom:10px; inset-inline-start:16px; z-index:2;
+  color:#fff; font-weight:700; font-size:.85rem; text-shadow:0 1px 6px rgba(0,0,0,.7); }
