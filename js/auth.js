@@ -277,7 +277,7 @@
       els.logoutBtn.classList.toggle("hidden", !signedIn);
       if (signedIn) {
         var display = session.user.name || session.user.email || "حسابي";
-        els.userName.textContent = "👤 " + display;
+        els.userName.textContent = "🌿 مرحباً بك يا " + display + " في سياحة اليمن";
         els.userName.title = session.user.email || "";
       }
     }
