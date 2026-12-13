@@ -149,6 +149,33 @@ function hotelFactsHtml(place, cssClass) {
     "</div>";
 }
 
+/* Hotel rooms/units: each room has its own price and availability,
+   updated by the hotel; booked rooms show as محجوزة. */
+function hotelRoomsHtml(place) {
+  const rooms = Array.isArray(place.rooms) ? place.rooms : [];
+  if (place.type !== "hotel" || !rooms.length) return "";
+  const contact = (place.contact || "").trim();
+  const wa = contact.replace(/[^\d]/g, "");
+  return '<section class="hotel-rooms"><h3>الغرف والشقق</h3>' +
+    rooms.map((room) => {
+      const available = room.available !== false;
+      const price = room.price
+        ? Number(room.price).toLocaleString("ar") + " " + (room.currency || place.currency || "ر.ي") + " / ليلة"
+        : "السعر عند التواصل";
+      const bookBtn = available && wa
+        ? '<a class="btn gold small" target="_blank" rel="noopener" href="https://wa.me/' + wa +
+          "?text=" + encodeURIComponent("السلام عليكم، أرغب بحجز " + room.name + " في " + place.name + " عبر تطبيق سياحة اليمن") +
+          '">احجز</a>'
+        : "";
+      return '<div class="room-card' + (available ? "" : " booked") + '">' +
+        '<div class="room-info"><strong>' + escapeHtml(room.name) + "</strong>" +
+        (room.capacity ? '<span>👥 تتسع لـ ' + escapeHtml(room.capacity) + "</span>" : "") +
+        '<span class="room-price">💰 ' + escapeHtml(price) + "</span></div>" +
+        '<span class="room-status ' + (available ? "ok" : "no") + '">' +
+        (available ? "متاحة" : "محجوزة") + "</span>" + bookBtn + "</div>";
+    }).join("") + "</section>";
+}
+
 function cardHtml(place) {
   const fav = isFavorite(place.id);
   const badge = place.type === "hotel" ? "فندق" : place.category;
@@ -417,6 +444,7 @@ function openDetails(place) {
       "</div>" +
       '<p class="details-desc">' + escapeHtml(place.description) + "</p>" +
       hotelFactsHtml(place, "hotel-facts details-facts") +
+      hotelRoomsHtml(place) +
       '<div class="details-actions">' +
         '<a class="btn" href="' + escapeHtml(mapLink(place)) + '" target="_blank" rel="noopener">🗺️ الموقع على الخريطة</a>' +
         contactBtn +

@@ -927,3 +927,15 @@ body { overflow-x:hidden; }
 .stats, .analytics-grid { grid-template-columns:repeat(3,1fr) !important; gap:8px !important; }
 .stat { padding:10px 4px !important; }
 .toolbar .btn { flex:1; justify-content:center; }
+
+/* Hotel rooms */
+.hotel-rooms { margin:16px 0; display:flex; flex-direction:column; gap:10px; }
+.hotel-rooms h3 { margin:0 0 2px; color:var(--brown-dark); }
+.room-card { display:flex; align-items:center; gap:10px; background:#fffdf7;
+  border:1.5px solid var(--line); border-radius:16px; padding:12px 14px; }
+.room-card.booked { opacity:.65; }
+.room-info { flex:1; display:flex; flex-direction:column; gap:2px; }
+.room-price { color:var(--gold); font-weight:800; }
+.room-status { font-weight:800; font-size:.85rem; padding:4px 10px; border-radius:999px; }
+.room-status.ok { background:#e6f4ea; color:#1e7d32; }
+.room-status.no { background:#fdecea; color:#b3261e; }

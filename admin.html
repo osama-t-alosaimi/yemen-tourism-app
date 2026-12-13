@@ -196,6 +196,10 @@
           <div class="field hotel-field hidden">
             <label for="fBookingStartDate">تاريخ بداية الحجز</label>
             <input id="fBookingStartDate" type="date">
+          </div>
+          <div class="field full">
+            <label for="fRooms">غرف وشقق الفندق (سطر لكل غرفة: الاسم | السعر | السعة | متاحة أو محجوزة)</label>
+            <textarea id="fRooms" rows="4" placeholder="غرفة مزدوجة | 20000 | شخصان | متاحة&#10;شقة عائلية | 45000 | 5 أشخاص | محجوزة"></textarea>
             <div class="sub">اختياري. يظهر في بطاقة الفندق وتفاصيله عند إدخاله.</div>
           </div>
           <div class="field">
@@ -240,7 +244,7 @@
         ["الأساسيات", ["fName", "fType", "fCategory", "fCity", "fShort"]],
         ["الوصف والتاريخ", ["fDesc", "fFounded", "fHistory", "fArchitecture", "fSignificance", "fFacts", "fSources"]],
         ["الصور", ["fPhotoFiles", "fImage", "fImages", "fImageSource"]],
-        ["الفندق والخريطة والتواصل", ["fMapUrl", "fContact", "fPrice", "fCurrency", "fBookingStatus", "fBookingStartDate", "fLat", "fLng"]]
+        ["الفندق والخريطة والتواصل", ["fMapUrl", "fContact", "fPrice", "fCurrency", "fBookingStatus", "fBookingStartDate", "fRooms", "fLat", "fLng"]]
       ];
       groups.forEach(function (g, idx) {
         var details = document.createElement("details");
