@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bundle per-landmark narration MP3s into ~6 sprite files.
+"""Bundle per-landmark narration MP3s into duration-balanced sprite files (each ~4MB max).
 
 Individual files audio/<id>.mp3 stay local (gitignored); only
 audio/sprite-*.mp3 and audio/index.json are committed/published.
@@ -11,11 +11,11 @@ file) and produced non-monotonic DTS warnings, so sprites are joined
 with the concat filter and re-encoded once at the same 32kbps/24kHz
 mono settings, keeping index offsets accurate.
 """
-import json, math, os, subprocess, sys
+import json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO = os.path.join(ROOT, "audio")
-GROUPS = 6
+MAX_SPRITE_SECONDS = 950  # ~3.8MB at 32kbps
 
 def duration(path):
     out = subprocess.check_output(
@@ -30,12 +30,18 @@ def main():
     missing = [i for i in ids if not os.path.exists(os.path.join(AUDIO, i + ".mp3"))]
     if missing:
         sys.exit("Missing narration MP3s: " + ", ".join(missing))
-    per = math.ceil(len(ids) / GROUPS)
+    # Balance sprites by narration duration so no file exceeds ~4MB,
+    # even though early landmarks have much longer texts than later ones.
+    chunks, chunk, chunk_dur = [], [], 0.0
+    for pid in ids:
+        d = duration(os.path.join(AUDIO, pid + ".mp3"))
+        if chunk and chunk_dur + d > MAX_SPRITE_SECONDS:
+            chunks.append(chunk); chunk, chunk_dur = [], 0.0
+        chunk.append(pid); chunk_dur += d
+    if chunk:
+        chunks.append(chunk)
     index = {}
-    for g in range(GROUPS):
-        chunk = ids[g * per:(g + 1) * per]
-        if not chunk:
-            break
+    for g, chunk in enumerate(chunks):
         sprite = f"sprite-{g + 1}.mp3"
         start = 0.0
         inputs, filters = [], []

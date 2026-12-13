@@ -1,752 +1,752 @@
 {
  "abyan-delta-batis-ja-ar": {
-  "duration": 21.2,
-  "file": "sprite-3.mp3",
-  "start": 220.68
+  "duration": 125.707,
+  "file": "sprite-15.mp3",
+  "start": 756.467
  },
  "aden-cisterns": {
-  "duration": 19.52,
-  "file": "sprite-1.mp3",
-  "start": 427.6
+  "duration": 249.894,
+  "file": "sprite-7.mp3",
+  "start": 487.122
  },
  "aden-minaret-crater": {
-  "duration": 16.68,
-  "file": "sprite-3.mp3",
-  "start": 93.08
+  "duration": 122.374,
+  "file": "sprite-14.mp3",
+  "start": 778.706
  },
  "adhraa-hakar": {
-  "duration": 16.4,
-  "file": "sprite-5.mp3",
-  "start": 209.8
+  "duration": 104.152,
+  "file": "sprite-21.mp3",
+  "start": 743.765
  },
  "ahwar-coast-abyan": {
-  "duration": 12.52,
-  "file": "sprite-3.mp3",
-  "start": 241.88
+  "duration": 88.631,
+  "file": "sprite-16.mp3",
+  "start": 0.0
  },
  "al-ashrafiya-mosque-taiz": {
-  "duration": 18.12,
-  "file": "sprite-2.mp3",
-  "start": 427.64
+  "duration": 129.796,
+  "file": "sprite-13.mp3",
+  "start": 263.726
  },
  "al-awar-mosque": {
-  "duration": 23.44,
-  "file": "sprite-2.mp3",
-  "start": 298.28
+  "duration": 165.139,
+  "file": "sprite-12.mp3",
+  "start": 206.516
  },
  "al-bakiriyya-mosque": {
-  "duration": 24.12,
-  "file": "sprite-1.mp3",
-  "start": 125.12
+  "duration": 259.281,
+  "file": "sprite-3.mp3",
+  "start": 0.0
  },
  "al-bayda-citadel": {
-  "duration": 18.12,
-  "file": "sprite-4.mp3",
-  "start": 54.96
+  "duration": 107.263,
+  "file": "sprite-17.mp3",
+  "start": 391.487
  },
  "al-gharib-tree-shamaytin": {
-  "duration": 18.28,
-  "file": "sprite-2.mp3",
-  "start": 492.52
+  "duration": 132.907,
+  "file": "sprite-13.mp3",
+  "start": 762.732
  },
  "al-ghaydah": {
-  "duration": 21.52,
-  "file": "sprite-4.mp3",
-  "start": 353.96
+  "duration": 118.196,
+  "file": "sprite-19.mp3",
+  "start": 507.985
  },
  "al-ghuwayzi-fort": {
-  "duration": 22.36,
-  "file": "sprite-4.mp3",
-  "start": 211.2
+  "duration": 142.152,
+  "file": "sprite-18.mp3",
+  "start": 447.487
  },
  "al-hajjarah": {
-  "duration": 17.8,
-  "file": "sprite-5.mp3",
-  "start": 351.52
+  "duration": 88.72,
+  "file": "sprite-22.mp3",
+  "start": 738.646
  },
  "al-hajrayn": {
-  "duration": 19.48,
-  "file": "sprite-4.mp3",
-  "start": 276.72
+  "duration": 119.885,
+  "file": "sprite-19.mp3",
+  "start": 0.0
  },
  "al-hawtah-lahj-palace": {
-  "duration": 18.96,
-  "file": "sprite-3.mp3",
-  "start": 143.68
+  "duration": 130.285,
+  "file": "sprite-15.mp3",
+  "start": 207.237
  },
  "al-hudaydah-old-city-corniche": {
-  "duration": 18.48,
-  "file": "sprite-3.mp3",
-  "start": 31.32
+  "duration": 119.352,
+  "file": "sprite-14.mp3",
+  "start": 347.344
  },
  "al-hutayb": {
-  "duration": 15.64,
-  "file": "sprite-5.mp3",
-  "start": 335.88
+  "duration": 104.642,
+  "file": "sprite-22.mp3",
+  "start": 634.004
  },
  "al-jabin-historic-city": {
-  "duration": 27.84,
-  "file": "sprite-2.mp3",
-  "start": 270.44
+  "duration": 206.516,
+  "file": "sprite-12.mp3",
+  "start": 0.0
  },
  "al-jalaliya-madrasa-ibb": {
-  "duration": 19.72,
-  "file": "sprite-2.mp3",
-  "start": 24.72
+  "duration": 184.25,
+  "file": "sprite-9.mp3",
+  "start": 189.716
  },
  "al-janad-mosque-taiz": {
-  "duration": 16.2,
-  "file": "sprite-2.mp3",
-  "start": 445.76
+  "duration": 135.574,
+  "file": "sprite-13.mp3",
+  "start": 393.522
  },
  "al-jufaynah-dam": {
-  "duration": 17.8,
-  "file": "sprite-3.mp3",
-  "start": 272.64
+  "duration": 99.93,
+  "file": "sprite-16.mp3",
+  "start": 195.85
  },
  "al-khawkhah-coast-hudaydah": {
-  "duration": 13.28,
-  "file": "sprite-3.mp3",
-  "start": 0.0
+  "duration": 108.552,
+  "file": "sprite-14.mp3",
+  "start": 118.996
  },
  "al-mahabisha-sharafin": {
-  "duration": 17.44,
-  "file": "sprite-6.mp3",
-  "start": 174.28
+  "duration": 112.774,
+  "file": "sprite-24.mp3",
+  "start": 374.768
  },
  "al-mashna-waterfall": {
-  "duration": 20.84,
-  "file": "sprite-1.mp3",
-  "start": 237.28
+  "duration": 241.272,
+  "file": "sprite-4.mp3",
+  "start": 560.429
  },
  "al-qahira-castle-hajjah": {
-  "duration": 18.04,
-  "file": "sprite-6.mp3",
-  "start": 120.28
+  "duration": 126.242,
+  "file": "sprite-24.mp3",
+  "start": 0.0
  },
  "al-qahira-castle-taiz": {
-  "duration": 19.2,
-  "file": "sprite-1.mp3",
-  "start": 408.4
+  "duration": 236.472,
+  "file": "sprite-7.mp3",
+  "start": 250.65
  },
  "al-sinnara-fortress-saada": {
-  "duration": 16.68,
-  "file": "sprite-6.mp3",
-  "start": 301.56
+  "duration": 93.743,
+  "file": "sprite-25.mp3",
+  "start": 368.846
  },
  "al-tawilah": {
-  "duration": 14.4,
-  "file": "sprite-6.mp3",
-  "start": 80.2
+  "duration": 102.285,
+  "file": "sprite-23.mp3",
+  "start": 640.049
  },
  "amiriya-madrasa-rada": {
-  "duration": 18.68,
-  "file": "sprite-4.mp3",
-  "start": 0.0
+  "duration": 110.507,
+  "file": "sprite-17.mp3",
+  "start": 86.231
  },
  "ancient-city-of-marib": {
-  "duration": 21.48,
-  "file": "sprite-2.mp3",
-  "start": 227.0
+  "duration": 216.294,
+  "file": "sprite-11.mp3",
+  "start": 492.109
  },
  "ancient-marib-dam": {
-  "duration": 23.32,
-  "file": "sprite-2.mp3",
-  "start": 203.68
+  "duration": 268.17,
+  "file": "sprite-11.mp3",
+  "start": 223.939
  },
  "ancient-shabwa-city": {
-  "duration": 17.52,
-  "file": "sprite-4.mp3",
-  "start": 87.08
+  "duration": 120.152,
+  "file": "sprite-17.mp3",
+  "start": 589.292
  },
  "arher": {
-  "duration": 17.16,
-  "file": "sprite-5.mp3",
-  "start": 127.52
+  "duration": 99.174,
+  "file": "sprite-21.mp3",
+  "start": 218.259
  },
  "ash-shihr": {
-  "duration": 18.12,
-  "file": "sprite-4.mp3",
-  "start": 318.32
+  "duration": 137.974,
+  "file": "sprite-19.mp3",
+  "start": 251.859
  },
  "awwam-temple-mahram-bilqis": {
-  "duration": 22.4,
-  "file": "sprite-2.mp3",
-  "start": 181.28
- },
- "baadan-terraces-villages": {
-  "duration": 21.32,
-  "file": "sprite-1.mp3",
-  "start": 510.52
- },
- "bab-al-mandab-dhubab-taiz": {
-  "duration": 16.76,
-  "file": "sprite-2.mp3",
-  "start": 475.76
- },
- "bab-al-yemen": {
-  "duration": 20.04,
-  "file": "sprite-1.mp3",
-  "start": 21.56
- },
- "bani-al-dhabibi-terraces": {
-  "duration": 23.24,
-  "file": "sprite-2.mp3",
-  "start": 321.72
- },
- "bani-matar-waterfall": {
-  "duration": 13.12,
-  "file": "sprite-5.mp3",
-  "start": 381.32
- },
- "baraqish-yathill": {
-  "duration": 18.84,
-  "file": "sprite-3.mp3",
-  "start": 322.28
- },
- "barran-temple-arsh-bilqis": {
-  "duration": 22.44,
-  "file": "sprite-2.mp3",
-  "start": 158.84
- },
- "baynun": {
-  "duration": 14.56,
-  "file": "sprite-5.mp3",
-  "start": 195.24
- },
- "bir-ali-beach": {
-  "duration": 11.88,
-  "file": "sprite-4.mp3",
-  "start": 157.84
- },
- "bir-barhut-fujayt": {
-  "duration": 22.0,
-  "file": "sprite-5.mp3",
+  "duration": 223.939,
+  "file": "sprite-11.mp3",
   "start": 0.0
  },
+ "baadan-terraces-villages": {
+  "duration": 174.818,
+  "file": "sprite-8.mp3",
+  "start": 736.572
+ },
+ "bab-al-mandab-dhubab-taiz": {
+  "duration": 113.441,
+  "file": "sprite-13.mp3",
+  "start": 649.292
+ },
+ "bab-al-yemen": {
+  "duration": 238.916,
+  "file": "sprite-1.mp3",
+  "start": 256.65
+ },
+ "bani-al-dhabibi-terraces": {
+  "duration": 154.73,
+  "file": "sprite-12.mp3",
+  "start": 371.655
+ },
+ "bani-matar-waterfall": {
+  "duration": 74.32,
+  "file": "sprite-23.mp3",
+  "start": 0.0
+ },
+ "baraqish-yathill": {
+  "duration": 121.352,
+  "file": "sprite-16.mp3",
+  "start": 500.794
+ },
+ "barran-temple-arsh-bilqis": {
+  "duration": 242.214,
+  "file": "sprite-10.mp3",
+  "start": 575.906
+ },
+ "baynun": {
+  "duration": 93.298,
+  "file": "sprite-21.mp3",
+  "start": 650.467
+ },
+ "bir-ali-beach": {
+  "duration": 76.543,
+  "file": "sprite-18.mp3",
+  "start": 99.041
+ },
+ "bir-barhut-fujayt": {
+  "duration": 145.53,
+  "file": "sprite-20.mp3",
+  "start": 367.566
+ },
  "crater-old-aden": {
-  "duration": 15.32,
-  "file": "sprite-3.mp3",
-  "start": 109.76
+  "duration": 102.329,
+  "file": "sprite-15.mp3",
+  "start": 0.0
  },
  "dahiyat-al-rakb-waterfall": {
-  "duration": 20.16,
-  "file": "sprite-2.mp3",
-  "start": 392.16
+  "duration": 138.552,
+  "file": "sprite-13.mp3",
+  "start": 0.0
  },
  "damqut": {
-  "duration": 20.28,
-  "file": "sprite-4.mp3",
-  "start": 399.6
+  "duration": 123.485,
+  "file": "sprite-19.mp3",
+  "start": 762.688
  },
  "damt-hot-springs": {
-  "duration": 16.96,
-  "file": "sprite-5.mp3",
-  "start": 255.56
+  "duration": 114.196,
+  "file": "sprite-22.mp3",
+  "start": 121.085
  },
  "dar-al-hajar": {
-  "duration": 20.08,
+  "duration": 237.194,
   "file": "sprite-1.mp3",
-  "start": 41.6
+  "start": 495.566
  },
  "detwah-lagoon": {
-  "duration": 16.36,
-  "file": "sprite-5.mp3",
-  "start": 74.28
+  "duration": 98.418,
+  "file": "sprite-20.mp3",
+  "start": 844.573
  },
  "dhi-al-sufal-town": {
-  "duration": 22.48,
-  "file": "sprite-2.mp3",
-  "start": 89.64
+  "duration": 200.472,
+  "file": "sprite-10.mp3",
+  "start": 0.0
  },
  "dihamri": {
-  "duration": 16.36,
-  "file": "sprite-5.mp3",
-  "start": 90.64
+  "duration": 101.085,
+  "file": "sprite-21.mp3",
+  "start": 0.0
  },
  "diksam-firmihin": {
-  "duration": 19.6,
-  "file": "sprite-5.mp3",
-  "start": 41.68
+  "duration": 122.596,
+  "file": "sprite-20.mp3",
+  "start": 629.558
  },
  "ghayl-ba-wazir": {
-  "duration": 17.52,
-  "file": "sprite-4.mp3",
-  "start": 336.44
+  "duration": 118.152,
+  "file": "sprite-19.mp3",
+  "start": 389.833
  },
  "gold-mohur-beach-aden": {
-  "duration": 12.92,
-  "file": "sprite-3.mp3",
-  "start": 63.64
+  "duration": 90.285,
+  "file": "sprite-14.mp3",
+  "start": 580.447
  },
  "great-mosque-sanaa": {
-  "duration": 21.16,
-  "file": "sprite-1.mp3",
-  "start": 61.68
+  "duration": 254.97,
+  "file": "sprite-2.mp3",
+  "start": 0.0
  },
  "hababah": {
-  "duration": 13.84,
-  "file": "sprite-6.mp3",
-  "start": 35.88
+  "duration": 88.898,
+  "file": "sprite-23.mp3",
+  "start": 362.366
  },
  "hadibu": {
-  "duration": 19.68,
-  "file": "sprite-5.mp3",
-  "start": 22.0
+  "duration": 116.463,
+  "file": "sprite-20.mp3",
+  "start": 513.096
  },
  "hajhir-mountains": {
-  "duration": 15.88,
-  "file": "sprite-5.mp3",
-  "start": 162.16
+  "duration": 116.642,
+  "file": "sprite-21.mp3",
+  "start": 426.962
  },
  "hajjah-city": {
-  "duration": 19.0,
-  "file": "sprite-6.mp3",
-  "start": 138.32
+  "duration": 115.307,
+  "file": "sprite-24.mp3",
+  "start": 126.242
  },
  "hammam-ali-dhamar": {
-  "duration": 13.04,
-  "file": "sprite-5.mp3",
-  "start": 226.2
+  "duration": 80.631,
+  "file": "sprite-21.mp3",
+  "start": 847.917
  },
  "hanu-al-zurayr-marwah": {
-  "duration": 15.84,
-  "file": "sprite-3.mp3",
-  "start": 290.44
+  "duration": 102.996,
+  "file": "sprite-16.mp3",
+  "start": 295.779
  },
  "haradh": {
-  "duration": 16.32,
-  "file": "sprite-6.mp3",
-  "start": 224.44
+  "duration": 96.996,
+  "file": "sprite-24.mp3",
+  "start": 692.023
  },
  "haram-castle-razih": {
-  "duration": 16.68,
-  "file": "sprite-6.mp3",
-  "start": 318.24
+  "duration": 102.685,
+  "file": "sprite-25.mp3",
+  "start": 462.588
  },
  "haram-kharibat-hamdan": {
-  "duration": 14.12,
-  "file": "sprite-3.mp3",
-  "start": 388.44
+  "duration": 86.231,
+  "file": "sprite-17.mp3",
+  "start": 0.0
  },
  "hawf-protected-area": {
-  "duration": 24.12,
-  "file": "sprite-4.mp3",
-  "start": 375.48
+  "duration": 136.507,
+  "file": "sprite-19.mp3",
+  "start": 626.181
  },
  "hisn-al-manar-baadan": {
-  "duration": 24.72,
-  "file": "sprite-2.mp3",
+  "duration": 189.716,
+  "file": "sprite-9.mp3",
   "start": 0.0
  },
  "hisn-al-taakar": {
-  "duration": 23.32,
-  "file": "sprite-2.mp3",
-  "start": 44.44
+  "duration": 200.205,
+  "file": "sprite-9.mp3",
+  "start": 373.966
  },
  "hisn-hub": {
-  "duration": 20.8,
-  "file": "sprite-1.mp3",
-  "start": 216.48
+  "duration": 287.103,
+  "file": "sprite-4.mp3",
+  "start": 273.326
  },
  "historic-city-saada": {
-  "duration": 16.88,
-  "file": "sprite-6.mp3",
-  "start": 267.4
+  "duration": 163.174,
+  "file": "sprite-25.mp3",
+  "start": 88.231
  },
  "historic-rada-city": {
-  "duration": 19.12,
-  "file": "sprite-4.mp3",
-  "start": 35.84
+  "duration": 101.618,
+  "file": "sprite-17.mp3",
+  "start": 289.868
  },
  "hoq-cave": {
-  "duration": 20.52,
-  "file": "sprite-5.mp3",
-  "start": 107.0
+  "duration": 117.174,
+  "file": "sprite-21.mp3",
+  "start": 101.085
  },
  "huswain-judwh": {
-  "duration": 17.32,
-  "file": "sprite-4.mp3",
-  "start": 462.0
+  "duration": 124.063,
+  "file": "sprite-20.mp3",
+  "start": 243.503
  },
  "imam-al-hadi-mosque-saada": {
-  "duration": 17.28,
-  "file": "sprite-6.mp3",
-  "start": 284.28
+  "duration": 117.441,
+  "file": "sprite-25.mp3",
+  "start": 251.405
  },
  "jabal-al-dawmar-ajabam": {
-  "duration": 23.0,
-  "file": "sprite-2.mp3",
-  "start": 369.16
+  "duration": 168.507,
+  "file": "sprite-12.mp3",
+  "start": 682.181
  },
  "jabal-al-makhruq-rock-art": {
-  "duration": 17.96,
-  "file": "sprite-6.mp3",
-  "start": 385.0
- },
- "jabal-badan": {
-  "duration": 21.16,
-  "file": "sprite-1.mp3",
-  "start": 301.92
- },
- "jabal-bura-reserve-hudaydah": {
-  "duration": 18.04,
-  "file": "sprite-3.mp3",
-  "start": 13.28
- },
- "jabal-hafash": {
-  "duration": 13.76,
-  "file": "sprite-6.mp3",
-  "start": 94.6
- },
- "jabal-jahaf": {
-  "duration": 13.48,
-  "file": "sprite-5.mp3",
-  "start": 306.12
- },
- "jabal-nabi-shuayb": {
-  "duration": 12.0,
-  "file": "sprite-5.mp3",
-  "start": 369.32
- },
- "jabal-rabi-park-ibb": {
-  "duration": 21.72,
-  "file": "sprite-2.mp3",
-  "start": 137.12
- },
- "jabal-sabr-taiz": {
-  "duration": 15.32,
-  "file": "sprite-2.mp3",
-  "start": 412.32
- },
- "jabal-shamsan-aden": {
-  "duration": 16.52,
-  "file": "sprite-3.mp3",
-  "start": 76.56
- },
- "jabal-yafuz": {
-  "duration": 24.2,
-  "file": "sprite-2.mp3",
-  "start": 344.96
- },
- "jibla": {
-  "duration": 22.72,
-  "file": "sprite-1.mp3",
-  "start": 170.84
- },
- "juban-tahirid": {
-  "duration": 16.84,
-  "file": "sprite-5.mp3",
-  "start": 272.52
- },
- "kamaran-island-hudaydah": {
-  "duration": 15.52,
-  "file": "sprite-2.mp3",
-  "start": 510.8
- },
- "kaminahu-kamna": {
-  "duration": 15.28,
-  "file": "sprite-3.mp3",
-  "start": 373.16
- },
- "kawkaban": {
-  "duration": 22.04,
-  "file": "sprite-1.mp3",
-  "start": 488.48
- },
- "khamir": {
-  "duration": 14.44,
-  "file": "sprite-6.mp3",
-  "start": 49.72
- },
- "kuhlan-affar": {
-  "duration": 16.96,
-  "file": "sprite-6.mp3",
-  "start": 157.32
- },
- "little-aden-al-burayqah": {
-  "duration": 18.6,
-  "file": "sprite-3.mp3",
-  "start": 125.08
- },
- "manakhah-haraz": {
-  "duration": 16.28,
-  "file": "sprite-5.mp3",
-  "start": 319.6
- },
- "mashwara-park": {
-  "duration": 21.8,
-  "file": "sprite-1.mp3",
-  "start": 280.12
- },
- "midi-coast-port": {
-  "duration": 18.52,
-  "file": "sprite-6.mp3",
-  "start": 191.72
- },
- "midi-islands": {
-  "duration": 14.2,
-  "file": "sprite-6.mp3",
-  "start": 210.24
- },
- "mokha-old-port-taiz": {
-  "duration": 13.8,
-  "file": "sprite-2.mp3",
-  "start": 461.96
- },
- "mukalla-khor": {
-  "duration": 22.48,
-  "file": "sprite-4.mp3",
-  "start": 188.72
- },
- "naqb-al-hajar-myfaat": {
-  "duration": 15.16,
-  "file": "sprite-4.mp3",
-  "start": 125.04
- },
- "nashshan-kharbat-al-sawda": {
-  "duration": 14.84,
-  "file": "sprite-3.mp3",
-  "start": 358.32
- },
- "national-museum-sanaa": {
-  "duration": 22.64,
-  "file": "sprite-1.mp3",
-  "start": 102.48
- },
- "new-marib-dam-lake": {
-  "duration": 18.24,
-  "file": "sprite-3.mp3",
-  "start": 254.4
- },
- "old-al-mahwit": {
-  "duration": 16.04,
-  "file": "sprite-6.mp3",
-  "start": 64.16
- },
- "old-amran": {
-  "duration": 17.6,
-  "file": "sprite-6.mp3",
+  "duration": 107.796,
+  "file": "sprite-26.mp3",
   "start": 0.0
  },
- "old-dhamar-shamsiyya": {
-  "duration": 17.2,
+ "jabal-badan": {
+  "duration": 249.094,
   "file": "sprite-5.mp3",
-  "start": 178.04
+  "start": 494.909
+ },
+ "jabal-bura-reserve-hudaydah": {
+  "duration": 119.796,
+  "file": "sprite-14.mp3",
+  "start": 227.548
+ },
+ "jabal-hafash": {
+  "duration": 80.365,
+  "file": "sprite-23.mp3",
+  "start": 742.334
+ },
+ "jabal-jahaf": {
+  "duration": 90.231,
+  "file": "sprite-22.mp3",
+  "start": 449.008
+ },
+ "jabal-nabi-shuayb": {
+  "duration": 71.343,
+  "file": "sprite-22.mp3",
+  "start": 827.367
+ },
+ "jabal-rabi-park-ibb": {
+  "duration": 161.762,
+  "file": "sprite-10.mp3",
+  "start": 414.144
+ },
+ "jabal-sabr-taiz": {
+  "duration": 125.174,
+  "file": "sprite-13.mp3",
+  "start": 138.552
+ },
+ "jabal-shamsan-aden": {
+  "duration": 107.974,
+  "file": "sprite-14.mp3",
+  "start": 670.732
+ },
+ "jabal-yafuz": {
+  "duration": 155.796,
+  "file": "sprite-12.mp3",
+  "start": 526.385
+ },
+ "jibla": {
+  "duration": 306.794,
+  "file": "sprite-3.mp3",
+  "start": 541.629
+ },
+ "juban-tahirid": {
+  "duration": 104.642,
+  "file": "sprite-22.mp3",
+  "start": 235.281
+ },
+ "kamaran-island-hudaydah": {
+  "duration": 118.996,
+  "file": "sprite-14.mp3",
+  "start": 0.0
+ },
+ "kaminahu-kamna": {
+  "duration": 93.122,
+  "file": "sprite-16.mp3",
+  "start": 810.84
+ },
+ "kawkaban": {
+  "duration": 243.183,
+  "file": "sprite-8.mp3",
+  "start": 493.388
+ },
+ "khamir": {
+  "duration": 99.263,
+  "file": "sprite-23.mp3",
+  "start": 451.264
+ },
+ "kuhlan-affar": {
+  "duration": 133.218,
+  "file": "sprite-24.mp3",
+  "start": 241.549
+ },
+ "little-aden-al-burayqah": {
+  "duration": 104.907,
+  "file": "sprite-15.mp3",
+  "start": 102.329
+ },
+ "manakhah-haraz": {
+  "duration": 94.765,
+  "file": "sprite-22.mp3",
+  "start": 539.24
+ },
+ "mashwara-park": {
+  "duration": 238.526,
+  "file": "sprite-5.mp3",
+  "start": 256.383
+ },
+ "midi-coast-port": {
+  "duration": 101.174,
+  "file": "sprite-24.mp3",
+  "start": 487.541
+ },
+ "midi-islands": {
+  "duration": 103.307,
+  "file": "sprite-24.mp3",
+  "start": 588.715
+ },
+ "mokha-old-port-taiz": {
+  "duration": 120.196,
+  "file": "sprite-13.mp3",
+  "start": 529.096
+ },
+ "mukalla-khor": {
+  "duration": 155.574,
+  "file": "sprite-18.mp3",
+  "start": 291.913
+ },
+ "naqb-al-hajar-myfaat": {
+  "duration": 87.343,
+  "file": "sprite-17.mp3",
+  "start": 820.351
+ },
+ "nashshan-kharbat-al-sawda": {
+  "duration": 86.32,
+  "file": "sprite-16.mp3",
+  "start": 724.519
+ },
+ "national-museum-sanaa": {
+  "duration": 238.783,
+  "file": "sprite-2.mp3",
+  "start": 490.686
+ },
+ "new-marib-dam-lake": {
+  "duration": 107.218,
+  "file": "sprite-16.mp3",
+  "start": 88.631
+ },
+ "old-al-mahwit": {
+  "duration": 89.522,
+  "file": "sprite-23.mp3",
+  "start": 550.527
+ },
+ "old-amran": {
+  "duration": 95.574,
+  "file": "sprite-23.mp3",
+  "start": 155.752
+ },
+ "old-dhamar-shamsiyya": {
+  "duration": 106.863,
+  "file": "sprite-21.mp3",
+  "start": 543.604
  },
  "old-ibb": {
-  "duration": 21.6,
-  "file": "sprite-1.mp3",
-  "start": 149.24
+  "duration": 282.348,
+  "file": "sprite-3.mp3",
+  "start": 259.281
  },
  "old-sanaa": {
-  "duration": 21.56,
+  "duration": 256.65,
   "file": "sprite-1.mp3",
   "start": 0.0
  },
  "qalansiyah": {
-  "duration": 13.0,
-  "file": "sprite-5.mp3",
-  "start": 61.28
+  "duration": 92.418,
+  "file": "sprite-20.mp3",
+  "start": 752.155
  },
  "qana-husn-al-ghurab": {
-  "duration": 17.64,
-  "file": "sprite-4.mp3",
-  "start": 140.2
+  "duration": 99.041,
+  "file": "sprite-18.mp3",
+  "start": 0.0
  },
  "qarnaw-main-capital": {
-  "duration": 17.2,
-  "file": "sprite-3.mp3",
-  "start": 341.12
+  "duration": 102.374,
+  "file": "sprite-16.mp3",
+  "start": 622.145
  },
  "qataba-jayshan": {
-  "duration": 16.76,
-  "file": "sprite-5.mp3",
-  "start": 289.36
+  "duration": 109.085,
+  "file": "sprite-22.mp3",
+  "start": 339.923
  },
  "qishn": {
-  "duration": 22.0,
-  "file": "sprite-4.mp3",
-  "start": 419.88
+  "duration": 135.218,
+  "file": "sprite-20.mp3",
+  "start": 0.0
  },
  "queen-arwa-mosque": {
-  "duration": 22.92,
-  "file": "sprite-1.mp3",
-  "start": 193.56
+  "duration": 273.326,
+  "file": "sprite-4.mp3",
+  "start": 0.0
  },
  "rada-citadel": {
-  "duration": 17.16,
-  "file": "sprite-4.mp3",
-  "start": 18.68
+  "duration": 93.129,
+  "file": "sprite-17.mp3",
+  "start": 196.739
  },
  "ramlat-al-sabatayn": {
-  "duration": 16.0,
-  "file": "sprite-3.mp3",
-  "start": 306.28
+  "duration": 102.018,
+  "file": "sprite-16.mp3",
+  "start": 398.775
  },
  "ras-al-ara-coast-lahj": {
-  "duration": 13.24,
-  "file": "sprite-3.mp3",
-  "start": 178.56
+  "duration": 92.231,
+  "file": "sprite-15.mp3",
+  "start": 460.34
  },
  "razih-mountains-wadi-dahwan": {
-  "duration": 14.64,
-  "file": "sprite-6.mp3",
-  "start": 353.8
+  "duration": 92.72,
+  "file": "sprite-25.mp3",
+  "start": 659.105
  },
  "samara-castle-naqil": {
-  "duration": 21.88,
-  "file": "sprite-2.mp3",
-  "start": 67.76
+  "duration": 181.85,
+  "file": "sprite-9.mp3",
+  "start": 574.172
  },
  "samhah-island": {
-  "duration": 17.48,
-  "file": "sprite-5.mp3",
-  "start": 144.68
+  "duration": 109.529,
+  "file": "sprite-21.mp3",
+  "start": 317.433
  },
  "saqayn-al-hisn-fortress": {
-  "duration": 16.56,
-  "file": "sprite-6.mp3",
-  "start": 368.44
+  "duration": 103.841,
+  "file": "sprite-25.mp3",
+  "start": 751.825
  },
  "sardud-springs": {
-  "duration": 11.92,
-  "file": "sprite-6.mp3",
-  "start": 108.36
+  "duration": 96.418,
+  "file": "sprite-23.mp3",
+  "start": 822.699
  },
  "sayhut-nashtun": {
-  "duration": 20.12,
-  "file": "sprite-4.mp3",
-  "start": 441.88
+  "duration": 108.285,
+  "file": "sprite-20.mp3",
+  "start": 135.218
  },
  "sayun-kathiri-palace": {
-  "duration": 21.96,
-  "file": "sprite-4.mp3",
-  "start": 254.76
+  "duration": 170.107,
+  "file": "sprite-18.mp3",
+  "start": 739.213
  },
  "shahak-dam": {
-  "duration": 14.64,
-  "file": "sprite-5.mp3",
-  "start": 394.44
+  "duration": 81.431,
+  "file": "sprite-23.mp3",
+  "start": 74.32
  },
  "shaharah-bridge": {
-  "duration": 19.88,
-  "file": "sprite-1.mp3",
-  "start": 366.6
+  "duration": 247.894,
+  "file": "sprite-6.mp3",
+  "start": 528.608
  },
  "shaharah-city": {
-  "duration": 18.28,
-  "file": "sprite-6.mp3",
-  "start": 17.6
+  "duration": 111.041,
+  "file": "sprite-23.mp3",
+  "start": 251.326
  },
  "shathaba-castle-razih": {
-  "duration": 18.88,
-  "file": "sprite-6.mp3",
-  "start": 334.92
+  "duration": 93.831,
+  "file": "sprite-25.mp3",
+  "start": 565.273
  },
  "shibam-hadhramaut": {
-  "duration": 22.24,
-  "file": "sprite-1.mp3",
-  "start": 323.08
+  "duration": 272.214,
+  "file": "sprite-6.mp3",
+  "start": 0.0
  },
  "shuqrah-abyan": {
-  "duration": 11.96,
-  "file": "sprite-3.mp3",
-  "start": 208.72
+  "duration": 96.854,
+  "file": "sprite-15.mp3",
+  "start": 659.614
  },
  "shuran-crater-lake-balhaf": {
-  "duration": 19.0,
-  "file": "sprite-4.mp3",
-  "start": 169.72
+  "duration": 116.33,
+  "file": "sprite-18.mp3",
+  "start": 175.583
  },
  "sira-fortress-aden": {
-  "duration": 13.84,
-  "file": "sprite-3.mp3",
-  "start": 49.8
+  "duration": 113.752,
+  "file": "sprite-14.mp3",
+  "start": 466.696
  },
  "sirwah-ancient-city": {
-  "duration": 21.96,
-  "file": "sprite-2.mp3",
-  "start": 248.48
+  "duration": 230.516,
+  "file": "sprite-11.mp3",
+  "start": 708.403
  },
  "socotra": {
-  "duration": 21.28,
-  "file": "sprite-1.mp3",
-  "start": 345.32
+  "duration": 256.394,
+  "file": "sprite-6.mp3",
+  "start": 272.214
  },
  "souk-al-milh": {
-  "duration": 19.64,
-  "file": "sprite-1.mp3",
-  "start": 82.84
+  "duration": 235.716,
+  "file": "sprite-2.mp3",
+  "start": 254.97
  },
  "tarim": {
-  "duration": 21.2,
-  "file": "sprite-4.mp3",
-  "start": 233.56
+  "duration": 149.574,
+  "file": "sprite-18.mp3",
+  "start": 589.639
  },
  "thula": {
-  "duration": 21.48,
-  "file": "sprite-1.mp3",
-  "start": 467.0
+  "duration": 254.116,
+  "file": "sprite-8.mp3",
+  "start": 239.272
  },
  "timna-qataban-capital": {
-  "duration": 20.44,
-  "file": "sprite-4.mp3",
-  "start": 104.6
+  "duration": 110.907,
+  "file": "sprite-17.mp3",
+  "start": 709.444
  },
  "utmah-reserve": {
-  "duration": 16.32,
-  "file": "sprite-5.mp3",
-  "start": 239.24
+  "duration": 121.085,
+  "file": "sprite-22.mp3",
+  "start": 0.0
  },
  "wadi-bana": {
-  "duration": 22.0,
-  "file": "sprite-1.mp3",
-  "start": 258.12
+  "duration": 256.383,
+  "file": "sprite-5.mp3",
+  "start": 0.0
  },
  "wadi-dawan": {
-  "duration": 19.88,
-  "file": "sprite-1.mp3",
-  "start": 447.12
+  "duration": 239.272,
+  "file": "sprite-8.mp3",
+  "start": 0.0
  },
  "wadi-hadhramaut": {
-  "duration": 22.12,
-  "file": "sprite-4.mp3",
-  "start": 296.2
+  "duration": 131.974,
+  "file": "sprite-19.mp3",
+  "start": 119.885
  },
  "wadi-mawr": {
-  "duration": 13.16,
-  "file": "sprite-6.mp3",
-  "start": 240.76
+  "duration": 108.863,
+  "file": "sprite-24.mp3",
+  "start": 789.019
  },
  "wadi-sharis-ain-ali": {
-  "duration": 13.48,
-  "file": "sprite-6.mp3",
-  "start": 253.92
+  "duration": 88.231,
+  "file": "sprite-25.mp3",
+  "start": 0.0
  },
  "wadi-sharjan-mukayras": {
-  "duration": 14.0,
-  "file": "sprite-4.mp3",
-  "start": 73.08
+  "duration": 90.543,
+  "file": "sprite-17.mp3",
+  "start": 498.749
  },
  "wadi-tuban-husayni-gardens-lahj": {
-  "duration": 15.92,
-  "file": "sprite-3.mp3",
-  "start": 162.64
+  "duration": 122.818,
+  "file": "sprite-15.mp3",
+  "start": 337.522
  },
  "zabid": {
-  "duration": 21.92,
-  "file": "sprite-1.mp3",
-  "start": 386.48
+  "duration": 250.65,
+  "file": "sprite-7.mp3",
+  "start": 0.0
  },
  "zafar-yarim-himyar": {
-  "duration": 25.0,
-  "file": "sprite-2.mp3",
-  "start": 112.12
+  "duration": 213.672,
+  "file": "sprite-10.mp3",
+  "start": 200.472
  },
  "zinjibar-coast-abyan": {
-  "duration": 16.92,
-  "file": "sprite-3.mp3",
-  "start": 191.8
+  "duration": 107.042,
+  "file": "sprite-15.mp3",
+  "start": 552.572
  }
 }

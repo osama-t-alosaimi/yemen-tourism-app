@@ -118,6 +118,7 @@ yemen-tourism-app/
 │   ├── auth.js         # تسجيل دخول الزوار (رمز بريد OTP)
 │   ├── source-badges.js# مربعات المصادر الموثوقة آخر الصفحات
 │   ├── comments.js     # تعليقات الزوار على المعالم (Supabase)
+│   ├── analytics.js    # إحصائيات مجهولة: زيارات وتثبيت ومشاهدات
 │   ├── governorates.js # بطاقات وصفحات «عن المحافظة»
 │   └── pwa.js          # زر التثبيت وتسجيل service worker
 ├── data/
@@ -332,6 +333,110 @@ create policy "authors delete their own comments"
 تعليق مسيء من هناك (حذفك من اللوحة يتجاوز سياسات RLS). عند نمو
 التطبيق يمكن إضافة إبلاغ/حظر أو مراجعة قبل النشر.
 
+### 6. فعّل إحصائيات الزيارات والتثبيت (جدول analytics_events)
+
+قسم «إحصائيات الزوار والتثبيت» في لوحة المسؤول فقط (لا يظهر للزوار)
+يعرض: الزيارات اليومية، الأجهزة التقريبية، ضغطات زر التثبيت،
+التثبيتات المكتملة (حدث `appinstalled`)، وأكثر المعالم والمحافظات
+مشاهدة. الإحصائيات مجهولة وتحترم الخصوصية وبلا اشتراك: لا أسماء
+ولا مواقع دقيقة ولا بصمات تتبع شخصية؛ المعرّف الوحيد رقم عشوائي
+يُولَّد في جهاز الزائر نفسه ولا يدل على هويته، ويتغير عند مسح بيانات
+الموقع، لذلك «الأجهزة» عدد تقريبي لا تعداد أشخاص.
+
+**خطوة التفعيل الوحيدة المطلوبة من المالك:** بعد وضع إعدادات Supabase
+في `js/auth-config.js` (الخطوة 2)، الصق SQL التالي مرة واحدة في
+**SQL Editor** في مشروع Supabase نفسه واضغط Run. قبل ذلك يعرض القسم
+«الإحصائيات قيد التجهيز» مع عدّادات جهاز المالك فقط موضحة كذلك،
+دون أي أرقام وهمية عن الزوار.
+
+```sql
+create table public.analytics_events (
+  id bigint generated always as identity primary key,
+  event_type text not null check (event_type in
+    ('visit','install_click','app_installed','place_view','governorate_view')),
+  device_id uuid not null,
+  place_id text check (place_id is null or char_length(place_id) between 1 and 80),
+  place_name text check (place_name is null or char_length(place_name) between 1 and 120),
+  governorate text check (governorate is null or char_length(governorate) between 1 and 80),
+  event_day date not null default current_date,
+  created_at timestamptz not null default now(),
+  check (event_type = 'place_view' or place_id is null),
+  check (event_type in ('place_view','governorate_view') or governorate is null)
+);
+
+create index analytics_events_day_type_idx
+  on public.analytics_events (event_day desc, event_type);
+create index analytics_events_place_idx
+  on public.analytics_events (place_id) where event_type = 'place_view';
+
+alter table public.analytics_events enable row level security;
+
+-- إدخال مجهول محدود بأنواع الأحداث الخمسة فقط، وبيوم قريب من اليوم
+-- (يوم الزائر المحلي قد يختلف عن UTC بيوم واحد). لا قراءة للصفوف الخام.
+create policy "anonymous analytics insert"
+  on public.analytics_events for insert
+  to anon, authenticated
+  with check (
+    event_day between current_date - 1 and current_date + 1
+  );
+
+-- القراءة تجميعية فقط عبر views؛ لا سياسة select على الجدول نفسه،
+-- فلا تخرج صفوف الأجهزة الفردية بالمفتاح العام.
+create view public.analytics_totals as
+select
+  count(*) filter (where event_type = 'visit')         as visits,
+  count(distinct device_id)                             as devices,
+  count(*) filter (where event_type = 'install_click')  as install_clicks,
+  count(*) filter (where event_type = 'app_installed')  as installs,
+  count(*) filter (where event_type = 'place_view')     as place_views
+from public.analytics_events;
+
+create view public.analytics_daily as
+select
+  event_day as day,
+  count(*) filter (where event_type = 'visit')         as visits,
+  count(distinct device_id) filter (where event_type = 'visit') as devices,
+  count(*) filter (where event_type = 'install_click')  as install_clicks,
+  count(*) filter (where event_type = 'app_installed')  as installs
+from public.analytics_events
+group by event_day;
+
+create view public.analytics_top_places as
+select place_id, max(place_name) as place_name,
+       max(governorate) as governorate, count(*) as views
+from public.analytics_events
+where event_type = 'place_view' and place_id is not null
+group by place_id;
+
+create view public.analytics_top_governorates as
+select governorate, count(*) as views
+from public.analytics_events
+where event_type in ('place_view','governorate_view')
+  and governorate is not null
+group by governorate;
+
+grant select on public.analytics_totals,
+  public.analytics_daily,
+  public.analytics_top_places,
+  public.analytics_top_governorates
+to anon, authenticated;
+```
+
+حدود القياس بصراحة:
+
+- **لا هوية:** لا نعرف من الزائر، و«الأجهزة التقريبية» قد تزيد عن
+  الأشخاص (متصفحان/جهازان) أو تنقص (مسح البيانات يولّد معرّفاً جديداً).
+- **لا معرفة بحذف التطبيق:** لا حدث يصلنا عند إلغاء التثبيت،
+  فالتثبيتات عدد تراكمي لا عدد مستخدمين حاليين.
+- **التثبيت اليدوي قد لا يُبلَّغ:** حدث `appinstalled` يعمل في
+  Chrome/أندرويد غالباً؛ الإضافة اليدوية للشاشة الرئيسية أو متصفحات
+  لا تدعم الحدث قد لا تُحسب، فضغطات زر التثبيت مؤشر نية لا تثبيت.
+- **الزيارة تُحسب مرة في جلسة المتصفح** حتى لا تضخّمها التحديثات،
+  ومشاهدة المعلم مرة في الجلسة لكل معلم.
+- الإدخال المجهول بلا خادم وسيط يعني إمكان إساءة نظرياً (أحداث
+  مزيفة)؛ القيود أعلاه تحدّ شكلها، والأرقام مؤشر اتجاه لا سجل رسمي.
+  عند النمو يمكن إضافة حد معدل عبر Edge Function.
+
 ## استخدام لوحة المسؤول ونشر البيانات
 
 افتح `admin.html` من موقعك المنشور أو محلياً، ثم:
@@ -459,19 +564,20 @@ create policy "authors delete their own comments"
 ## القراءة الصوتية والموقع والإشعارات
 
 - **القراءة الصوتية:** زر «استمع للوصف» في صفحة المعلم يشغّل أولاً
-  صوتاً عربياً مسجلاً داخل التطبيق مجمعاً في ستة ملفات
-  `audio/sprite-1.mp3` … `audio/sprite-6.mp3` (25 معلماً في كل ملف)،
+  صوتاً نسائياً ناعماً مسجلاً داخل التطبيق مجمعاً في ملفات متوازنة المدة
+  `audio/sprite-*.mp3` (كل ملف نحو 4MB كحد أقصى)،
   وفهرس `audio/index.json` يعطي لكل معلم `{file, start, duration}`
   فيشغّل المشغل مقطعه فقط ويوقف عند نهايته، مع إيقاف مؤقت واستئناف
-  داخل المقطع وإيقاف كامل. النص لكل معلم: الاسم والوصف المختصر ومتى
-  بُني، بنحو 350 حرفاً، مضغوطاً أحادياً 32kbps/24kHz، فيعمل على كل
+  داخل المقطع وإيقاف كامل. النص لكل معلم كامل: الاسم والوصف ومتى بُني وقصته عبر التاريخ
+  وعمارته أو طبيعته وأهميته التراثية، بجمل انتقالية سلسة وإيقاع هادئ
+  (سرعة 90)، مضغوطاً أحادياً 32kbps/24kHz، فيعمل على كل
   الجوالات ولو لم يوجد صوت عربي مثبت على الجهاز. إن غاب المقطع،
   يرجع التطبيق لصوت الجهاز العربي (Web Speech API) ثم لبث عربي عبر
   الإنترنت جملةً جملة.
   **إعادة توليد الـsprites عند إضافة معلم:** ولّد ملف صوته الفردي
   `audio/<id>.mp3` بنفس الإعدادات (يبقى محلياً فقط؛ مستثنى في
   `.gitignore`) ثم شغّل `python3 tools/build-audio-sprites.py`
-  (يحتاج ffmpeg/ffprobe) فيعيد بناء الـsprites الستة و`index.json`
+  (يحتاج ffmpeg/ffprobe) فيعيد بناء الـsprites و`index.json`
   بترتيب `data/places.json`، وارفع الـsprites والفهرس فقط. الدمج
   بإعادة ترميز واحدة بنفس الجودة لأن دمج النسخ المباشر يزيح بدايات
   المقاطع بسبب حشو MP3.
