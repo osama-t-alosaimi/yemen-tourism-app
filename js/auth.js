@@ -276,7 +276,8 @@
       els.userName.classList.toggle("hidden", !signedIn);
       els.logoutBtn.classList.toggle("hidden", !signedIn);
       if (signedIn) {
-        var display = session.user.name || session.user.email || "حسابي";
+        var display = localStorage.getItem("yt-display-name") ||
+          session.user.name || session.user.email || "حسابي";
         els.userName.textContent = "🌿 مرحباً بك يا " + display + " في سياحة اليمن";
         els.userName.title = session.user.email || "";
       }

@@ -211,6 +211,18 @@ function mountBooking(place) {
       "الليالي: " + document.getElementById("bkNights").value + "\n" +
       "الضيوف: " + document.getElementById("bkGuests").value + "\n" +
       "بانتظار تأكيدكم، شكراً لكم.";
+    /* Keep the booking in the visitor's account page. */
+    try {
+      const bookings = JSON.parse(localStorage.getItem("yt-bookings") || "[]");
+      bookings.unshift({
+        hotel: place.name, room: roomName,
+        date: document.getElementById("bkDate").value,
+        nights: document.getElementById("bkNights").value,
+        guests: document.getElementById("bkGuests").value,
+        status: "بانتظار تأكيد الفندق", at: new Date().toISOString()
+      });
+      localStorage.setItem("yt-bookings", JSON.stringify(bookings.slice(0, 30)));
+    } catch (e) { /* storage optional */ }
     if (wa) window.open("https://wa.me/" + wa + "?text=" + encodeURIComponent(msg), "_blank");
   });
 }
@@ -652,6 +664,53 @@ function startHeroSlideshow() {
   setInterval(() => { if (!document.hidden) show(); }, 5000);
 }
 
+/* Account page behind the name/avatar: edit display name, favorites,
+   and my bookings with their confirmation status. */
+function openProfile() {
+  let panel = document.getElementById("profilePanel");
+  if (!panel) {
+    panel = document.createElement("section");
+    panel.id = "profilePanel";
+    panel.className = "detail-page";
+    document.body.appendChild(panel);
+  }
+  const favs = state.places.filter((p) => isFavorite(p.id));
+  let bookings = [];
+  try { bookings = JSON.parse(localStorage.getItem("yt-bookings") || "[]"); } catch (e) {}
+  panel.innerHTML =
+    '<div class="detail-body wrap">' +
+    '<button type="button" class="btn ghost small" id="profileBack">→ رجوع</button>' +
+    "<h2>حسابي</h2>" +
+    '<form class="booking-form" id="profileNameForm"><h4>إعدادات الحساب</h4>' +
+    '<label>اسمك المعروض<input id="profileName" value="' +
+    escapeHtml(localStorage.getItem("yt-display-name") || "") + '" placeholder="اكتب اسمك"></label>' +
+    '<button type="submit" class="btn gold">حفظ الاسم</button></form>' +
+    "<h3>♥ المفضلة (" + favs.length + ")</h3>" +
+    (favs.length ? favs.map((p) =>
+      '<div class="room-card"><div class="room-info"><strong>' + escapeHtml(p.name) +
+      "</strong><span>📍 " + escapeHtml(p.city) + "</span></div></div>").join("")
+      : "<p>لا توجد أماكن في المفضلة بعد. اضغط القلب على أي معلم أو فندق.</p>") +
+    "<h3>🏨 حجوزاتي (" + bookings.length + ")</h3>" +
+    (bookings.length ? bookings.map((b) =>
+      '<div class="room-card"><div class="room-info"><strong>' + escapeHtml(b.hotel) +
+      " — " + escapeHtml(b.room) + "</strong><span>📅 " + escapeHtml(b.date) +
+      " · " + escapeHtml(b.nights) + " ليلة · " + escapeHtml(b.guests) + " ضيوف</span>" +
+      '<span class="room-price">' + escapeHtml(b.status) + "</span></div></div>").join("")
+      : "<p>لا توجد حجوزات بعد. احجز غرفة من صفحة أي فندق وستظهر هنا.</p>") +
+    "</div>";
+  panel.classList.remove("hidden");
+  document.getElementById("profileBack").addEventListener("click", () =>
+    panel.classList.add("hidden"));
+  document.getElementById("profileNameForm").addEventListener("submit", (event) => {
+    event.preventDefault();
+    const name = document.getElementById("profileName").value.trim();
+    if (name) localStorage.setItem("yt-display-name", name);
+    const label = document.getElementById("userName");
+    if (label && name) label.textContent = "🌿 مرحباً بك يا " + name + " في سياحة اليمن";
+    showToast("حُفظ اسمك ✅");
+  });
+}
+
 (async function init() {
   let seedVersion = 0;
   try {
@@ -671,6 +730,12 @@ function startHeroSlideshow() {
   }
   render();
   startHeroSlideshow();
+  const accountLabel = document.getElementById("userName");
+  if (accountLabel) {
+    accountLabel.style.cursor = "pointer";
+    accountLabel.title = "حسابي: الإعدادات والمفضلة والحجوزات";
+    accountLabel.addEventListener("click", openProfile);
+  }
   if (window.YemenVisitor) {
     window.YemenVisitor.init({
       seedVersion,
