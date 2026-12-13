@@ -171,17 +171,19 @@
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
       const ctx = new AC();
-      [1318.5, 1760].forEach((freq, i) => {
+      /* Soft oud-like rising arpeggio: D5 F#5 A5 D6 */
+      [587.33, 739.99, 880, 1174.66].forEach((freq, i) => {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
-        osc.type = "sine";
+        osc.type = "triangle";
         osc.frequency.value = freq;
-        gain.gain.setValueAtTime(0.0001, ctx.currentTime + i * 0.18);
-        gain.gain.exponentialRampToValueAtTime(0.25, ctx.currentTime + i * 0.18 + 0.03);
-        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + i * 0.18 + 0.45);
+        const t = ctx.currentTime + i * 0.14;
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(0.32, t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.9);
         osc.connect(gain).connect(ctx.destination);
-        osc.start(ctx.currentTime + i * 0.18);
-        osc.stop(ctx.currentTime + i * 0.18 + 0.5);
+        osc.start(t);
+        osc.stop(t + 0.95);
       });
     } catch (e) { /* sound is optional */ }
     try { if (navigator.vibrate) navigator.vibrate([120, 60, 120]); } catch (e) {}
