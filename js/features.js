@@ -200,24 +200,35 @@
         clearSpriteWatch();
         resolve(false);
       };
-      audioEl.onloadedmetadata = () => {
-        try { audioEl.currentTime = start; } catch (e) { fail(); return; }
+      let started = false;
+      const begin = () => {
+        if (started) return;
+        started = true;
         audioMode = true;
         audioQueue = [];
         speaking = true;
         paused = false;
         watchSpriteEnd(start + duration);
         if (note) note.textContent = "يُقرأ الوصف بصوت عربي مسجل داخل التطبيق.";
-        audioEl.play().then(() => {
-          if (!settled) { settled = true; resolve(true); }
-        }).catch(fail);
+        if (!settled) { settled = true; resolve(true); }
+      };
+      audioEl.onplaying = begin;
+      audioEl.oncanplay = () => {
+        if (Math.abs(audioEl.currentTime - start) > 1) {
+          try { audioEl.currentTime = start; } catch (e) { /* fragment seek */ }
+        }
+        audioEl.play().catch(() => {});
       };
       audioEl.onended = finishAudio;
       audioEl.onerror = fail;
       audioEl.preload = "auto";
-      audioEl.src = "audio/" + encodeURIComponent(entry.file);
+      /* Media fragment starts near the landmark inside the sprite;
+         generous timeout: sprites are megabytes on slow networks. */
+      audioEl.src = "audio/" + encodeURIComponent(entry.file) +
+        "#t=" + start.toFixed(2);
       audioEl.load();
-      setTimeout(fail, 8000);
+      audioEl.play().catch(() => {});
+      setTimeout(fail, 45000);
     });
   }
 
