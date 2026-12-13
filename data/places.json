@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 13,
+  "dataVersion": 14,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -5318,7 +5318,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad_Mosque_(13382607764)_(2).jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Jennad_Mosque_(13382607764)_(2).jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad_Mosque_(13382607764)_(2).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad_Mosque_(13382607764)_(2).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad%20Mosque%20%2813381699194%29%20%282%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad%20Mosque%20%2813381571033%29%20%282%29.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -5327,6 +5329,20 @@
           "author": "Julien Harneis",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Jennad_Mosque_(13382607764)_(2).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad%20Mosque%20%2813381699194%29%20%282%29.jpg?width=900",
+          "title": "جامع الجند، تعز",
+          "author": "Julien Harneis",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jennad%20Mosque%20%2813381699194%29%20%282%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennad%20Mosque%20%2813381571033%29%20%282%29.jpg?width=900",
+          "title": "جامع الجند، تعز",
+          "author": "Julien Harneis",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jennad%20Mosque%20%2813381571033%29%20%282%29.jpg"
         }
       ],
       "mapUrl": "",
@@ -5500,10 +5516,20 @@
       "city": "تعز",
       "shortDescription": "شجرة تبلدي عملاقة معمّرة في دبع بالشمايتين، من أشهر المعالم الطبيعية في تعز.",
       "description": "في منطقة السمسرة بدبع في مديرية الشمايتين، على طريق تعز–التربة، تقف شجرة الغريب، وهي شجرة تبلدي (Adansonia digitata) عملاقة تُعرف محلياً أيضاً بالكولهمة، بجذع هائل وفروع تتشعب كأنها غابة صغيرة. تتداول المصادر المحلية عمراً بين 1,500 و2,000 عام أو أكثر، لكنه تقدير غير مثبت علمياً في المصادر المتاحة، فيُذكر بصيغة الترجيح لا اليقين. يبلغ ارتفاعها نحو 14–16 متراً وقطر جذعها نحو 8 أمتار ومحيطه نحو 35 متراً، وقد انشق وسقط جزء منها في أبريل 2025 بحسب تقارير إخبارية، ما زاد الدعوات لحمايتها.",
-      "image": "",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ta%27izz%2C%20Yemen%20-%20panoramio%20%281%29.jpg?width=900",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ta%27izz%2C%20Yemen%20-%20panoramio%20%281%29.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ta%27izz%2C%20Yemen%20-%20panoramio%20%281%29.jpg?width=900",
+          "title": "شجرة الغريب في الشمايتين، تعز",
+          "author": "Tshihab",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ta%27izz%2C%20Yemen%20-%20panoramio%20%281%29.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.3,
       "lng": 44.05,
@@ -5620,7 +5646,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Khawkha_-_Al_Hudaydah_Governorate_-_On_the_Red_Sea.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Al-Khawkha_-_Al_Hudaydah_Governorate_-_On_the_Red_Sea.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Khawkha_-_Al_Hudaydah_Governorate_-_On_the_Red_Sea.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Khawkha_-_Al_Hudaydah_Governorate_-_On_the_Red_Sea.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jauja%201987.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tihama%20on%20the%20Red%20Sea%20near%20Khaukha%2C%20Yemen.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -5629,6 +5657,20 @@
           "author": "Fuad Al-Qrize (فؤاد الكريزي)",
           "license": "CC BY (see file page)",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Khawkha_-_Al_Hudaydah_Governorate_-_On_the_Red_Sea.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jauja%201987.jpg?width=900",
+          "title": "بستان نخيل على ساحل الخوخة، الحديدة",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jauja%201987.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tihama%20on%20the%20Red%20Sea%20near%20Khaukha%2C%20Yemen.jpg?width=900",
+          "title": "تهامة قرب الخوخة، الحديدة",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tihama%20on%20the%20Red%20Sea%20near%20Khaukha%2C%20Yemen.jpg"
         }
       ],
       "mapUrl": "",
@@ -5820,7 +5862,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirah_Island.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Sirah_Island.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Sirah_Island.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sirah_Island.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sirah%20Castle.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Aden%201962-sirah.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -5829,6 +5873,20 @@
           "author": "Amspost",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sirah_Island.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirah%20Castle.jpg?width=900",
+          "title": "قلعة صيرة، عدن",
+          "author": "Bn aden",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sirah%20Castle.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aden%201962-sirah.jpg?width=900",
+          "title": "قلعة صيرة 1962",
+          "author": "العمري",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aden%201962-sirah.jpg"
         }
       ],
       "mapUrl": "",
@@ -6019,7 +6077,9 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AF%D9%86.jpg",
       "imageSource": "https://commons.wikimedia.org/w/index.php?curid=109577917",
       "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AF%D9%86.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AF%D9%86.jpg",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Crater%20lighthouse.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Minaret%20of%20Aden%E2%80%99s%20Mosque.%20Main%20Pass%20Gate%2C%20Aden.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -6028,6 +6088,20 @@
           "author": "Afnan Fareed",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=109577917"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crater%20lighthouse.jpg?width=900",
+          "title": "منارة كريتر، عدن",
+          "author": "العمري",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Crater%20lighthouse.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minaret%20of%20Aden%E2%80%99s%20Mosque.%20Main%20Pass%20Gate%2C%20Aden.jpg?width=900",
+          "title": "منارة عدن التاريخية",
+          "author": "Unknown author",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Minaret%20of%20Aden%E2%80%99s%20Mosque.%20Main%20Pass%20Gate%2C%20Aden.jpg"
         }
       ],
       "mapUrl": "",
