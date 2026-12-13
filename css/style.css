@@ -912,3 +912,18 @@ a.source-badge:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(
 .form-group summary::after { content:"▾"; color:var(--gold); font-size:20px; }
 .form-group[open] summary::after { content:"▴"; }
 .form-group .form-grid { padding:0 14px 14px; }
+
+/* Admin: compact phone layout */
+body { overflow-x:hidden; }
+.admin-hero { padding:18px 0 14px; }
+.admin-hero h1 { font-size:26px; margin:10px 0 4px; }
+.admin-hero .install-hint { display:none; }
+.admin-shortcuts { gap:8px; margin:12px 0; }
+.admin-shortcut { border-radius:14px; font-size:.8rem; gap:5px; padding:6px 2px; }
+.admin-shortcut .ic { width:36px; height:36px; border-radius:11px; font-size:19px; }
+.notice { font-size:.88rem; padding:12px 14px; border-radius:16px; }
+.panel { padding:16px 14px; margin:12px 0; }
+.panel h2 { font-size:19px; }
+.stats, .analytics-grid { grid-template-columns:repeat(3,1fr) !important; gap:8px !important; }
+.stat { padding:10px 4px !important; }
+.toolbar .btn { flex:1; justify-content:center; }
