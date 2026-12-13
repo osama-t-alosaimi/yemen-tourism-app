@@ -94,13 +94,21 @@ function filteredPlaces() {
   });
   /* Default order: Sanaa first, then Ibb, then the rest of Yemen;
      featured items lead within each city group, data order otherwise. */
+  const located = window.YemenVisitor && window.YemenVisitor.locationActive();
   return results
     .map((p, i) => ({ p, i }))
-    .sort((a, b) =>
-      cityRank(a.p.city) - cityRank(b.p.city) ||
-      Number(b.p.featured) - Number(a.p.featured) ||
-      a.i - b.i
-    )
+    .sort((a, b) => {
+      if (located) {
+        const da = window.YemenVisitor.placeDistanceKm(a.p);
+        const db = window.YemenVisitor.placeDistanceKm(b.p);
+        if (da != null && db != null && da !== db) return da - db;
+        if (da != null && db == null) return -1;
+        if (da == null && db != null) return 1;
+      }
+      return cityRank(a.p.city) - cityRank(b.p.city) ||
+        Number(b.p.featured) - Number(a.p.featured) ||
+        a.i - b.i;
+    })
     .map((entry) => entry.p);
 }
 
@@ -144,6 +152,8 @@ function cardHtml(place) {
       '<div class="card-body tile-body">' +
         "<h3>" + escapeHtml(place.name) + "</h3>" +
         '<span class="card-city">📍 ' + escapeHtml(place.city) + "</span>" +
+        (window.YemenVisitor && window.YemenVisitor.distanceLabel(place)
+          ? '<span class="tile-distance">' + escapeHtml(window.YemenVisitor.distanceLabel(place)) + "</span>" : "") +
         (price ? '<span class="tile-price">💰 ' + escapeHtml(price) + "</span>" : "") +
       "</div>" +
     "</article>"
@@ -212,6 +222,7 @@ function render() {
       state.category === "المفضلة" ? "معالمي المفضلة" :
       state.category !== "الكل" ? state.category :
       state.city !== ALL_CITIES ? "معالم " + state.city :
+      window.YemenVisitor && window.YemenVisitor.locationActive() ? "الأقرب إليك" :
       "المعالم السياحية";
     els.placesGrid.innerHTML = results.map(cardHtml).join("");
     els.placesCount.textContent = results.length ? results.length + " معلم" : "";
@@ -390,6 +401,8 @@ function openDetails(place) {
       '<div class="details-meta">' +
         '<span class="meta-pill">📍 ' + escapeHtml(place.city) + "</span>" +
         '<span class="meta-pill">' + escapeHtml(isHotel ? "فندق" : place.category) + "</span>" +
+        (window.YemenVisitor && window.YemenVisitor.distanceLabel(place)
+          ? '<span class="meta-pill">' + escapeHtml(window.YemenVisitor.distanceLabel(place)) + "</span>" : "") +
       "</div>" +
       '<p class="details-desc">' + escapeHtml(place.description) + "</p>" +
       hotelFactsHtml(place, "hotel-facts details-facts") +
@@ -516,9 +529,11 @@ document.addEventListener("keydown", (event) => {
 });
 
 (async function init() {
+  let seedVersion = 0;
   try {
-    const { places } = await loadPlaces();
-    state.places = places;
+    const loaded = await loadPlaces();
+    state.places = loaded.places;
+    seedVersion = loaded.seedVersion || 0;
   } catch (err) {
     els.placesGrid.innerHTML = "";
     els.placesEmpty.textContent =
@@ -531,4 +546,12 @@ document.addEventListener("keydown", (event) => {
     return;
   }
   render();
+  if (window.YemenVisitor) {
+    window.YemenVisitor.init({
+      seedVersion,
+      placesCount: state.places.filter((p) => p.type === "place").length,
+      hotelsCount: state.places.filter((p) => p.type === "hotel").length,
+      onLocationChange: render
+    });
+  }
 })();

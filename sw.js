@@ -6,7 +6,7 @@
    Bump CACHE_VERSION when the shell changes; old caches are deleted on
    activate so users are never stuck on an old version. */
 
-const CACHE_VERSION = "v12";
+const CACHE_VERSION = "v13";
 const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
 const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
 
@@ -24,6 +24,7 @@ const APP_SHELL = [
   "js/comments.js",
   "js/governorates.js",
   "js/features.js",
+  "js/visitor.js",
   "js/pwa.js",
   "manifest.webmanifest",
   "admin.webmanifest",
@@ -143,4 +144,17 @@ self.addEventListener("fetch", (event) => {
   } else {
     event.respondWith(staleWhileRevalidate(request));
   }
+});
+
+/* Tapping a what's-new notification opens/focuses the app. */
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  event.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clients) => {
+      for (const client of clients) {
+        if ("focus" in client) return client.focus();
+      }
+      return self.clients.openWindow("./");
+    })
+  );
 });

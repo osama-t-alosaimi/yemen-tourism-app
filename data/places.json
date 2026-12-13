@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 8,
+  "dataVersion": 9,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -230,7 +230,8 @@
           "url": "https://www.youtube.com/watch?v=XtaunBt3jPs",
           "source": "UNESCO وRNW Media — سلسلة تراثنا"
         }
-      ]
+      ],
+      "socialLinks": []
     },
     {
       "id": "bab-al-yemen",
@@ -396,7 +397,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Bab_al-Yaman_-_Yemen_-_Sana%27a.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "dar-al-hajar",
@@ -599,7 +601,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Dar_al_Hajar_%28%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%29%2C_Wadi_Dhahr_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B8%D9%87%D8%B1_%282286453431%29.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "great-mosque-sanaa",
@@ -710,7 +713,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AE%D8%B7%D9%88%D8%B7%D8%A9_%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9_%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9_%D9%86%D8%A7%D8%AF%D8%B1%D8%A9_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B1%D9%82_%D9%81%D9%8A_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A8%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_o_Ancient_Quranic_manuscript_parchment_at_the_Grand_Mosque_of_Sana%27a.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "souk-al-milh",
@@ -760,7 +764,8 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4324333157).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325159944%29.jpg?width=1200",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325073196%29.jpg?width=1200"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325073196%29.jpg?width=1200",
+        "https://upload.wikimedia.org/wikipedia/commons/7/76/%D8%B3%D9%85%D8%B3%D8%B1%D8%A9_%D8%A7%D9%86%D9%86%D8%AD%D8%A7%D8%B3_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%85%D9%86_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD.jpg"
       ],
       "imageCredits": [
         {
@@ -811,9 +816,17 @@
           "author": "yeowatzup",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh%2C_Sana%2C_Yemen_(4325073196).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D8%B3%D9%85%D8%B3%D8%B1%D8%A9_%D8%A7%D9%86%D9%86%D8%AD%D8%A7%D8%B3_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%85%D9%86_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD.jpg",
+          "title": "سمسرة النحاس سوق الملح",
+          "author": "Sabros514",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=134740501"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "national-museum-sanaa",
@@ -936,7 +949,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sabaic_inscription_(YM_371)_in_the_National_Museum_of_Yemen.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "al-bakiriyya-mosque",
@@ -985,7 +999,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286903588).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya_Mosque,_Sana'a_(2286793096).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D9%83%D9%8A%D8%B1%D9%8A%D8%A9.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_20.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sana'a_1987_20.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya%20Mosque%2C%20Sana%27a%20%282286904368%29.jpg?width=900",
+        "https://live.staticflickr.com/2346/2286844096_7160e407c1_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/3/37/Mosque_of_Bakeereya_1926.jpg"
       ],
       "imageCredits": [
         {
@@ -1029,9 +1046,31 @@
           "author": "LBM1948",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a_1987_20.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bakirya%20Mosque%2C%20Sana%27a%20%282286904368%29.jpg?width=900",
+          "title": "Al-Bakirya Mosque, Sana'a (2286904368)",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Bakirya_Mosque,_Sana%27a_(2286904368).jpg"
+        },
+        {
+          "url": "https://live.staticflickr.com/2346/2286844096_7160e407c1_b.jpg",
+          "title": "Al-Bakirya Mosque, Sana'a (2286844096)",
+          "author": "twiga_swala",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://www.flickr.com/photos/21013862@N08/2286844096"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Mosque_of_Bakeereya_1926.jpg",
+          "title": "Mosque of Bakeereya 1926",
+          "author": "العمري",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Bakeereya_1926.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "old-ibb",
@@ -1213,7 +1252,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_of_Ibb_%E2%80%93_The_Grand_Mosque_%28Al%E2%80%91Omari_Mosque%29_%2855539050124%29.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "jibla",
@@ -1415,7 +1455,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "queen-arwa-mosque",
@@ -1459,7 +1500,13 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla,_Mosque_of_Queen_Arwa_bint_Ahmad_al%E2%80%91Sulayhi.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Courtyard_Queen_Arwa_Mosque.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%AE%D9%84_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%AE%D9%84_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Courtyard%20Queen%20Arwa%20Mosque%202.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Arwa%20Mosque%203.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Queen%20Arwa%2C%20Jibla%20%2813082096983%29.jpg?width=900",
+        "https://live.staticflickr.com/65535/49268314436_5c5f2054ae_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/7/70/Mousoleum_Hurrat-ul-Malaika_Arwa.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hurrat-ul-Malaika_mosque_at_Jibla.JPG"
       ],
       "imageCredits": [
         {
@@ -1503,9 +1550,52 @@
           "author": "Mr.FarFar",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%AE%D9%84_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Courtyard%20Queen%20Arwa%20Mosque%202.jpg?width=900",
+          "title": "Courtyard Queen Arwa Mosque 2",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_Queen_Arwa_Mosque_2.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Arwa%20Mosque%203.jpg?width=900",
+          "title": "Queen Arwa Mosque 3",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Queen_Arwa_Mosque_3.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Queen%20Arwa%2C%20Jibla%20%2813082096983%29.jpg?width=900",
+          "title": "Mausoleum of Queen Arwa, Jibla",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Queen_Arwa,_Jibla_(13082096983).jpg"
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/49268314436_5c5f2054ae_b.jpg",
+          "title": "Queen Arwa Mosque",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://www.flickr.com/photos/64607715@N05/49268314436"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mousoleum_Hurrat-ul-Malaika_Arwa.JPG",
+          "title": "Mousoleum Hurrat-ul-Malaika Arwa",
+          "author": "Md iet",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=14844960"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hurrat-ul-Malaika_mosque_at_Jibla.JPG",
+          "title": "Hurrat-ul-Malaika mosque at Jibla",
+          "author": "Md iet",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=14844978"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "hisn-hub",
@@ -1730,7 +1820,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_District_-_Ibb.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "wadi-bana",
@@ -1777,7 +1868,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(1).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Bana_-_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_(2).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/1/18/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/0/0d/Wadi_Bana_Waterfall_-_%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_%281%29.jpg"
       ],
       "imageCredits": [
         {
@@ -1814,9 +1907,24 @@
           "author": "DevAhmedHasan",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7.jpg",
+          "title": "شلال وادي بنا",
+          "author": "DevAhmedHasan",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=144126551"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Wadi_Bana_Waterfall_-_%D8%B4%D9%84%D8%A7%D9%84_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%86%D8%A7_-_panoramio_%281%29.jpg",
+          "title": "Wadi Bana Waterfall panoramio",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=55230351"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "mashwara-park",
@@ -1943,6 +2051,12 @@
           "url": "https://www.facebook.com/reel/1684174356710083/",
           "author": "Amer Ali Al-Ghawri",
           "title": "بانوراما من قمة جبل بعدان"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DbhdWWmjYMs/",
+          "author": "",
+          "title": "جبل بعدان"
         }
       ],
       "videos": []
@@ -2154,7 +2268,8 @@
           "url": "https://www.youtube.com/watch?v=PnzAODFmPfw",
           "source": "UNESCO وRNW Media — سلسلة تراثنا"
         }
-      ]
+      ],
+      "socialLinks": []
     },
     {
       "id": "socotra",
@@ -2388,7 +2503,8 @@
           "url": "https://www.youtube.com/watch?v=y-ckI811gII",
           "source": "Squiver على يوتيوب"
         }
-      ]
+      ],
+      "socialLinks": []
     },
     {
       "id": "shaharah-bridge",
@@ -2471,7 +2587,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Shehara_01.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "zabid",
@@ -2674,7 +2791,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_Town_of_Zabid-111655.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "al-qahira-castle-taiz",
@@ -2829,7 +2947,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemeni_Fort_%2812318753255%29.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "aden-cisterns",
@@ -2960,7 +3079,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Cisterns_of_Aden.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "wadi-dawan",
@@ -3163,7 +3283,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Hadhramaut_1929%2C_Al_Hajarain_in_Wadi_Dawan.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "thula",
@@ -3366,7 +3487,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Thula_fortification_steps.JPG"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "kawkaban",
@@ -3569,7 +3691,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Kaukaban%2C_Yemen_-_panoramio_%287%29.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "baadan-terraces-villages",
@@ -3632,7 +3755,21 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_(2021)_Ba%27dan%2C_Ibb.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/abed006/videos/2173735376452282/",
+          "author": "",
+          "title": "مدرجات وقرى بعدان"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DZ70wNEMIAg/",
+          "author": "",
+          "title": "مدرجات وقرى بعدان"
+        }
+      ]
     },
     {
       "id": "hisn-al-manar-baadan",
@@ -3762,7 +3899,8 @@
           "pageUrl": "https://www.intechopen.com/chapters/1198882"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "hisn-al-taakar",
@@ -3868,7 +4006,15 @@
       ],
       "imageSource": "Wikimedia Commons",
       "imageCredits": [],
-      "videos": []
+      "videos": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/salm.baras.118051/videos/1135235054739139/",
+          "author": "",
+          "title": "قلعة سمارة ونقيل سمارة"
+        }
+      ]
     },
     {
       "id": "dhi-al-sufal-town",
@@ -3980,7 +4126,8 @@
       ],
       "imageSource": "Wikimedia Commons",
       "imageCredits": [],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "jabal-rabi-park-ibb",
@@ -4029,11 +4176,29 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal%20Rabi%20%28Ibb%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A8%D9%84%20%D8%B1%D8%A8%D9%8A%20%28%D8%AD%D8%A7%D8%B1%D8%A9%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%20%D8%B9%D9%86%D8%AF%20%D8%AC%D8%A8%D9%84%20%D8%B1%D8%A8%D9%8A%20%D9%81%D9%8A%20%D8%A5%D8%A8.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%20%D8%B9%D9%86%D8%AF%20%D8%AC%D8%A8%D9%84%20%D8%B1%D8%A8%D9%8A%20%D9%81%D9%8A%20%D8%A5%D8%A8.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/4/46/%D8%B4%D8%B1%D9%88%D9%82_%D8%A7%D9%84%D8%B4%D9%85%D8%B3_%D9%85%D9%86_%D8%AE%D9%84%D9%81_%D8%AC%D8%A8%D9%84_%D8%B1%D8%A8%D9%8A_%D9%81%D9%8A_%D8%A5%D8%A8.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/69/%D9%85%D8%B4%D9%87%D8%AF_%D8%B4%D8%B1%D9%88%D9%82_%D8%A7%D9%84%D8%B4%D9%85%D8%B3_%D9%85%D9%86_%D8%AE%D9%84%D9%81_%D8%AC%D8%A8%D9%84_%D8%B1%D8%A8%D9%8A_%D9%81%D9%8A_%D8%A5%D8%A8.jpg"
       ],
       "imageSource": "Wikimedia Commons",
-      "imageCredits": [],
-      "videos": []
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/%D8%B4%D8%B1%D9%88%D9%82_%D8%A7%D9%84%D8%B4%D9%85%D8%B3_%D9%85%D9%86_%D8%AE%D9%84%D9%81_%D8%AC%D8%A8%D9%84_%D8%B1%D8%A8%D9%8A_%D9%81%D9%8A_%D8%A5%D8%A8.jpg",
+          "title": "شروق الشمس من خلف جبل ربي",
+          "author": "Nasda89",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193538934"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/%D9%85%D8%B4%D9%87%D8%AF_%D8%B4%D8%B1%D9%88%D9%82_%D8%A7%D9%84%D8%B4%D9%85%D8%B3_%D9%85%D9%86_%D8%AE%D9%84%D9%81_%D8%AC%D8%A8%D9%84_%D8%B1%D8%A8%D9%8A_%D9%81%D9%8A_%D8%A5%D8%A8.jpg",
+          "title": "مشهد شروق الشمس جبل ربي",
+          "author": "Nasda89",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193538931"
+        }
+      ],
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "barran-temple-arsh-bilqis",
@@ -4048,7 +4213,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Barran_Temple.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Arsh_Bilqis%2C_Ma%27rib_(2285842541).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Arsh_Bilqis%2C_Ma%27rib_(2285844151).jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Arsh_Bilqis%2C_Ma%27rib_(2286631026).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Arsh_Bilqis%2C_Ma%27rib_(2286631026).jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Baran%20Temple.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Barran%20in%20Marib.jpg?width=900"
       ],
       "imageSource": "Wikimedia Commons",
       "mapUrl": "",
@@ -4110,9 +4277,24 @@
           "author": "Dan from Brussels, Europe",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Arsh_Bilqis%2C_Ma%27rib_(2286631026).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baran%20Temple.jpg?width=900",
+          "title": "Baran Temple.jpg",
+          "author": "Marib Governorate",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Baran_Temple.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Barran%20in%20Marib.jpg?width=900",
+          "title": "Temple of Barran in Marib.jpg",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Barran_in_Marib.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "awwam-temple-mahram-bilqis",
@@ -4235,7 +4417,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:08_Marib_%281%29_Tempelj_sonca.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "ancient-marib-dam",
@@ -4427,7 +4610,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:MaribCity001.jpg"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "sirwah-ancient-city",
@@ -4510,7 +4694,8 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Jemen_Sirwah_03.JPG"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "type": "place",
@@ -4713,7 +4898,8 @@
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D8%A8%D9%8A%D9%86"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "type": "place",
@@ -4768,7 +4954,15 @@
           "url": "https://arz.wikipedia.org/wiki/جبل_يفوز"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/groups/269252359873109/permalink/3670328576432120/",
+          "author": "",
+          "title": "جبل يفوز في الجعفرية"
+        }
+      ]
     },
     {
       "type": "place",
@@ -4862,7 +5056,8 @@
           "url": "https://www.yemennic.com/gover/riymaa/tursm/index.html"
         }
       ],
-      "videos": []
+      "videos": [],
+      "socialLinks": []
     },
     {
       "id": "jabal-sabr-taiz",
@@ -4875,7 +5070,13 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal_saber_(15963903633).jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Jabal_saber_(15963903633).jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal_saber_(15963903633).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal_saber_(15963903633).jpg?width=900",
+        "https://live.staticflickr.com/5514/9564294914_c92a9d9549_b.jpg",
+        "https://live.staticflickr.com/3735/9228127707_1eaea14d87_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%86%D8%A8%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%A7%D8%AE_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5f/%D9%85%D8%B4%D8%B1%D8%B9%D8%A9_%D9%88_%D8%AD%D8%AF%D9%86%D8%A7%D9%86_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.png",
+        "https://upload.wikimedia.org/wikipedia/commons/6/63/%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84_%D8%AA%D8%B9%D8%B2_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/fe/%D9%82%D9%85%D8%A9_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D9%81%D9%8A_%D8%AA%D8%B9%D8%B2_%D8%AD%D9%8A%D8%AB_%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D9%85_%D8%AA%D8%AA%D9%82%D8%A7%D8%A8%D9%84_%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86.jpg"
       ],
       "imageCredits": [
         {
@@ -4884,6 +5085,48 @@
           "author": "Anas alhajj (أنس الحاج)",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Jabal_saber_(15963903633).jpg"
+        },
+        {
+          "url": "https://live.staticflickr.com/5514/9564294914_c92a9d9549_b.jpg",
+          "title": "جبل صبر - تعز",
+          "author": "المصور أنس الحاج",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://www.flickr.com/photos/86455608@N05/9564294914"
+        },
+        {
+          "url": "https://live.staticflickr.com/3735/9228127707_1eaea14d87_b.jpg",
+          "title": "تعز - جبل صبر HDR",
+          "author": "المصور أنس الحاج",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://www.flickr.com/photos/86455608@N05/9228127707"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%86%D8%A8%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%A7%D8%AE_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.jpg",
+          "title": "وادي انبيان جبل صبر",
+          "author": "Abdoh75",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193464043"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%D9%85%D8%B4%D8%B1%D8%B9%D8%A9_%D9%88_%D8%AD%D8%AF%D9%86%D8%A7%D9%86_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.png",
+          "title": "مشرعة وحدنان جبل صبر",
+          "author": "Abdoh75",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193464052"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84_%D8%AA%D8%B9%D8%B2_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg",
+          "title": "جبل صبر الجميل",
+          "author": "Mhm500mhm",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=145165015"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%D9%82%D9%85%D8%A9_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D9%81%D9%8A_%D8%AA%D8%B9%D8%B2_%D8%AD%D9%8A%D8%AB_%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D9%85_%D8%AA%D8%AA%D9%82%D8%A7%D8%A8%D9%84_%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86.jpg",
+          "title": "قمة جبل صبر والغيوم",
+          "author": "Mhm500mhm",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=145165011"
         }
       ],
       "mapUrl": "",
@@ -4906,7 +5149,14 @@
           "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DNp9Xq9S8IW/",
+          "author": "",
+          "title": "جبل صبر"
+        }
+      ],
       "videos": []
     },
     {
@@ -4921,7 +5171,10 @@
       "imageSource": "https://commons.wikimedia.org/wiki/File:27_Taizz_(4)_Al-Ashrafiya.jpg",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/27_Taizz_(4)_Al-Ashrafiya.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/27_Taizz_(10)_Al-Ashrafiya.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/27_Taizz_(10)_Al-Ashrafiya.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/The_Ashrafiya_Mosque%2C_Taiz.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/84/Domes_of_the_Ashrafiya_Mosque_in_Taiz.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f5/Three_of_the_domes_of_the_Ashrafiya_Mosque_in_Taiz.jpg"
       ],
       "imageCredits": [
         {
@@ -4937,6 +5190,27 @@
           "author": "Ljuba brank",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:27_Taizz_(10)_Al-Ashrafiya.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/The_Ashrafiya_Mosque%2C_Taiz.jpg",
+          "title": "The Ashrafiya Mosque, Taiz",
+          "author": "Hasso Hohmann",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=88844554"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Domes_of_the_Ashrafiya_Mosque_in_Taiz.jpg",
+          "title": "Domes of the Ashrafiya Mosque",
+          "author": "Hasso Hohmann",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=88844558"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Three_of_the_domes_of_the_Ashrafiya_Mosque_in_Taiz.jpg",
+          "title": "Three domes Ashrafiya",
+          "author": "Hasso Hohmann",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=88844556"
         }
       ],
       "mapUrl": "",
@@ -5012,7 +5286,14 @@
           "url": "https://en.wikipedia.org/wiki/Al-Janad_Mosque"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1204095495264788/",
+          "author": "",
+          "title": "جامع الجند (جامع معاذ بن جبل)"
+        }
+      ],
       "videos": []
     },
     {
@@ -5026,7 +5307,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mocha_Red_Sea_-_panoramio.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Mocha_Red_Sea_-_panoramio.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Mocha_Red_Sea_-_panoramio.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mocha_Red_Sea_-_panoramio.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mokha_-_Taiz_-_The_Red_Sea_coast_of_Yemen.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2d/Mokha_-_Taiz_-_The_Red_Sea_coast_of_Yemen_%28Sunset%29.jpg"
       ],
       "imageCredits": [
         {
@@ -5035,6 +5318,20 @@
           "author": "tower10",
           "license": "CC BY-SA (Panoramio import; see file page)",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Mocha_Red_Sea_-_panoramio.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mokha_-_Taiz_-_The_Red_Sea_coast_of_Yemen.jpg",
+          "title": "Mokha Red Sea coast",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=197269786"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Mokha_-_Taiz_-_The_Red_Sea_coast_of_Yemen_%28Sunset%29.jpg",
+          "title": "Mokha sunset",
+          "author": "Fuad Al-Qrize",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=197270376"
         }
       ],
       "mapUrl": "",
@@ -5061,7 +5358,14 @@
           "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mocha"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1791100058762936/",
+          "author": "",
+          "title": "المخا القديمة وميناؤها"
+        }
+      ],
       "videos": []
     },
     {
@@ -5075,7 +5379,8 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mokha_%E2%80%93_Bab-el-Mandeb_%E2%80%93_a_coastal_angle.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Mokha_%E2%80%93_Bab-el-Mandeb_%E2%80%93_a_coastal_angle.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Mokha_%E2%80%93_Bab-el-Mandeb_%E2%80%93_a_coastal_angle.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mokha_%E2%80%93_Bab-el-Mandeb_%E2%80%93_a_coastal_angle.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/8/81/Bab-el-Mandeb_Strait%2C_Red_Sea.jpg"
       ],
       "imageCredits": [
         {
@@ -5084,6 +5389,13 @@
           "author": "Fuad Al-Qrize (فؤاد الكريزي)",
           "license": "CC BY (see file page)",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Mokha_%E2%80%93_Bab-el-Mandeb_%E2%80%93_a_coastal_angle.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Bab-el-Mandeb_Strait%2C_Red_Sea.jpg",
+          "title": "Bab-el-Mandeb Strait",
+          "author": "INPE",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=89006060"
         }
       ],
       "mapUrl": "",
@@ -5142,7 +5454,20 @@
           "url": "https://www.alarabiya.net/arab-and-world/yemen/2025/04/22/عمرها-2000-عام-سقوط-جزء-من-شجرة-الغريب-احدى-أقدم-المعالم-الطبيعية-باليمن-"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/4397457633900458/",
+          "author": "",
+          "title": "شجرة الغريب في الشمايتين"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DMN4COvtlM0/",
+          "author": "",
+          "title": "شجرة الغريب في الشمايتين"
+        }
+      ],
       "videos": []
     },
     {
@@ -5156,7 +5481,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamaran_Island_NASA.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Kamaran_Island_NASA.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Kamaran_Island_NASA.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kamaran_Island_NASA.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e2/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%85%D8%B1%D8%A7%D9%86.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/93/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%85%D8%B1%D8%A7%D9%861.jpg"
       ],
       "imageCredits": [
         {
@@ -5165,6 +5492,20 @@
           "author": "NASA",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Kamaran_Island_NASA.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%85%D8%B1%D8%A7%D9%86.jpg",
+          "title": "جزيرة كمران",
+          "author": "فتح علي عبد الله الشعيبي",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=130833841"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%85%D8%B1%D8%A7%D9%861.jpg",
+          "title": "جزيرة كمران1",
+          "author": "فتح علي عبد الله الشعيبي",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=130833840"
         }
       ],
       "mapUrl": "",
@@ -5187,7 +5528,14 @@
           "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%85%D8%B1%D8%A7%D9%86"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1240421237427757/",
+          "author": "",
+          "title": "جزيرة كمران"
+        }
+      ],
       "videos": []
     },
     {
@@ -5232,7 +5580,14 @@
           "url": "https://www.alkhaleej.ae/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%AE%D9%88%D8%AE%D8%A9-%D8%AF%D9%8A%D9%86%D8%A9-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D9%88%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/p/DJ1f7UXx6jF/",
+          "author": "",
+          "title": "ساحل الخوخة"
+        }
+      ],
       "videos": []
     },
     {
@@ -5299,7 +5654,11 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/31_Hudayda_(10).jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:31_Hudayda_(10).jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/31_Hudayda_(10).jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/31_Hudayda_(10).jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D9%83%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9_%D9%88%D9%82%D8%AA_%D8%A7%D9%84%D8%BA%D8%B1%D9%88%D8%A8.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D9%83%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9_%D8%A8%D8%B9%D8%AF_%D8%A7%D9%84%D8%BA%D8%B1%D9%88%D8%A8_%D9%85%D8%B3%D8%A7%D8%A1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/3/3c/Red_Sea_coast_in_Al_Hudaydah_Yemen_1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Red_Sea_coast_in_Al_Hudaydah_Yemen_2.jpg"
       ],
       "imageCredits": [
         {
@@ -5308,6 +5667,34 @@
           "author": "Ljuba brank",
           "license": "CC BY-SA 3.0 (see file page)",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:31_Hudayda_(10).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D9%83%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9_%D9%88%D9%82%D8%AA_%D8%A7%D9%84%D8%BA%D8%B1%D9%88%D8%A8.jpg",
+          "title": "كورنيش الحديدة الغروب",
+          "author": "Abdoh75",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193465464"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D9%83%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9_%D8%A8%D8%B9%D8%AF_%D8%A7%D9%84%D8%BA%D8%B1%D9%88%D8%A8_%D9%85%D8%B3%D8%A7%D8%A1.jpg",
+          "title": "كورنيش الحديدة مساء",
+          "author": "Abdoh75",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193465477"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Red_Sea_coast_in_Al_Hudaydah_Yemen_1.jpg",
+          "title": "Red Sea coast Al Hudaydah 1",
+          "author": "رنا جلال",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193404483"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Red_Sea_coast_in_Al_Hudaydah_Yemen_2.jpg",
+          "title": "Red Sea coast Al Hudaydah 2",
+          "author": "رنا جلال",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193404484"
         }
       ],
       "mapUrl": "",
@@ -5375,7 +5762,20 @@
           "url": "https://en.wikipedia.org/wiki/Sira_Fortress?oldid=747735941"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1746984376375524/",
+          "author": "",
+          "title": "قلعة صيرة"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DN6Ky-wEjNB/",
+          "author": "",
+          "title": "قلعة صيرة"
+        }
+      ],
       "videos": []
     },
     {
@@ -5389,7 +5789,11 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aden_goldmoor.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Aden_goldmoor.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Aden_goldmoor.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Aden_goldmoor.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c8/Aden_Gold_Mohur_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gold_Mohur%2C_Aden%2C_Yemen_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gold_Mohur%2C_Aden%2C_Yemen_-_panoramio_-_%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D9%8A_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/dd/Khartoum_al-Fil_Aden.png"
       ],
       "imageCredits": [
         {
@@ -5398,6 +5802,34 @@
           "author": "Email4mobile",
           "license": "Free license via Wikimedia Commons (see file page)",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Aden_goldmoor.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Aden_Gold_Mohur_-_panoramio.jpg",
+          "title": "Aden Gold Mohur panoramio",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=53233995"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gold_Mohur%2C_Aden%2C_Yemen_-_panoramio.jpg",
+          "title": "Gold Mohur Aden panoramio",
+          "author": "الدياني",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=50112628"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gold_Mohur%2C_Aden%2C_Yemen_-_panoramio_-_%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D9%8A_%281%29.jpg",
+          "title": "Gold Mohur Aden الدياني",
+          "author": "الدياني",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=50112637"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Khartoum_al-Fil_Aden.png",
+          "title": "Khartoum al-Fil Aden",
+          "author": "BluesyPete",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=50919015"
         }
       ],
       "mapUrl": "",
@@ -5420,7 +5852,14 @@
           "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A_(%D8%B9%D8%AF%D9%86)"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/840455515464215/",
+          "author": "",
+          "title": "الساحل الذهبي (جولد مور)"
+        }
+      ],
       "videos": []
     },
     {
@@ -5460,6 +5899,12 @@
           "url": "https://www.facebook.com/adenspage/posts/pfbid02itAFrWYhvJmeuqa7Ca3jUneVinMxRiEUMmepPTQH6nMQ2b8rtaWo8DgRAeyifGLQl",
           "author": "نجوم عدن",
           "title": "الطريق الحجري في جبل شمسان"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1118005774416829/",
+          "author": "",
+          "title": "جبل شمسان"
         }
       ],
       "videos": []
@@ -5472,10 +5917,20 @@
       "city": "عدن",
       "shortDescription": "مئذنة مثمنة وحيدة باقية من جامع المنارة الكبير، أصلها وتاريخها مختلف فيهما بشدة.",
       "description": "في كريتر قرب مكتب البريد العام والملعب تقف منارة عدن وحيدة، مئذنة مثمنة بارتفاع نحو 21 متراً من ستة مستويات يصعدها سلم متعرج من 86 درجة، وهي البقية الباقية من جامع المنارة الكبير. أصلها مختلف فيه بشدة: نسبها بعض المؤرخين إلى عهد عمر بن عبد العزيز، وبعضهم إلى الفرس، وبعضهم إلى امرأة من بني غسان بين 1397 و1597م، وادعاء أنها فنار قبل الإسلام غير مثبت؛ لذلك تُعرض هذه الروايات بصيغة الاختلاف لا الجزم. تظهر المنارة في رسوم برتغالية من القرن السادس عشر، وما تزال علامة كريتر الأبرز.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AF%D9%86.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=109577917",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AF%D9%86.jpg"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AF%D9%86.jpg",
+          "title": "منارة عدن",
+          "author": "Afnan Fareed",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=109577917"
+        }
+      ],
       "mapUrl": "",
       "lat": 12.779,
       "lng": 45.036,
@@ -5517,7 +5972,11 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_Aden_Yemen.jpg?width=900",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Old_Town_Aden_Yemen.jpg",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_Aden_Yemen.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_Aden_Yemen.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aden_crater.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8c/%D9%83%D8%B1%D9%8A%D8%AA%D8%B1_%D8%B9%D8%AF%D9%86_%D8%AA%D8%B5%D9%88%D9%8A%D8%B1_%D9%84%D9%8A%D9%84%D9%8A_%D9%85%D9%86_%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%81%D8%B1%D8%B3_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D9%83%D8%B1%D9%8A%D8%AA%D8%B1_%D8%B9%D8%AF%D9%86_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%83%D8%B1%D9%8A%D8%AA%D8%B1_%D8%B9%D8%AF%D9%86.jpg"
       ],
       "imageCredits": [
         {
@@ -5526,6 +5985,34 @@
           "author": "Jialiang Gao",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Town_Aden_Yemen.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aden_crater.jpg",
+          "title": "Aden crater",
+          "author": "Haimasoph",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=2797660"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%D9%83%D8%B1%D9%8A%D8%AA%D8%B1_%D8%B9%D8%AF%D9%86_%D8%AA%D8%B5%D9%88%D9%8A%D8%B1_%D9%84%D9%8A%D9%84%D9%8A_%D9%85%D9%86_%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%81%D8%B1%D8%B3_-_panoramio.jpg",
+          "title": "كريتر عدن ليلي",
+          "author": "Mohammed haidan",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=53850727"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D9%83%D8%B1%D9%8A%D8%AA%D8%B1_%D8%B9%D8%AF%D9%86_-_panoramio.jpg",
+          "title": "كريتر عدن panoramio",
+          "author": "Mohammed haidan",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=53852514"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%83%D8%B1%D9%8A%D8%AA%D8%B1_%D8%B9%D8%AF%D9%86.jpg",
+          "title": "مدينة كريتر عدن",
+          "author": "الشبحي",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=73869881"
         }
       ],
       "mapUrl": "",
@@ -5548,7 +6035,14 @@
           "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%8A%D8%AA%D8%B1"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1482968069691030/",
+          "author": "",
+          "title": "كريتر (عدن القديمة)"
+        }
+      ],
       "videos": []
     },
     {
@@ -5559,10 +6053,44 @@
       "city": "عدن",
       "shortDescription": "شبه جزيرة بركانية غرب ميناء عدن، فيها البريقة والغدير والشاطئ الأزرق ومصفاة عدن.",
       "description": "غرب ميناء عدن تمتد عدن الصغرى، شبه جزيرة بركانية تضم البريقة والغدير وبير أحمد، بسواحل رملية وصخرية على خليج عدن، أشهرها الشاطئ الأزرق في بعض المصادر. هنا أُنشئت مصفاة عدن وميناء الناقلات في عهد شركة BP ثم انتقلا إلى اليمن سنة 1978، فامتزج في المشهد الواحد البحر والجبل البركاني والصناعة النفطية. وهي وجه عدن الغربي الأهدأ، ومتنفس ساحلي لأحيائها الغربية.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Little_Aden%2C_Yemen_-_panoramio.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=50843614",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f0/Little_Aden%2C_Yemen_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bb/Little_Aden%2C_Yemen_-_panoramio_-_Tshihab.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2f/Little_Aden%2C_Yemen_-_panoramio_-_Tshihab_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/0/0d/%D9%82%D8%B1%D9%8A%D8%A9_%D9%81%D9%82%D9%85_%D8%A7%D9%84%D8%BA%D8%B1%D9%88%D8%A8_%D9%81%D9%8A_%D9%82%D8%B1%D9%8A%D8%A9_%D9%81%D9%82%D9%85.jpg"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Little_Aden%2C_Yemen_-_panoramio.jpg",
+          "title": "Little Aden panoramio",
+          "author": "Tshihab",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=50843614"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Little_Aden%2C_Yemen_-_panoramio_-_Tshihab.jpg",
+          "title": "Little Aden Tshihab",
+          "author": "Tshihab",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=50843644"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Little_Aden%2C_Yemen_-_panoramio_-_Tshihab_%281%29.jpg",
+          "title": "Little Aden Tshihab 1",
+          "author": "Tshihab",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=50843683"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%D9%82%D8%B1%D9%8A%D8%A9_%D9%81%D9%82%D9%85_%D8%A7%D9%84%D8%BA%D8%B1%D9%88%D8%A8_%D9%81%D9%8A_%D9%82%D8%B1%D9%8A%D8%A9_%D9%81%D9%82%D9%85.jpg",
+          "title": "قرية فقم الغروب",
+          "author": "Bassem alwan",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=29623823"
+        }
+      ],
       "mapUrl": "",
       "lat": 12.74889,
       "lng": 44.88389,
@@ -5583,7 +6111,14 @@
           "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D9%86_%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/4192448341021085/",
+          "author": "",
+          "title": "عدن الصغرى وساحل الغدير (البريقة)"
+        }
+      ],
       "videos": []
     },
     {
@@ -5648,7 +6183,14 @@
           "url": "https://www.aljazeera.net/culture/2013/1/31/%d9%82%d8%b5%d9%88%d8%b1-%d9%84%d8%ad%d8%ac-%d8%a7%d9%84%d9%8a%d9%85%d9%86%d9%8a%d8%a9-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d9%8a%d8%b9%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%a5%d9%87%d9%85%d8%a7%d9%84"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/2538915846587810/",
+          "author": "",
+          "title": "الحوطة وقصر السلطان العبدلي (دار الحجر)"
+        }
+      ],
       "videos": []
     },
     {
@@ -5683,7 +6225,14 @@
           "url": "https://yemen-nic.info/yemen/gover_old/lahj/brife/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02KjKCd82XqrUPeGi9udbfBWJhw43b7cR5qgtSC3jevrXKvQvGhQwnzFezDbSkP6wrl&id=61561180870369",
+          "author": "",
+          "title": "وادي تبن وبساتين الحسيني ودار العرائس"
+        }
+      ],
       "videos": []
     },
     {
@@ -5718,7 +6267,14 @@
           "url": "https://yemen-nic.info/yemen/gover_old/lahj/brife/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1725309715345397/",
+          "author": "",
+          "title": "ساحل رأس العارة والمضاربة"
+        }
+      ],
       "videos": []
     },
     {
@@ -5787,7 +6343,20 @@
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A3%D8%A8%D9%8A%D9%86"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DQd_IQfEtaP/",
+          "author": "",
+          "title": "شقرة"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/4488127091451761/",
+          "author": "",
+          "title": "شقرة"
+        }
+      ],
       "videos": []
     },
     {
@@ -5826,7 +6395,14 @@
           "url": "https://en.wikipedia.org/wiki/Ja%CA%BF%C4%81r"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1397681505500174/",
+          "author": "",
+          "title": "دلتا أبين ووادي بنا وحاجز باتيس وجعار"
+        }
+      ],
       "videos": []
     },
     {
@@ -5860,7 +6436,14 @@
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A3%D8%A8%D9%8A%D9%86"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/AhwarCity/posts/pfbid02xprV7wdM2Ni172nrXmdTJPiNwWX4RsfPrerRAnswUNf2ZWiAv46xxzib1Pxu3nCrl",
+          "author": "",
+          "title": "أحور وساحلها وواديها"
+        }
+      ],
       "videos": []
     },
     {
@@ -5874,7 +6457,10 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jemen1988-022%20hg.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Jemen1988-022%20hg.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jemen1988-022%20hg.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Marib%20dam.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Construction%20of%20the%20Marib%20Dam%2C%201986.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/New-Marib-Dam-inscription.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -5883,6 +6469,27 @@
           "author": "H. Grobe",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Jemen1988-022%20hg.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marib%20dam.jpg?width=900",
+          "title": "Marib dam.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Marib_dam.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Construction%20of%20the%20Marib%20Dam%2C%201986.jpg?width=900",
+          "title": "Construction of the Marib Dam, 1986.jpg",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Construction_of_the_Marib_Dam%2C_1986.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New-Marib-Dam-inscription.jpg?width=900",
+          "title": "New-Marib-Dam-inscription.jpg",
+          "author": "C. Robin",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New-Marib-Dam-inscription.jpg"
         }
       ],
       "mapUrl": "",
@@ -5999,10 +6606,20 @@
       "city": "مأرب",
       "shortDescription": "بحر رمال واسع بين الجوف ومأرب وشبوة، وهو صيهد عند الجغرافيين العرب، تحفّ به عواصم اليمن القديم.",
       "description": "رملة السبعتين منطقة صحراوية رملية في شمال اليمن تمتد عبر محافظات الجوف ومأرب وشبوة نحو الربع الخالي، وتقابل صيهد عند الجغرافيين العرب القدامى. على أطرافها قامت عواصم سبأ ومعين وقتبان وحضرموت مستفيدة من سيول الأودية وطريق البخور. الإحداثيات هنا مركز تقريبي للمنطقة الواسعة لا نقطة معلم واحد.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dromedary%20Camel%20111501444.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dromedary_Camel_111501444.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dromedary%20Camel%20111501444.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dromedary%20Camel%20111501444.jpg?width=900",
+          "title": "Dromedary Camel 111501444.jpg",
+          "author": "Manuel Schwarz",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dromedary_Camel_111501444.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.7,
       "lng": 46.33,
@@ -6083,10 +6700,20 @@
       "city": "الجوف",
       "shortDescription": "عاصمة مملكة معين في وادي مذاب، بأسوار ومعبد بنات عاد ونقوش تجارية.",
       "description": "قرناو (قرنا) عاصمة مملكة معين في وسط وادي الجوف على الضفة اليسرى لوادي مذاب، نحو 100 كم شمال غرب مأرب. موقعها تل مستطيل نحو 320×310 أمتار بسور وأربع بوابات، وفيها معابد أبرزها ما يُعرف ببنات عاد ومعبد نكرح، وأكثر من مئة نقش معيني.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B1%D9%86%D8%A7%D9%88.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B1%D9%86%D8%A7%D9%88.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B1%D9%86%D8%A7%D9%88.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B1%D9%86%D8%A7%D9%88.jpg?width=900",
+          "title": "قرناو.jpg",
+          "author": "Schiettecatte",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B1%D9%86%D8%A7%D9%88.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.12778,
       "lng": 44.81444,
@@ -6122,10 +6749,28 @@
       "city": "الجوف",
       "shortDescription": "مدينة-دولة قديمة في وادي مذاب، من أهم مدن وادي الجوف قبل ضمها إلى معين.",
       "description": "نشن، موقعها اليوم خربة السوداء في شمال الجوف، مدينة جنوبية عربية قديمة في وادي مذاب. كانت مستقلة ثم ضمّتها مملكة معين بين القرنين السادس والرابع قبل الميلاد، وتوصف بأنها من أهم مدن وادي الجوف، ونقوشها باللغة المعينية.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nashshan%20site.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nashshan_site.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Nashshan%20site.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bronze%20Guardian%20Lion%20of%20Nashshan%2C%20Yemen%2C%20c.%206th%20Century%20BC%20%2828349407777%29.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nashshan%20site.jpg?width=900",
+          "title": "Nashshan site.jpg",
+          "author": "Avanzini",
+          "license": "CC0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Nashshan_site.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronze%20Guardian%20Lion%20of%20Nashshan%2C%20Yemen%2C%20c.%206th%20Century%20BC%20%2828349407777%29.jpg?width=900",
+          "title": "Bronze Guardian Lion of Nashshan, Yemen, c. 6th Century BC (28349407777).jpg",
+          "author": "Gary Todd",
+          "license": "CC0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bronze_Guardian_Lion_of_Nashshan%2C_Yemen%2C_c._6th_Century_BC_%2828349407777%29.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.167,
       "lng": 44.75,
@@ -6196,10 +6841,20 @@
       "city": "الجوف",
       "shortDescription": "مدينة-دولة معينية اللغة في وادي مذاب بين كمنة وقرناو.",
       "description": "هرم، موقعها اليوم خربة همدان/خربة آل علي، مدينة قديمة شمال الجوف على ارتفاع نحو 1100 متر، بين كمنة غرباً وقرناو شرقاً والحزم جنوباً. كانت من مدن وادي مذاب المعبدية، ونقوشها بالمعينية، ودعم ملكها يذمر ملك سبأ في حربها ضد أوسان ونشق ونشن وفق النقوش.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kharibat%20Hamd%C4%81n.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kharibat_Hamd%C4%81n.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kharibat%20Hamd%C4%81n.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kharibat%20Hamd%C4%81n.jpg?width=900",
+          "title": "Kharibat Hamdān.jpg",
+          "author": "Robin",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kharibat_Hamd%C4%81n.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.17444,
       "lng": 44.78667,
@@ -6231,10 +6886,36 @@
       "city": "البيضاء",
       "shortDescription": "تحفة طاهرية من عام 1504 بقباب مزخرفة ورسوم جدارية، رممها فريق يمني–هولندي ونالت جائزة آغا خان 2007.",
       "description": "العامرية مجمع مسجد ومدرسة في مدينة رداع بمحافظة البيضاء، أسسه الملك الطاهري الظافر عامر بن عبد الوهاب عام 910هـ/1504م وسُمي باسمه. من أهم مباني اليمن في القرن السادس عشر، بزخارف جصية ورسوم ملونة وقباب، وكان مركزاً علمياً يقصده طلاب من اليمن وخارجه.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amiriya%20Madrasa.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amiriya_Madrasa.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Amiriya%20Madrasa.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/3amiriya%20school2.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Radda%2C%20Yemen.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amiriya%20Madrasa.jpg?width=900",
+          "title": "Amiriya Madrasa.jpg",
+          "author": "U.S. Embassy Yemen",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Amiriya_Madrasa.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3amiriya%20school2.jpg?width=900",
+          "title": "3amiriya school2.jpg",
+          "author": "Mr. Ibrahem",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:3amiriya_school2.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radda%2C%20Yemen.jpg?width=900",
+          "title": "Radda, Yemen.jpg",
+          "author": "U.S. Embassy in Sanaa",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Radda%2C_Yemen.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.41167,
       "lng": 44.83639,
@@ -6274,10 +6955,20 @@
       "city": "البيضاء",
       "shortDescription": "قلعة تاريخية على صخرة وسط رداع، تُنسب أصولها لحمير ورممها الطاهريون.",
       "description": "تقع قلعة رداع على أعلى نقطة صخرية وسط مدينة رداع، وكانت نواة المدينة القديمة. تُنسب أصولها العليا إلى الملك الحميري شمر يهرعش (يُرجَّح القرن الثالث الميلادي، وتختلف المصادر)، ورممها وأضاف إليها الطاهريون في عصر عامر بن عبد الوهاب، واستُخدمت سجناً في عهد الإمام يحيى حتى التسعينيات.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2001.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_01.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2001.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2001.jpg?width=900",
+          "title": "Rada'a 1987 01.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_01.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.41952,
       "lng": 44.84091,
@@ -6313,10 +7004,60 @@
       "city": "البيضاء",
       "shortDescription": "مدينة يمنية قديمة على ارتفاع نحو 2100 متر، مركز طاهري سابق بأسواق ومدارس تاريخية.",
       "description": "رداع مدينة في محافظة البيضاء على بعد نحو 150 كم جنوب شرق صنعاء وارتفاع يقارب 2100 متر. ذُكرت في نقش النصر للملك السبئي كرب إيل وتر في القرن السابع قبل الميلاد، ويُرجَّح سكن الملك الحميري شمر يهرعش فيها، وازدهرت في القرن الخامس عشر مركزاً للدولة الطاهرية بمدارسها وقلعتها وأسواقها. الإحداثيات لوسط المدينة التاريخية تقريباً.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Rada%27a%2C%20Yemen%2C%201909.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:City_of_Rada%27a%2C_Yemen%2C_1909.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Rada%27a%2C%20Yemen%2C%201909.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2002.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2006.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2013.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2014.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2015.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Rada%27a%2C%20Yemen%2C%201909.jpg?width=900",
+          "title": "City of Rada'a, Yemen, 1909.jpg",
+          "author": "Hermann Burchardt",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:City_of_Rada%27a%2C_Yemen%2C_1909.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2002.jpg?width=900",
+          "title": "Rada'a 1987 02.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_02.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2006.jpg?width=900",
+          "title": "Rada'a 1987 06.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_06.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2013.jpg?width=900",
+          "title": "Rada'a 1987 13.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_13.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2014.jpg?width=900",
+          "title": "Rada'a 1987 14.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_14.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rada%27a%201987%2015.jpg?width=900",
+          "title": "Rada'a 1987 15.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rada%27a_1987_15.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.4167,
       "lng": 44.8333,
@@ -6352,10 +7093,20 @@
       "city": "البيضاء",
       "shortDescription": "قلعة على صخرة بيضاء شمال غرب مدينة البيضاء، منها أخذت المدينة اسمها وفق الرواية المشهورة.",
       "description": "تقع قلعة البيضاء على مرتفع صخري في القسم الشمالي الغربي من مدينة البيضاء عاصمة المحافظة، مطلة على المدينة وسوق شمر القديم. تُنسب إلى الملك الحميري شمر ثاران (وتختلف المصادر بينه وبين شمر يهرعش)، ويُقال إن اسم البيضاء جاء من الصخرة البيضاء التي قامت عليها. الإحداثيات تقريبية لمدينة البيضاء.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1.jpg?width=900",
+          "title": "قلعة البيضاء.jpg",
+          "author": "Ahmed 04",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.98139,
       "lng": 45.57333,
@@ -6433,7 +7184,13 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shabwa%2C%20vue%20du%20site%20antique%20vers%20le%20Sud.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Shabwa%2C%20vue%20du%20site%20antique%20vers%20le%20Sud.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shabwa%2C%20vue%20du%20site%20antique%20vers%20le%20Sud.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20palais%20royal.%20Fa%C3%A7ade%20orientale.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Schabwa.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Y%C3%A9men-104.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D8%A8%D9%88%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%2036.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B5%D8%B1-%D8%B4%D9%82%D9%8A%D8%B1-%D8%B4%D8%A8%D9%88%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%87%D8%AC%D8%B1%20%D8%B4%D8%A8%D9%88%D8%A936.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -6442,6 +7199,48 @@
           "author": "Breton jean-francois (Jean-François Breton)",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Shabwa%2C%20vue%20du%20site%20antique%20vers%20le%20Sud.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20palais%20royal.%20Fa%C3%A7ade%20orientale.jpg?width=900",
+          "title": "Le palais royal. Façade orientale.jpg",
+          "author": "Jean-François Breton",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_palais_royal._Fa%C3%A7ade_orientale.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schabwa.jpg?width=900",
+          "title": "Schabwa.jpg",
+          "author": "Apie",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Schabwa.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Y%C3%A9men-104.JPG?width=900",
+          "title": "Yémen-104.JPG",
+          "author": "BluesyPete",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Y%C3%A9men-104.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D8%A8%D9%88%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%2036.jpg?width=900",
+          "title": "شبوة القديمة 36.jpg",
+          "author": "H. St. J. B. Philby",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%A8%D9%88%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_36.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B5%D8%B1-%D8%B4%D9%82%D9%8A%D8%B1-%D8%B4%D8%A8%D9%88%D8%A9.jpg?width=900",
+          "title": "قصر-شقير-شبوة.jpg",
+          "author": "H. St. J. B. Philby",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1-%D8%B4%D9%82%D9%8A%D8%B1-%D8%B4%D8%A8%D9%88%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%87%D8%AC%D8%B1%20%D8%B4%D8%A8%D9%88%D8%A936.jpg?width=900",
+          "title": "مسجد الهجر شبوة36.jpg",
+          "author": "H. St. J. B. Philby",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%87%D8%AC%D8%B1_%D8%B4%D8%A8%D9%88%D8%A936.jpg"
         }
       ],
       "mapUrl": "",
@@ -6483,10 +7282,28 @@
       "city": "شبوة",
       "shortDescription": "عاصمة مملكة قتبان في وادي بيحان، بسوق شمر وبوابتين ومعبد عثتر وتماثيل الأسود البرونزية.",
       "description": "تمنع، موقعها اليوم هجر كحلان على الضفة الغربية لوادي بيحان في شبوة، عاصمة مملكة قتبان ومحطة رئيسة على طريق البخور فيها سوق شمر المنظم بنقوش قانونية. موقع بيضاوي نحو 350×700 متر يرتفع نحو 20 متراً عن قاع الوادي، ببوابتين شمالية وجنوبية ومعابد ومساكن.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20a%20man%2C%20Timna%2C%20Yemen%2C%20a.%20100%20BCE%2C%20National%20Museum%2C%20Copenhagen%20%2836359196666%29.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Statue_of_a_man%2C_Timna%2C_Yemen%2C_a._100_BCE%2C_National_Museum%2C_Copenhagen_%2836359196666%29.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20a%20man%2C%20Timna%2C%20Yemen%2C%20a.%20100%20BCE%2C%20National%20Museum%2C%20Copenhagen%20%2836359196666%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qatabanite%20inscription%20Louvre%20AO21124.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20a%20man%2C%20Timna%2C%20Yemen%2C%20a.%20100%20BCE%2C%20National%20Museum%2C%20Copenhagen%20%2836359196666%29.jpg?width=900",
+          "title": "Statue of a man, Timna, Yemen, a. 100 BCE, National Museum, Copenhagen (36359196666).jpg",
+          "author": "Richard Mortel",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_a_man%2C_Timna%2C_Yemen%2C_a._100_BCE%2C_National_Museum%2C_Copenhagen_%2836359196666%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qatabanite%20inscription%20Louvre%20AO21124.jpg?width=900",
+          "title": "Qatabanite inscription Louvre AO21124.jpg",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qatabanite_inscription_Louvre_AO21124.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.02006,
       "lng": 45.80446,
@@ -6555,7 +7372,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/965331289307869/",
+          "author": "علي الهتار",
+          "title": "نقب الهجر (ميفعة القديمة)"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1072123101805919/",
+          "author": "محمد فريد بن همام",
+          "title": "نقب الهجر (ميفعة القديمة)"
+        }
+      ]
     },
     {
       "id": "qana-husn-al-ghurab",
@@ -6594,7 +7424,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DeaILiyCDf1/",
+          "author": "اسامة عمران",
+          "title": "ميناء قنا القديم وحصن الغراب – بير علي"
+        }
+      ]
     },
     {
       "id": "bir-ali-beach",
@@ -6611,7 +7448,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/23%20Bir%20Ali%20%282%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/23%20Bir%20Ali%20%283%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/23%20Bir%20Ali%20%284%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/23%20Bir%20Ali%20%285%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/23%20Bir%20Ali%20%285%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali-Shabwah.JPG?width=900"
       ],
       "imageCredits": [
         {
@@ -6648,6 +7487,20 @@
           "author": "Ljuba brank",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:23%20Bir%20Ali%20%285%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg?width=900",
+          "title": "Bir Ali Beach Shabwah Yemen.jpg",
+          "author": "Okansoyluturk",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bir_Ali_Beach_Shabwah_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali-Shabwah.JPG?width=900",
+          "title": "Bir Ali-Shabwah.JPG",
+          "author": "Email4mobile",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bir_Ali-Shabwah.JPG"
         }
       ],
       "mapUrl": "",
@@ -6710,7 +7563,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DPqcuaQiDDS/",
+          "author": "@aseelawwad_",
+          "title": "بحيرة شعران البركانية ومحمية بالحاف"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1012013005145027/",
+          "author": "بران برس",
+          "title": "بحيرة شعران البركانية ومحمية بالحاف"
+        }
+      ]
     },
     {
       "id": "mukalla-khor",
@@ -6726,7 +7592,13 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Khor%20al-Mukalla.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Mukalla%20port%20Yemen.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mukalla%20city%20in%20Yemen%20-%20Transportation.JPG?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/YEMEN%20MUKALLA.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/YEMEN%20MUKALLA.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mukala-estuary.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mukala-estuary%20at%20night.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AE%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A7.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AE%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A7%20-%20panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mukalla.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/YEMEN%20MUKALLA2.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -6756,6 +7628,48 @@
           "author": "Sallam",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:YEMEN_MUKALLA.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukala-estuary.JPG?width=900",
+          "title": "Mukala-estuary.JPG",
+          "author": "Email4mobile",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mukala-estuary.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukala-estuary%20at%20night.JPG?width=900",
+          "title": "Mukala-estuary at night.JPG",
+          "author": "Email4mobile",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mukala-estuary_at_night.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AE%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A7.jpg?width=900",
+          "title": "خور المكلا.jpg",
+          "author": "Spidy 807",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D9%88%D8%B1_%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A7.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AE%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A7%20-%20panoramio.jpg?width=900",
+          "title": "خور المكلا - panoramio.jpg",
+          "author": "rubinhood",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D9%88%D8%B1_%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A7_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukalla.jpg?width=900",
+          "title": "Mukalla.jpg",
+          "author": "Bsmsoh",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mukalla.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/YEMEN%20MUKALLA2.jpg?width=900",
+          "title": "YEMEN MUKALLA2.jpg",
+          "author": "Sallam",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:YEMEN_MUKALLA2.jpg"
         }
       ],
       "mapUrl": "",
@@ -6801,7 +7715,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/1%D8%AD%D8%B5%D9%86%20%D8%A7%D9%84%D8%BA%D9%88%D9%8A%D8%B2%D9%8A.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AD%D8%B5%D9%86%20%D8%A7%D9%84%D8%BA%D9%88%D9%8A%D8%B2%D9%8A.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Kasr%20Alghwayzi.JPG?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Gwayzi%20Fort.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Gwayzi%20Fort.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/22%20Mukkala%20%281%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mukalla-gwayzee-1960s.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -6831,6 +7747,20 @@
           "author": "Mohammed Omar Al-Aidaroos",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Gwayzi_Fort.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/22%20Mukkala%20%281%29.jpg?width=900",
+          "title": "22 Mukkala (1).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:22_Mukkala_%281%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukalla-gwayzee-1960s.jpg?width=900",
+          "title": "Mukalla-gwayzee-1960s.jpg",
+          "author": "العمري",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mukalla-gwayzee-1960s.jpg"
         }
       ],
       "mapUrl": "",
@@ -6877,7 +7807,13 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20Tarim%20Hadhramaut%201994%20-%20167531378%2063715937ff%20o.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/13%20Tarim%20%2810%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/13%20Tarim%20%283%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/13%20Tarim%20%289%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/13%20Tarim%20%289%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/13%20Tarim%20%2811%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tarim%20RAF%201929.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20Tarim%20Hadhramaut%201994%20-%20166346902%20ed1a77f685%20o.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A8%D8%A7%D8%B9%D9%84%D9%88%D9%8A.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mud%20brick%20production%20in%20Tarim%20Hadhramaut%20Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Ranad%20pre-1967.png?width=900"
       ],
       "imageCredits": [
         {
@@ -6914,6 +7850,48 @@
           "author": "Ljuba brank",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:13_Tarim_(9).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13%20Tarim%20%2811%29.jpg?width=900",
+          "title": "13 Tarim (11).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:13_Tarim_%2811%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarim%20RAF%201929.jpg?width=900",
+          "title": "Tarim RAF 1929.jpg",
+          "author": "Royal Air Force",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tarim_RAF_1929.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20Tarim%20Hadhramaut%201994%20-%20166346902%20ed1a77f685%20o.jpg?width=900",
+          "title": "Yemen Tarim Hadhramaut 1994 - 166346902 ed1a77f685 o.jpg",
+          "author": "loose_grip_99",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen_Tarim_Hadhramaut_1994_-_166346902_ed1a77f685_o.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A8%D8%A7%D8%B9%D9%84%D9%88%D9%8A.jpg?width=900",
+          "title": "مسجد باعلوي.jpg",
+          "author": "الشيخ هيثم الدخين",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A8%D8%A7%D8%B9%D9%84%D9%88%D9%8A.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mud%20brick%20production%20in%20Tarim%20Hadhramaut%20Yemen.jpg?width=900",
+          "title": "Mud brick production in Tarim Hadhramaut Yemen.jpg",
+          "author": "Ion Tichy",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mud_brick_production_in_Tarim_Hadhramaut_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Ranad%20pre-1967.png?width=900",
+          "title": "Al-Ranad pre-1967.png",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Ranad_pre-1967.png"
         }
       ],
       "mapUrl": "",
@@ -6959,7 +7937,14 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282286697344%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282286698154%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282286686758%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282286710698%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282286710698%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Kathiri%20Palace%20Seiyun.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282285894903%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282285921955%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Window%20in%20the%20Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282285903087%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Saiyun%20%282285911147%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Antonia%20Yemen%202001%20%2815619036097%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%20Seiyun%20Yemen.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -6989,6 +7974,55 @@
           "author": "Dan from Brussels, Europe",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Al_Kathiri_Palace,_Seiyun_(2286710698).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Kathiri%20Palace%20Seiyun.jpg?width=900",
+          "title": "Al Kathiri Palace Seiyun.jpg",
+          "author": "Aiman Alhaddad",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Kathiri_Palace_Seiyun.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282285894903%29.jpg?width=900",
+          "title": "Sultan Al Kathiri Palace, Seiyun (2285894903).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Al_Kathiri_Palace%2C_Seiyun_%282285894903%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282285921955%29.jpg?width=900",
+          "title": "Sultan Al Kathiri Palace, Seiyun (2285921955).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Al_Kathiri_Palace%2C_Seiyun_%282285921955%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Window%20in%20the%20Sultan%20Al%20Kathiri%20Palace%2C%20Seiyun%20%282285903087%29.jpg?width=900",
+          "title": "Window in the Sultan Al Kathiri Palace, Seiyun (2285903087).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Window_in_the_Sultan_Al_Kathiri_Palace%2C_Seiyun_%282285903087%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saiyun%20%282285911147%29.jpg?width=900",
+          "title": "Saiyun (2285911147).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Saiyun_%282285911147%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonia%20Yemen%202001%20%2815619036097%29.jpg?width=900",
+          "title": "Antonia Yemen 2001 (15619036097).jpg",
+          "author": "lelebella",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antonia_Yemen_2001_%2815619036097%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Al%20Kathiri%20Palace%20Seiyun%20Yemen.jpg?width=900",
+          "title": "Sultan Al Kathiri Palace Seiyun Yemen.jpg",
+          "author": "Jialiang Gao",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Al_Kathiri_Palace_Seiyun_Yemen.jpg"
         }
       ],
       "mapUrl": "",
@@ -7034,7 +8068,11 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282285801181%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%28%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A%D9%86%29%20%282285808819%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286584296%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286590358%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286590358%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282285798071%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282285802221%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286586444%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286587356%29.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7064,6 +8102,34 @@
           "author": "Dan from Brussels, Europe",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Hajarayn_(2286590358).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282285798071%29.jpg?width=900",
+          "title": "Al-Hajarayn (2285798071).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Hajarayn_%282285798071%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282285802221%29.jpg?width=900",
+          "title": "Al-Hajarayn (2285802221).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Hajarayn_%282285802221%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286586444%29.jpg?width=900",
+          "title": "Al-Hajarayn (2286586444).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Hajarayn_%282286586444%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hajarayn%20%282286587356%29.jpg?width=900",
+          "title": "Al-Hajarayn (2286587356).jpg",
+          "author": "Dan from Brussels",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Hajarayn_%282286587356%29.jpg"
         }
       ],
       "mapUrl": "",
@@ -7107,7 +8173,14 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/A%20view%20from%20Wadi%20Hadhramaut%2C%20southeastern%20Yemen.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20Wadi%20Hadhramaut%201994%20-%20167552273%204bcf504886%20o.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20Sayun%20Wadi%20Hadramaut%20Arabia%201993%20-%204857790277%2089b8fd442e%20o.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20Sayun%20Wadi%20Hadramaut%20Arabia%201993%20-%204857790277%2089b8fd442e%20o.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/112%20Hadramavt.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/112a%20Hadramavt.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/11%20Hadramavt%20%283%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/11%20Hadramavt%20%284%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/11%20Hadramavt%20%285%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sayun%20Wadi%20Hadramaut%20Yemen%20Arabia%201993.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AD%D8%B5%D9%86%20%D8%A8%D8%AF%D8%B1%20%D8%A8%D9%86%20%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A8%D9%86%20%D9%8A%D9%85%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D8%B1%D9%8A.png?width=900"
       ],
       "imageCredits": [
         {
@@ -7130,6 +8203,55 @@
           "author": "loose_grip_99",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen_Sayun_Wadi_Hadramaut_Arabia_1993_-_4857790277_89b8fd442e_o.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/112%20Hadramavt.jpg?width=900",
+          "title": "112 Hadramavt.jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:112_Hadramavt.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/112a%20Hadramavt.jpg?width=900",
+          "title": "112a Hadramavt.jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:112a_Hadramavt.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/11%20Hadramavt%20%283%29.jpg?width=900",
+          "title": "11 Hadramavt (3).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:11_Hadramavt_%283%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/11%20Hadramavt%20%284%29.jpg?width=900",
+          "title": "11 Hadramavt (4).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:11_Hadramavt_%284%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/11%20Hadramavt%20%285%29.jpg?width=900",
+          "title": "11 Hadramavt (5).jpg",
+          "author": "Ljuba brank",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:11_Hadramavt_%285%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayun%20Wadi%20Hadramaut%20Yemen%20Arabia%201993.jpg?width=900",
+          "title": "Sayun Wadi Hadramaut Yemen Arabia 1993.jpg",
+          "author": "loose_grip_99",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sayun_Wadi_Hadramaut_Yemen_Arabia_1993.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AD%D8%B5%D9%86%20%D8%A8%D8%AF%D8%B1%20%D8%A8%D9%86%20%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A8%D9%86%20%D9%8A%D9%85%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D8%B1%D9%8A.png?width=900",
+          "title": "حصن بدر بن صلاح بن يماني الباجري.png",
+          "author": "خالد الباجري",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B5%D9%86_%D8%A8%D8%AF%D8%B1_%D8%A8%D9%86_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A8%D9%86_%D9%8A%D9%85%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D8%B1%D9%8A.png"
         }
       ],
       "mapUrl": "",
@@ -7173,7 +8295,8 @@
       "imageSource": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D8%B4%D8%AD%D8%B1.jpg",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%85%D8%B9%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B4%D8%AD%D8%B1.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Aidarus%20Gate.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Aidarus%20Gate.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Passeggiata%20-%20panoramio.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7189,6 +8312,13 @@
           "author": "Unknown author",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Aidarus_Gate.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Passeggiata%20-%20panoramio.jpg?width=900",
+          "title": "Passeggiata - panoramio.jpg",
+          "author": "renato agostini",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Passeggiata_-_panoramio.jpg"
         }
       ],
       "mapUrl": "",
@@ -7325,7 +8455,7 @@
       "id": "hawf-protected-area",
       "type": "place",
       "category": "طبيعة",
-      "name": "محمية حوف",
+      "name": "محمية حوف الطبيعية",
       "city": "المهرة",
       "shortDescription": "غابة موسمية خضراء على جبال ساحل المهرة قرب عُمان، استثناء أخضر في جزيرة عربية جافة.",
       "description": "محمية طبيعية في مديرية حوف بأقصى شرق المهرة على حدود عُمان، لا في حضرموت. جبال ساحلية ترتفع إلى نحو 1,400 متر تتلقى أمطار الخريف الموسمية والضباب، فتكسوها غابة نفضية جافة متصلة بغابات ظفار العُمانية، وتقطعها أودية وعيون، وتطل على ساحل بحر العرب بطول نحو 60 كيلومتراً.",
@@ -7336,7 +8466,14 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%281%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%282%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%283%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%286%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%286%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%284%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%285%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%287%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%288%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AD%D9%88%D9%81%20%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AD%D9%88%D9%81.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20fort%20in%20the%20Hawf%20District%2C%20Al-Mahrah%20Governorate%2C%20Yemen.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7373,9 +8510,58 @@
           "author": "Abo Yemen",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawf_District,_Al-Mahrah_Governorate_(6).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%284%29.jpg?width=900",
+          "title": "Hawf District, Al-Mahrah Governorate (4).jpg",
+          "author": "Abo Yemen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawf_District%2C_Al-Mahrah_Governorate_%284%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%285%29.jpg?width=900",
+          "title": "Hawf District, Al-Mahrah Governorate (5).jpg",
+          "author": "Abo Yemen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawf_District%2C_Al-Mahrah_Governorate_%285%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%287%29.jpg?width=900",
+          "title": "Hawf District, Al-Mahrah Governorate (7).jpg",
+          "author": "Abo Yemen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawf_District%2C_Al-Mahrah_Governorate_%287%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawf%20District%2C%20Al-Mahrah%20Governorate%20%288%29.jpg?width=900",
+          "title": "Hawf District, Al-Mahrah Governorate (8).jpg",
+          "author": "Abo Yemen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawf_District%2C_Al-Mahrah_Governorate_%288%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AD%D9%88%D9%81%20%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%A9.jpg?width=900",
+          "title": "محمية حوف المهرة.jpg",
+          "author": "Ala Askool",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%AD%D9%88%D9%81_%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AD%D9%88%D9%81.jpg?width=900",
+          "title": "محمية حوف.jpg",
+          "author": "Ala Askool",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%AD%D9%88%D9%81.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20fort%20in%20the%20Hawf%20District%2C%20Al-Mahrah%20Governorate%2C%20Yemen.jpg?width=900",
+          "title": "Historic fort in the Hawf District, Al-Mahrah Governorate, Yemen.jpg",
+          "author": "Abo Yemen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_fort_in_the_Hawf_District%2C_Al-Mahrah_Governorate%2C_Yemen.jpg"
         }
       ],
-      "mapUrl": "",
+      "mapUrl": "https://maps.app.goo.gl/Yj6YVQEz3tKM47mNA",
       "lat": 16.5833,
       "lng": 52.8333,
       "contact": "",
@@ -7407,7 +8593,26 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/p/DcCS6bEM9vM/",
+          "author": "@kharefhawf",
+          "title": "خريف حوف — محمية حوف الطبيعية"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/p/DW9g3Pqk-LV/",
+          "author": "@sitplicklarify",
+          "title": "ساحل مديرية حوف، المهرة"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/p/DSXG9TwjDCl/",
+          "author": "@wdhmdbnysr",
+          "title": "محمية حوف"
+        }
+      ]
     },
     {
       "id": "damqut",
@@ -7421,7 +8626,8 @@
       "imageSource": "https://commons.wikimedia.org/wiki/File:%D8%AF%D9%85%D9%82%D9%88%D8%AA.jpg",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D9%85%D9%82%D9%88%D8%AA.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AF%D9%85%D9%82%D9%88%D8%AA.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AF%D9%85%D9%82%D9%88%D8%AA.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AF%D9%85%D9%82%D9%88%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D9%89.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7437,6 +8643,13 @@
           "author": "Mohammed Salem 1997",
           "license": "CC0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AF%D9%85%D9%82%D9%88%D8%AA.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AF%D9%85%D9%82%D9%88%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D9%89.jpg?width=900",
+          "title": "مدينة دمقوت من الاعلى.jpg",
+          "author": "Mohammed Salem 1997",
+          "license": "CC0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AF%D9%85%D9%82%D9%88%D8%AA_%D9%85%D9%86_%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D9%89.jpg"
         }
       ],
       "mapUrl": "",
@@ -7476,10 +8689,28 @@
       "city": "المهرة",
       "shortDescription": "عاصمة سلطنة المهرة التاريخية على الساحل، مقر سلاطين آل عفرار وحصنهم.",
       "description": "بلدة ساحلية في غرب المهرة على بحر العرب، كانت عاصمة سلطنة المهرة للبر وسقطرى ومقر سلاطين آل عفرار، وما يزال حصن عفرار قائماً فيها. وهي اليوم مركز مديرية قشن وبلدة صيد، ومركز ثقافي للغة المهرية، إحدى لغات جنوب الجزيرة العربية الحديثة.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B4%D9%86%202014-07-01%2013-46.jpg?width=900",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B4%D9%86_2014-07-01_13-46.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B4%D9%86%202014-07-01%2013-46.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20of%20Qishn%2C%20W.%20H.%20Ingrams.jpg?width=900"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B4%D9%86%202014-07-01%2013-46.jpg?width=900",
+          "title": "قشن 2014-07-01 13-46.jpg",
+          "author": "مالك النصوص",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B4%D9%86_2014-07-01_13-46.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20of%20Qishn%2C%20W.%20H.%20Ingrams.jpg?width=900",
+          "title": "Sultan of Qishn, W. H. Ingrams.jpg",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sultan_of_Qishn%2C_W._H._Ingrams.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.424,
       "lng": 51.678,
@@ -7547,7 +8778,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1878186676178036/",
+          "author": "سعوود النعماني",
+          "title": "سيحوت ونشطون"
+        }
+      ]
     },
     {
       "id": "huswain-judwh",
@@ -7597,7 +8835,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1609873100895001/",
+          "author": "أبو عقاب الحجوري",
+          "title": "حصوين وجدوه"
+        }
+      ]
     },
     {
       "id": "bir-barhut-fujayt",
@@ -7638,7 +8883,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DO1gKf3DFur/",
+          "author": "مدار المهرة",
+          "title": "خسفيت فوجيت (بئر برهوت المزعومة)"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DeP2qlIuBSn/",
+          "author": "عمار ون",
+          "title": "خسفيت فوجيت (بئر برهوت المزعومة)"
+        }
+      ]
     },
     {
       "id": "hadibu",
@@ -7653,7 +8911,13 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Mosque%2C%20Hadibo%2C%20Socotra%20Island%20%2811007460353%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20Market%2C%20Hadibo%2C%20Socotra%20Island%20%2811082628623%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Hadibu%20and%20the%20Haghier%20Mountains%20from%20Tamarida%20Bay.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Hadibu%20and%20the%20Haghier%20Mountains%20from%20Tamarida%20Bay.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hadibo%20Sunset%2C%20Socotra%20Island%20%2814913501313%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing%20boats%20%286408221503%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Streets%20of%20Hadiboh%20%286407197599%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20souq%20%286408225395%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Walking%20in%20the%20wadi%20%286408176965%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hadibu.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7676,6 +8940,48 @@
           "author": "Henry Ogg Forbes",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Hadibu_and_the_Haghier_Mountains_from_Tamarida_Bay.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hadibo%20Sunset%2C%20Socotra%20Island%20%2814913501313%29.jpg?width=900",
+          "title": "Hadibo Sunset, Socotra Island (14913501313).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hadibo_Sunset%2C_Socotra_Island_%2814913501313%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing%20boats%20%286408221503%29.jpg?width=900",
+          "title": "Fishing boats (6408221503).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boats_%286408221503%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Streets%20of%20Hadiboh%20%286407197599%29.jpg?width=900",
+          "title": "Streets of Hadiboh (6407197599).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Hadiboh_%286407197599%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20souq%20%286408225395%29.jpg?width=900",
+          "title": "Fish souq (6408225395).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fish_souq_%286408225395%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walking%20in%20the%20wadi%20%286408176965%29.jpg?width=900",
+          "title": "Walking in the wadi (6408176965).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Walking_in_the_wadi_%286408176965%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hadibu.jpg?width=900",
+          "title": "Hadibu.jpg",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hadibu.jpg"
         }
       ],
       "mapUrl": "",
@@ -7720,7 +9026,9 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon%E2%80%99s%20blood%20trees%2C%20Diksam%20plateau%2C%20Socotra%20Island.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon%E2%80%99s%20Blood%20Trees%20in%20Ferhmin%20Forest%202.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dixam%20canyon%20%286407166887%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Dracaena%20cinnabari%20%2849862143573%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dracaena%20cinnabari%20%2849862143573%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%202.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Firmihin%20forest.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7750,6 +9058,20 @@
           "author": "Rod Waddington from Kergunyah, Australia",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(49862143573).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%202.jpg?width=900",
+          "title": "Dragonblood tree in Socotra 2.jpg",
+          "author": "Alex38",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Firmihin%20forest.jpg?width=900",
+          "title": "Firmihin forest.jpg",
+          "author": "Clemens Schmillen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Firmihin_forest.jpg"
         }
       ],
       "mapUrl": "",
@@ -7793,7 +9115,13 @@
       "imageSource": "https://commons.wikimedia.org/wiki/File:Socotra_-Qlinsia01.JPG",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20-Qlinsia01.JPG?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Fishermen%20in%20Qalansiyah%20%2852710649194%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Fishermen%20in%20Qalansiyah%20%2852710649194%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansiya%20fishing%20village%20%286408180611%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansiya%20fishing%20village%20%286408198313%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansyah%20-%20vissersboten%20%283%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansyah%20-%20vissersboten%20%285%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansyah%20-%20vissers.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Beach%20at%20Qalansiya%20%28360%20View%29%20%286437154997%29.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7809,6 +9137,48 @@
           "author": "Valerian Guillot",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Fishermen_in_Qalansiyah_(52710649194).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansiya%20fishing%20village%20%286408180611%29.jpg?width=900",
+          "title": "Qalansiya fishing village (6408180611).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qalansiya_fishing_village_%286408180611%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansiya%20fishing%20village%20%286408198313%29.jpg?width=900",
+          "title": "Qalansiya fishing village (6408198313).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qalansiya_fishing_village_%286408198313%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansyah%20-%20vissersboten%20%283%29.jpg?width=900",
+          "title": "Qalansyah - vissersboten (3).jpg",
+          "author": "Hardscarf",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qalansyah_-_vissersboten_%283%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansyah%20-%20vissersboten%20%285%29.jpg?width=900",
+          "title": "Qalansyah - vissersboten (5).jpg",
+          "author": "Hardscarf",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qalansyah_-_vissersboten_%285%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qalansyah%20-%20vissers.jpg?width=900",
+          "title": "Qalansyah - vissers.jpg",
+          "author": "Hardscarf",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Qalansyah_-_vissers.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach%20at%20Qalansiya%20%28360%20View%29%20%286437154997%29.jpg?width=900",
+          "title": "Beach at Qalansiya (360 View) (6437154997).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Beach_at_Qalansiya_%28360_View%29_%286437154997%29.jpg"
         }
       ],
       "mapUrl": "",
@@ -7853,7 +9223,14 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408178947%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408184091%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20from%20the%20air%20%286408251587%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408195067%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408195067%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ditwa%20Lagoon.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ditwa%20Lagoon%20Sunset.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20Lagoon%20in%202023.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408184873%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408185561%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20-%20panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7883,6 +9260,55 @@
           "author": "Gerry & Bonni",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Detwah_lagoon_(6408195067).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ditwa%20Lagoon.jpg?width=900",
+          "title": "Ditwa Lagoon.jpg",
+          "author": "Valerian Guillot",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ditwa_Lagoon.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ditwa%20Lagoon%20Sunset.jpg?width=900",
+          "title": "Ditwa Lagoon Sunset.jpg",
+          "author": "Valerian Guillot",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ditwa_Lagoon_Sunset.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20Lagoon%20in%202023.jpg?width=900",
+          "title": "Detwah Lagoon in 2023.jpg",
+          "author": "Clemens Schmillen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Detwah_Lagoon_in_2023.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408184873%29.jpg?width=900",
+          "title": "Detwah lagoon (6408184873).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Detwah_lagoon_%286408184873%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detwah%20lagoon%20%286408185561%29.jpg?width=900",
+          "title": "Detwah lagoon (6408185561).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Detwah_lagoon_%286408185561%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20-%20panoramio.jpg?width=900",
+          "title": "Socotra - panoramio.jpg",
+          "author": "blackseav",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra.jpg?width=900",
+          "title": "Socotra.jpg",
+          "author": "Gerry & Bonni",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra.jpg"
         }
       ],
       "mapUrl": "",
@@ -7926,7 +9352,9 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Di%20Hamri%20coral%20reefs%20%286408213143%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Di%20Hamri%20lunch%20shelter%20%286408211375%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Ichthyaetus%20hemprichii%2C%20Dihamri%2C%20Socotra%2C%20Yemen%202.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ichthyaetus%20hemprichii%2C%20Dihamri%2C%20Socotra%2C%20Yemen%202.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Di%20Hamri%20coral%20beach%20%286408212177%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ichthyaetus%20hemprichii%2C%20Dihamri%2C%20Socotra%2C%20Yemen%201.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -7949,6 +9377,20 @@
           "author": "manschuwa",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Ichthyaetus_hemprichii,_Dihamri,_Socotra,_Yemen_2.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Di%20Hamri%20coral%20beach%20%286408212177%29.jpg?width=900",
+          "title": "Di Hamri coral beach (6408212177).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Di_Hamri_coral_beach_%286408212177%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ichthyaetus%20hemprichii%2C%20Dihamri%2C%20Socotra%2C%20Yemen%201.jpg?width=900",
+          "title": "Ichthyaetus hemprichii, Dihamri, Socotra, Yemen 1.jpg",
+          "author": "manschuwa",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ichthyaetus_hemprichii%2C_Dihamri%2C_Socotra%2C_Yemen_1.jpg"
         }
       ],
       "mapUrl": "",
@@ -7993,7 +9435,13 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%20Speleothem%2C%20Socotra%20Island.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%20-%20entrance.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Hoq%20Cave%20with%20Brahmi%20Greek%20Aramaic%20and%20other%20inscriptions%2C%20Socotra%20Yemen%2001.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Hoq%20Cave%20with%20Brahmi%20Greek%20Aramaic%20and%20other%20inscriptions%2C%20Socotra%20Yemen%2002.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Hoq%20Cave%20with%20Brahmi%20Greek%20Aramaic%20and%20other%20inscriptions%2C%20Socotra%20Yemen%2002.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%20-%20speleothem1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%20-%20speleothem2.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Cave%2000.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Cave%2001.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Cave%2002.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%2C%20Socotra%20Island%20%2850934614243%29.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8023,6 +9471,48 @@
           "author": "Valerian Guillot",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Hoq_Cave_with_Brahmi_Greek_Aramaic_and_other_inscriptions,_Socotra_Yemen_02.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%20-%20speleothem1.jpg?width=900",
+          "title": "Hoq Cave - speleothem1.jpg",
+          "author": "Clemens Schmillen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoq_Cave_-_speleothem1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%20-%20speleothem2.jpg?width=900",
+          "title": "Hoq Cave - speleothem2.jpg",
+          "author": "Clemens Schmillen",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoq_Cave_-_speleothem2.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Cave%2000.JPG?width=900",
+          "title": "Socotra Cave 00.JPG",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_Cave_00.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Cave%2001.JPG?width=900",
+          "title": "Socotra Cave 01.JPG",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_Cave_01.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Cave%2002.JPG?width=900",
+          "title": "Socotra Cave 02.JPG",
+          "author": "Email4mobile",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_Cave_02.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoq%20Cave%2C%20Socotra%20Island%20%2850934614243%29.jpg?width=900",
+          "title": "Hoq Cave, Socotra Island (50934614243).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoq_Cave%2C_Socotra_Island_%2850934614243%29.jpg"
         }
       ],
       "mapUrl": "",
@@ -8067,7 +9557,9 @@
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Arher%20dunes%20%286408215547%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Arher%20dunes%20%286408219309%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Arher%20creek%20%286408215993%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Arher%20creek%20%286408215993%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D9%85%D8%A7%D9%84%20%D8%B9%D8%B1%D9%87%D8%B1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Arher%20dunes%20and%20Hoq%20cave%20%286408216391%29.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8090,6 +9582,20 @@
           "author": "Gerry & Bonni",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Arher_creek_(6408215993).jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D9%85%D8%A7%D9%84%20%D8%B9%D8%B1%D9%87%D8%B1.jpg?width=900",
+          "title": "جمال عرهر.jpg",
+          "author": "Ala Askool",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%B1%D9%87%D8%B1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arher%20dunes%20and%20Hoq%20cave%20%286408216391%29.jpg?width=900",
+          "title": "Arher dunes and Hoq cave (6408216391).jpg",
+          "author": "Gerry & Bonni",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Arher_dunes_and_Hoq_cave_%286408216391%29.jpg"
         }
       ],
       "mapUrl": "",
@@ -8182,7 +9688,12 @@
       "imageSource": "https://commons.wikimedia.org/wiki/File:Mashanig.jpg",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Mashanig.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Mt.%20Skand.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Mt.%20Skand.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20hour%20in%20Socotra%2C%20Yemen.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Island%20%2811007223546%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20ali%202003029%20lrg.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gebel%20Deyat%20%28seen%20from%20Adho%20Dimellus%20pass%29.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8198,6 +9709,41 @@
           "author": "Valerian Guillot from Cambridge, United Kingdom",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_Mt._Skand.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20hour%20in%20Socotra%2C%20Yemen.jpg?width=900",
+          "title": "Golden hour in Socotra, Yemen.jpg",
+          "author": "Valerian Guillot",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Golden_hour_in_Socotra%2C_Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20Island%20%2811007223546%29.jpg?width=900",
+          "title": "Socotra Island (11007223546).jpg",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_Island_%2811007223546%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20ali%202003029%20lrg.jpg?width=900",
+          "title": "Socotra ali 2003029 lrg.jpg",
+          "author": "",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Socotra_ali_2003029_lrg.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
+          "title": "Dragonblood tree in Socotra 1.jpg",
+          "author": "Alex38",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_1.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gebel%20Deyat%20%28seen%20from%20Adho%20Dimellus%20pass%29.jpg?width=900",
+          "title": "Gebel Deyat (seen from Adho Dimellus pass).jpg",
+          "author": "Henry Ogg Forbes",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Gebel_Deyat_%28seen_from_Adho_Dimellus_pass%29.jpg"
         }
       ],
       "mapUrl": "",
@@ -8239,7 +9785,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/010%20Bazaar%20at%20Dhamar.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/010%20Bazaar%20at%20Dhamar.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/010%20Bazaar%20at%20Dhamar.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/307%20Mosque%20and%20minaret%20at%20Dhamar.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/309%20My%20quarters%20at%20Dhamar.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8248,6 +9796,20 @@
           "author": "Walter Burton Harris / British Library",
           "license": "Public domain",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:010_Bazaar_at_Dhamar.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/307%20Mosque%20and%20minaret%20at%20Dhamar.jpg?width=900",
+          "title": "307 Mosque and minaret at Dhamar.jpg",
+          "author": "Walter Burton Harris",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:307_Mosque_and_minaret_at_Dhamar.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/309%20My%20quarters%20at%20Dhamar.jpg?width=900",
+          "title": "309 My quarters at Dhamar.jpg",
+          "author": "Walter Burton Harris",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:309_My_quarters_at_Dhamar.jpg"
         }
       ],
       "mapUrl": "",
@@ -8292,7 +9854,8 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Baynun.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Baynun.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Baynun.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Baynun%2C%20Dhamar%2002.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8301,6 +9864,13 @@
           "author": "Franco Pecchio",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Baynun.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baynun%2C%20Dhamar%2002.jpg?width=900",
+          "title": "Baynun, Dhamar 02.jpg",
+          "author": "Hasso Hohmann",
+          "license": "CC BY 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Baynun%2C_Dhamar_02.jpg"
         }
       ],
       "mapUrl": "",
@@ -8350,7 +9920,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20-%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20-%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20-%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7%20-%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%86%D8%A8%20%D9%85%D9%86%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8359,6 +9931,20 @@
           "author": "يحيى علي عباد الجرف",
           "license": "CC BY-SA",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_-_%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7%20-%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900",
+          "title": "بانوراما - قرية أضرعة.jpg",
+          "author": "أبودنيا الجرف",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7_-_%D9%82%D8%B1%D9%8A%D8%A9_%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%86%D8%A8%20%D9%85%D9%86%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg?width=900",
+          "title": "جانب من قرية أضرعة.jpg",
+          "author": "يحيى علي عباد الجرف",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%86%D8%A8_%D9%85%D9%86_%D9%82%D8%B1%D9%8A%D8%A9_%D8%A3%D8%B6%D8%B1%D8%B9%D8%A9.jpg"
         }
       ],
       "mapUrl": "",
@@ -8399,7 +9985,9 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20%28Ali%27s%20Bath%29%20-%20%D8%AD%D9%85%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%20-%20panoramio.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20%28Ali%27s%20Bath%29%20-%20%D8%AD%D9%85%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%20-%20panoramio.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20%28Ali%27s%20Bath%29%20-%20%D8%AD%D9%85%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%20-%20panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20-%20%D8%AD%D9%85%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%20-%20panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20road%20-%20panoramio.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -8408,6 +9996,20 @@
           "author": "Tariq Ahmed",
           "license": "CC BY-SA",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Hammam_Ali_%28Ali%27s_Bath%29_-_%D8%AD%D9%85%D8%A7%D9%85_%D8%B9%D9%84%D9%8A_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20-%20%D8%AD%D9%85%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%20-%20panoramio.jpg?width=900",
+          "title": "Hammam Ali - حمام علي - panoramio.jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hammam_Ali_-_%D8%AD%D9%85%D8%A7%D9%85_%D8%B9%D9%84%D9%8A_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammam%20Ali%20road%20-%20panoramio.jpg?width=900",
+          "title": "Hammam Ali road - panoramio.jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hammam_Ali_road_-_panoramio.jpg"
         }
       ],
       "mapUrl": "",
@@ -8470,7 +10072,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02pV3mWY7e7NW39PnRqiZunPruTNH7TxwF2V39RsxZum2SBZhkFUw6jzs7BXQywySjl&id=61567175646438",
+          "author": "",
+          "title": "محمية عتمة الطبيعية"
+        }
+      ]
     },
     {
       "id": "damt-hot-springs",
@@ -8516,6 +10125,12 @@
         {
           "title": "منشور مصور عن حرضة دمت",
           "url": "https://www.facebook.com/groups/2320553221513826/permalink/4447384735497320/"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1041557255426147/",
+          "author": "",
+          "title": "حرضة دمت وحماماتها المعدنية"
         }
       ],
       "videos": []
@@ -8561,7 +10176,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1579806350443408/",
+          "author": "",
+          "title": "مدينة جبن والمدرسة المنصورية"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/Aljalham.hayth/videos/1395806881479853/",
+          "author": "",
+          "title": "مدينة جبن والمدرسة المنصورية"
+        }
+      ]
     },
     {
       "id": "qataba-jayshan",
@@ -8639,7 +10267,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/869358952090501/",
+          "author": "",
+          "title": "جبل جحاف"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/2185839572223218/",
+          "author": "",
+          "title": "جبل جحاف"
+        }
+      ]
     },
     {
       "id": "manakhah-haraz",
@@ -8653,7 +10294,11 @@
       "imageSource": "Wikimedia Commons",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Haraz%20Mountains%2C%20Yemen%20%2816301453500%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Haraz%20Mountains%2C%20Yemen%20%2816301453500%29.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/0/01/En_route_Kahil_to_Manakhah%2C_Yemen_%284324801391%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f9/Manajah_1987.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c4/Haraz_Mountains%2C_Yemen_%2814616928081%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sunset%2C_Haraz_Mountains%2C_Yemen.jpg"
       ],
       "imageCredits": [
         {
@@ -8669,6 +10314,34 @@
           "author": "Rod Waddington",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Haraz_Mountains%2C_Yemen_%2816301453500%29.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/En_route_Kahil_to_Manakhah%2C_Yemen_%284324801391%29.jpg",
+          "title": "En route Kahil to Manakhah",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520744"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Manajah_1987.jpg",
+          "title": "Manajah 1987",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=119940609"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Haraz_Mountains%2C_Yemen_%2814616928081%29.jpg",
+          "title": "Haraz Mountains",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=36667469"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sunset%2C_Haraz_Mountains%2C_Yemen.jpg",
+          "title": "Sunset Haraz Mountains",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193530970"
         }
       ],
       "mapUrl": "",
@@ -8706,10 +10379,20 @@
       "city": "محافظة صنعاء",
       "shortDescription": "قرية على منصة حجر رملي أحمر في حراز تشرف على نحو عشرين قرية ومدرجات، فيها ضريح حاتم محيي الدين.",
       "description": "تقع الحطيب في مديرية مناخة بمحافظة صنعاء، نحو 90 كم غرب مدينة صنعاء، مبنية على منصة حجر رملي أحمر وتشرف على نحو عشرين قرية ومدرجات حراز، وسكانها 65 نسمة فقط في تعداد 2004.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Al_Hutayb_in_the_Haraz_region_of_Yemen%2C_the_home_and_final_resting_place_of_the_3rd_Dai_Syedna_Hatim_Mohiyuddin.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=151098899",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b2/Al_Hutayb_in_the_Haraz_region_of_Yemen%2C_the_home_and_final_resting_place_of_the_3rd_Dai_Syedna_Hatim_Mohiyuddin.jpg"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Al_Hutayb_in_the_Haraz_region_of_Yemen%2C_the_home_and_final_resting_place_of_the_3rd_Dai_Syedna_Hatim_Mohiyuddin.jpg",
+          "title": "Al Hutayb Haraz",
+          "author": "Thilsebatti",
+          "license": "CC0 1.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=151098899"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.08,
       "lng": 43.71,
@@ -8754,10 +10437,52 @@
       "city": "محافظة صنعاء",
       "shortDescription": "قرية حصينة غرب مناخة بيوتها الحجرية الشاهقة تنبت من الصخر، حصنها أسسه الصليحيون في القرن الثاني عشر.",
       "description": "الهجرة أو الحجرة قرية محصنة في مديرية مناخة بجبال حراز، غرب مناخة على طريق صنعاء الحديدة التاريخي، كانت بلدة سوق وقاعدة للمتنزهين في حراز.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284324651179%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=24520771",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284324651179%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hajarah%2C_Haraz_Mountains%2C_Yemen.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284325367234%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/21/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284324475239%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284325360732%29.jpg"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284324651179%29.jpg",
+          "title": "Hajarah Haraz 4324651179",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520771"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hajarah%2C_Haraz_Mountains%2C_Yemen.jpg",
+          "title": "Hajarah Haraz",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=26083893"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284325367234%29.jpg",
+          "title": "Hajarah 4325367234",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520781"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284324475239%29.jpg",
+          "title": "Hajarah 4324475239",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520809"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hajarah%2C_Haraz_Mountains%2C_Yemen_%284325360732%29.jpg",
+          "title": "Hajarah 4325360732",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520772"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.0675,
       "lng": 43.71722,
@@ -8783,7 +10508,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/ya.alhamady/posts/pfbid0m45xMTyKgK7j9Sw4MQKSwY91poGMVq3SnssfHVq2coWXf7c6FHTHK9ZXeXjqP3VPl",
+          "author": "",
+          "title": "قرية الهجرة المحصنة"
+        }
+      ]
     },
     {
       "id": "jabal-nabi-shuayb",
@@ -8822,7 +10554,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DLIgmBhIqiV/",
+          "author": "",
+          "title": "جبل النبي شعيب"
+        }
+      ]
     },
     {
       "id": "bani-matar-waterfall",
@@ -8832,10 +10571,76 @@
       "city": "محافظة صنعاء",
       "shortDescription": "شلال ومسطح مائي غرب العاصمة بنحو 70 كم، متنفس تخييم وقوارب صغيرة تزدحم به الأعياد.",
       "description": "يقع شلال بني مطر في مديرية بني مطر بمحافظة صنعاء، نحو 70 كم غرب العاصمة، مياهه من جبال الحيمة تمر عبر وديان بني مطر وتلتقي وادي سهام نحو تهامة بحسب تقرير صحفي عام 2021.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bani_Matar_Waterfall_2013_01.JPG",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=38245315",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bani_Matar_Waterfall_2013_01.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/0/06/Bani_Matar_Waterfall_2013_02.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/4/45/Bani_Matar_Waterfall_2013_03.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/4/49/Bani_Matar_Waterfall_01.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/0/04/Bani_Matar_Waterfall_03.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/1/10/Bani_Matar_Waterfall_06.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bani_Matar_Waterfall_07.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bani_Matar_Waterfall_08.JPG"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bani_Matar_Waterfall_2013_01.JPG",
+          "title": "Bani Matar Waterfall 2013 01",
+          "author": "Mr. Ibrahem",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38245315"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Bani_Matar_Waterfall_2013_02.JPG",
+          "title": "Bani Matar Waterfall 2013 02",
+          "author": "Mr. Ibrahem",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38245316"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bani_Matar_Waterfall_2013_03.JPG",
+          "title": "Bani Matar Waterfall 2013 03",
+          "author": "Mr. Ibrahem",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38245317"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bani_Matar_Waterfall_01.JPG",
+          "title": "Bani Matar Waterfall 01",
+          "author": "Ibrahem Qasim",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38242794"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bani_Matar_Waterfall_03.JPG",
+          "title": "Bani Matar Waterfall 03",
+          "author": "Ibrahem Qasim",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38242798"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bani_Matar_Waterfall_06.JPG",
+          "title": "Bani Matar Waterfall 06",
+          "author": "Ibrahem Qasim",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38242803"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bani_Matar_Waterfall_07.JPG",
+          "title": "Bani Matar Waterfall 07",
+          "author": "Ibrahem Qasim",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38242804"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bani_Matar_Waterfall_08.JPG",
+          "title": "Bani Matar Waterfall 08",
+          "author": "Ibrahem Qasim",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38242805"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.18,
       "lng": 43.95,
@@ -8861,7 +10666,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/988513733883196/",
+          "author": "",
+          "title": "شلال بني مطر"
+        }
+      ]
     },
     {
       "id": "shahak-dam",
@@ -8871,10 +10683,28 @@
       "city": "محافظة صنعاء",
       "shortDescription": "سد أثري حميري شرق صنعاء بنحو 25 كم في سنحان وبني بهلول، متنفس ومزار لسكان العاصمة.",
       "description": "يقع سد شاحك في مديرية سنحان وبني بهلول بمحافظة صنعاء على بعد نحو 25 كم شرق العاصمة، يحيط به جبل اللوز إلا من جهة جبل تنعم، وكان يسقي أراضي تنعم ووادي الأجبار ويفيد الآبار الجوفية حول صنعاء.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%D8%B3%D8%AF_%D8%B4%D8%A7%D8%AD%D9%83.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=129634744",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1b/%D8%B3%D8%AF_%D8%B4%D8%A7%D8%AD%D9%83.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D9%A2%D9%A0%D9%A2%D9%A6%D9%A0%D9%A4%D9%A0%D9%A2_%D8%B3%D8%AF_%D8%B4%D8%A7%D8%AD%D9%83.jpg"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%D8%B3%D8%AF_%D8%B4%D8%A7%D8%AD%D9%83.jpg",
+          "title": "سد شاحك",
+          "author": "Editor-Arabi",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=129634744"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D9%A2%D9%A0%D9%A2%D9%A6%D9%A0%D9%A4%D9%A0%D9%A2_%D8%B3%D8%AF_%D8%B4%D8%A7%D8%AD%D9%83.jpg",
+          "title": "سد شاحك 2026",
+          "author": "Bassam Hezam",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193982281"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.28,
       "lng": 44.42,
@@ -8945,7 +10775,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DP6rlhqiNGm/",
+          "author": "",
+          "title": "مدينة عمران القديمة"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DL-3FqKot31/",
+          "author": "",
+          "title": "مدينة عمران القديمة"
+        }
+      ]
     },
     {
       "id": "shaharah-city",
@@ -8958,7 +10801,8 @@
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2001.jpg?width=900",
       "imageSource": "Wikimedia Commons",
       "images": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2001.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2001.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/f/fa/Shehara_02.jpg"
       ],
       "imageCredits": [
         {
@@ -8967,6 +10811,13 @@
           "author": "Bernard Gagnon",
           "license": "CC BY-SA 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Shehara_01.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Shehara_02.jpg",
+          "title": "Shehara 02",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=4461318"
         }
       ],
       "mapUrl": "",
@@ -9040,6 +10891,12 @@
         {
           "title": "منشور مصور عن حبابة",
           "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0hrkUCgjWSRUhq5r8HGZhZTMdGxjHdosCcc4vtA78DXye4FeidjUYsep2YNNL3beil&id=100081643272702"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DfpeGYRsOVs/",
+          "author": "",
+          "title": "مدينة حبابة"
         }
       ],
       "videos": []
@@ -9085,7 +10942,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DcTx0TYs2by/",
+          "author": "",
+          "title": "مدينة خمر"
+        }
+      ]
     },
     {
       "id": "old-al-mahwit",
@@ -9099,7 +10963,13 @@
       "imageSource": "Wikimedia Commons",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Evening%20in%20Al%20Mahweet%2C%20Yemen%20%2816203590356%29.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Mahweet%2C%20Yemen%20%2816153051170%29.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mahweet%2C%20Yemen%20%2816153051170%29.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d4/Al_Mahwit%2C_Haraz_Mountains%2C_Yemen_%284324669551%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8e/Al_Mahwit%2C_Haraz_Mountains%2C_Yemen_%284325414996%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/99/Al_Mahwit%2C_Haraz_Mountains%2C_Yemen_%284325397276%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2e/Al_Mahwit_200612_Yemen-98_%28353669617%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a5/House_in_Mahweet%2C_Yemen_%2816203250616%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/0/0b/Mahweet%2C_Yemen_%2814616572461%29.jpg"
       ],
       "imageCredits": [
         {
@@ -9115,6 +10985,48 @@
           "author": "Rod Waddington",
           "license": "CC BY-SA 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Mahweet%2C_Yemen_%2816153051170%29.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Al_Mahwit%2C_Haraz_Mountains%2C_Yemen_%284324669551%29.jpg",
+          "title": "Al Mahwit 4324669551",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520774"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Al_Mahwit%2C_Haraz_Mountains%2C_Yemen_%284325414996%29.jpg",
+          "title": "Al Mahwit 4325414996",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520760"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Al_Mahwit%2C_Haraz_Mountains%2C_Yemen_%284325397276%29.jpg",
+          "title": "Al Mahwit 4325397276",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=24520766"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Al_Mahwit_200612_Yemen-98_%28353669617%29.jpg",
+          "title": "Al Mahwit 200612",
+          "author": "Franco Pecchio",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38592999"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/House_in_Mahweet%2C_Yemen_%2816203250616%29.jpg",
+          "title": "House in Mahweet",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38615883"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Mahweet%2C_Yemen_%2814616572461%29.jpg",
+          "title": "Mahweet Yemen",
+          "author": "Rod Waddington",
+          "license": "CC BY-SA 2.0",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=38615861"
         }
       ],
       "mapUrl": "",
@@ -9142,7 +11054,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1037766325917194/",
+          "author": "",
+          "title": "مدينة المحويت القديمة"
+        }
+      ]
     },
     {
       "id": "al-tawilah",
@@ -9185,7 +11104,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DZu0xkaMTnp/",
+          "author": "",
+          "title": "مدينة الطويلة"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/2106900103298405/",
+          "author": "",
+          "title": "مدينة الطويلة"
+        }
+      ]
     },
     {
       "id": "jabal-hafash",
@@ -9224,7 +11156,14 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1147150620595244/",
+          "author": "",
+          "title": "جبل حفاش"
+        }
+      ]
     },
     {
       "id": "sardud-springs",
@@ -9267,7 +11206,20 @@
         }
       ],
       "videos": [],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1394496249314099/",
+          "author": "",
+          "title": "عيون ووادي سردد"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1600011725021172/",
+          "author": "",
+          "title": "عيون ووادي سردد"
+        }
+      ]
     },
     {
       "id": "al-qahira-castle-hajjah",
@@ -9327,7 +11279,20 @@
           "url": "https://yementimes.com/al-qahira-castle-in-archives1998-02-last-page/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/hmyr.yhy.mhmd.alwaly/posts/pfbid02UaV3ikjVTouP76TEiQvpiQPJG2cZpH6BViUtBMFUDvfs4EgZso1ZBsy8zp4o3jedl",
+          "author": "",
+          "title": "قلعة القاهرة في حجة"
+        },
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/p/DSnQL7cACiX/",
+          "author": "",
+          "title": "قلعة القاهرة في حجة"
+        }
+      ],
       "videos": []
     },
     {
@@ -9342,7 +11307,11 @@
       "imageSource": "https://commons.wikimedia.org/wiki/File:Hajjah_01.jpg",
       "images": [
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah_01.jpg?width=900",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C_Yemen_-_panoramio.jpg?width=900"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C_Yemen_-_panoramio.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C%20Yemen%20-%20panoramio%20%281%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C%20Yemen%20-%20panoramio%20%282%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C%20Yemen%20-%20panoramio%20%283%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%20Yemen.jpg?width=900"
       ],
       "imageCredits": [
         {
@@ -9358,6 +11327,34 @@
           "author": "الدياني",
           "license": "CC BY 3.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Hajjah%2C_Yemen_-_panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C%20Yemen%20-%20panoramio%20%281%29.jpg?width=900",
+          "title": "Hajjah, Yemen - panoramio (1).jpg",
+          "author": "الدياني",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hajjah%2C_Yemen_-_panoramio_%281%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C%20Yemen%20-%20panoramio%20%282%29.jpg?width=900",
+          "title": "Hajjah, Yemen - panoramio (2).jpg",
+          "author": "الدياني",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hajjah%2C_Yemen_-_panoramio_%282%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%2C%20Yemen%20-%20panoramio%20%283%29.jpg?width=900",
+          "title": "Hajjah, Yemen - panoramio (3).jpg",
+          "author": "الدياني",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hajjah%2C_Yemen_-_panoramio_%283%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah%20Yemen.jpg?width=900",
+          "title": "Hajjah Yemen.jpg",
+          "author": "SharabSalam",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hajjah_Yemen.jpg"
         }
       ],
       "mapUrl": "",
@@ -9431,7 +11428,20 @@
           "url": "https://www.yemen-nic.info/gover/hajaa/tursm/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1246992700937940/",
+          "author": "",
+          "title": "كحلان عفار وحصنها"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/4478515335774329/",
+          "author": "",
+          "title": "كحلان عفار وحصنها"
+        }
+      ],
       "videos": []
     },
     {
@@ -9474,7 +11484,14 @@
           "url": "https://reefyemen.net/%d8%ad%d8%ac%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d8%a7%d9%87%d9%82%d8%a9-%d8%a5%d9%84%d9%89-%d8%ac%d8%b2%d8%b1-%d9%85%d9%8a%d8%af%d9%8a-%d9%81%d9%8a-%d8%a7"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/yhyyaladby/posts/pfbid0iSHfAseVoKpQJumJSK2yqy58oiW2seWbEAouDJqpFcZWwVwtDawVsykHPRqqsyqUl",
+          "author": "",
+          "title": "المحابشة وجبال الشرفين"
+        }
+      ],
       "videos": []
     },
     {
@@ -9517,7 +11534,20 @@
           "url": "https://alayyam.info/news/AREX8Q3Y-RNEL7K-60B7"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DEeefehNftA/",
+          "author": "",
+          "title": "ميدي وساحلها وميناؤها"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/Almunasah/posts/pfbid0kFmqeDEQaFQo2wDJF6A1NUK87K6FT6wdPG1aLXY2xHGJNFjGMabZLSCarq6HoxnRl",
+          "author": "",
+          "title": "ميدي وساحلها وميناؤها"
+        }
+      ],
       "videos": []
     },
     {
@@ -9556,7 +11586,14 @@
           "url": "https://www.yemen-nic.info/gover/hajaa/tursm/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/bkwry.jbly/posts/pfbid0zy2p4RLU5sAN42GnTadT7sun91CCuaNYAdR3vxuy3Jy1Nam2Zwt9szsvQ618dfn4l",
+          "author": "",
+          "title": "جزر ميدي: ذو حراب وبكلان والدويمة"
+        }
+      ],
       "videos": []
     },
     {
@@ -9595,7 +11632,14 @@
           "url": "https://yemen-nic.info/tourism_site/locations/govers/hajaa/brife/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1733471287366414/",
+          "author": "",
+          "title": "حرض وواديها"
+        }
+      ],
       "videos": []
     },
     {
@@ -9634,7 +11678,14 @@
           "url": "https://www.yemen-nic.info/gover/hajaa/tursm/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1762161841630969/",
+          "author": "",
+          "title": "وادي مور"
+        }
+      ],
       "videos": []
     },
     {
@@ -9673,7 +11724,20 @@
           "url": "https://yemenembassy.pk/ar/hajjah-ar/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/2201810150378425/",
+          "author": "",
+          "title": "وادي شرس وشلالات عين علي"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1117996294395252/",
+          "author": "",
+          "title": "وادي شرس وشلالات عين علي"
+        }
+      ],
       "videos": []
     },
     {
@@ -9742,7 +11806,14 @@
           "url": "http://www.yemen-nic.info/contents/Brief/detail.php?ID=7634"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/abw.malk.alhrazy.2025/posts/pfbid02xMfctmescV8wR5KLeRdFonPpuVVXh74eUQG71PzEczZi7bLKqoSgXCz2XA99meNfl",
+          "author": "",
+          "title": "مدينة صعدة التاريخية وسورها"
+        }
+      ],
       "videos": []
     },
     {
@@ -9795,7 +11866,20 @@
           "url": "https://www.yemen-nic.info/gover/saedaa/tursm/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "إنستغرام",
+          "url": "https://www.instagram.com/reel/DgprgeQMnij/",
+          "author": "",
+          "title": "جامع الإمام الهادي في صعدة"
+        },
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/reel/1199166595879601/",
+          "author": "",
+          "title": "جامع الإمام الهادي في صعدة"
+        }
+      ],
       "videos": []
     },
     {
@@ -9834,7 +11918,14 @@
           "url": "https://www.yemen-nic.info/gover/saedaa/tursm/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/HusseinAlQumadi/posts/pfbid031zysfAqAaNzacjhapAAmb49b59o7sFJNYFjGzrdXz5WK1VGYWuq4fwg6uX4oZxE267BeawQgmmihG5b1Cl",
+          "author": "",
+          "title": "قلعة السنارة"
+        }
+      ],
       "videos": []
     },
     {
@@ -9965,7 +12056,14 @@
           "url": "https://www.khuyut.net/article/razih-saada"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "فيسبوك",
+          "url": "https://www.facebook.com/61578378656895/videos/2003161023778503/",
+          "author": "",
+          "title": "جبال رازح ووادي دهوان"
+        }
+      ],
       "videos": []
     },
     {

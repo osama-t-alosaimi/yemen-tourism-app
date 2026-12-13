@@ -1,7 +1,7 @@
 /* Yemen Tourism App — visitor features: Arabic text-to-speech,
    legitimate video embeds/links, and smart Wikipedia search for a
    landmark that is not in the app yet. No audio/video files are
-   downloaded or copied; speech uses the device voice and videos stay
+   downloaded or copied; speech uses the device voice or an online Arabic stream and videos stay
    on their original platforms. */
 (function () {
   "use strict";
@@ -13,17 +13,51 @@
   }
 
   /* ---------- Arabic text-to-speech ---------- */
+  /* Two engines: (1) the device Arabic voice when installed;
+     (2) an online Arabic voice streamed sentence by sentence, so
+     reading works on phones with no Arabic voice installed (the
+     common Samsung case). The online endpoint is Google Translate's
+     public TTS stream; it is not an officially documented API, may
+     change or stop, and should be replaced with an official TTS API
+     (e.g. Google Cloud TTS / Azure Speech) before commercial launch.
+     Text is sent only when the visitor presses play. */
   let speaking = false;
   let paused = false;
+  let audioQueue = [];
+  let audioEl = null;
+  let audioMode = false;
 
   function arabicVoice() {
     if (!("speechSynthesis" in window)) return null;
     const voices = window.speechSynthesis.getVoices() || [];
-    return voices.find((v) => /^ar([-_]|$)/i.test(v.lang || "")) || null;
+    return voices.find((v) => /^ar([-_]|$)/i.test((v.lang || "").replace("_", "-"))) ||
+      voices.find((v) => /arabic|العربية/i.test(v.name || "")) || null;
+  }
+
+  /* Voices load asynchronously on Android; wait for voiceschanged
+     (with a timeout) before deciding there is no Arabic voice. */
+  function waitForArabicVoice(timeoutMs) {
+    return new Promise((resolve) => {
+      const found = arabicVoice();
+      if (found || !("speechSynthesis" in window)) { resolve(found); return; }
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        window.speechSynthesis.onvoiceschanged = null;
+        resolve(arabicVoice());
+      };
+      window.speechSynthesis.onvoiceschanged = () => { if (arabicVoice()) finish(); };
+      window.speechSynthesis.getVoices();
+      setTimeout(finish, timeoutMs || 1800);
+    });
   }
 
   function stopSpeech() {
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    if (audioEl) { audioEl.pause(); audioEl.removeAttribute("src"); audioEl.load(); }
+    audioQueue = [];
+    audioMode = false;
     speaking = false;
     paused = false;
     updateSpeechButton();
@@ -51,13 +85,27 @@
   }
 
   /* Split into sentence-sized chunks: long single utterances stall on
-     some Android voices. */
+     some Android voices, and the online stream caps request length. */
   function chunkText(text, max) {
+    const limit = max || 180;
     const sentences = String(text).split(/(?<=[.!؟\n])\s+/).filter(Boolean);
     const chunks = [];
     let current = "";
+    const pushLong = (s) => {
+      let rest = s;
+      while (rest.length > limit) {
+        let cut = rest.lastIndexOf(" ", limit);
+        if (cut < 40) cut = limit;
+        chunks.push(rest.slice(0, cut).trim());
+        rest = rest.slice(cut).trim();
+      }
+      if (rest) chunks.push(rest);
+    };
     sentences.forEach((s) => {
-      if ((current + " " + s).length > (max || 220) && current) {
+      if (s.length > limit) {
+        if (current) { chunks.push(current.trim()); current = ""; }
+        pushLong(s);
+      } else if ((current + " " + s).length > limit && current) {
         chunks.push(current.trim());
         current = s;
       } else {
@@ -65,56 +113,77 @@
       }
     });
     if (current.trim()) chunks.push(current.trim());
-    return chunks;
+    return chunks.filter(Boolean);
   }
 
-  function toggleSpeech(place) {
-    const note = document.getElementById("speechNote");
-    if (!("speechSynthesis" in window)) {
-      if (note) note.textContent = "جهازك لا يدعم القراءة الصوتية في المتصفح.";
+  function onlineTtsUrl(chunk) {
+    return "https://translate.google.com/translate_tts?ie=UTF-8&tl=ar&client=tw-ob&q=" +
+      encodeURIComponent(chunk);
+  }
+
+  function playNextChunk(note) {
+    if (!audioMode) return;
+    const chunk = audioQueue.shift();
+    if (!chunk) {
+      speaking = false; paused = false; audioMode = false;
+      updateSpeechButton();
       return;
     }
+    if (!audioEl) audioEl = new Audio();
+    audioEl.src = onlineTtsUrl(chunk);
+    audioEl.onended = () => playNextChunk(note);
+    audioEl.onerror = () => {
+      speaking = false; paused = false; audioMode = false; audioQueue = [];
+      updateSpeechButton();
+      if (note) note.textContent = "تعذرت القراءة عبر الإنترنت الآن. " +
+        "لتثبيت صوت عربي على سامسونج: الإعدادات ← إمكانية الوصول ← تحويل النص إلى كلام ← تثبيت بيانات الصوت ← العربية.";
+    };
+    audioEl.play().catch(() => { if (audioEl.onerror) audioEl.onerror(); });
+  }
+
+  async function toggleSpeech(place) {
+    const note = document.getElementById("speechNote");
     if (speaking && !paused) {
-      window.speechSynthesis.pause();
+      if (audioMode && audioEl) audioEl.pause();
+      else if ("speechSynthesis" in window) window.speechSynthesis.pause();
       paused = true;
       updateSpeechButton();
       return;
     }
     if (speaking && paused) {
-      window.speechSynthesis.resume();
+      if (audioMode && audioEl) audioEl.play().catch(() => {});
+      else if ("speechSynthesis" in window) window.speechSynthesis.resume();
       paused = false;
       updateSpeechButton();
       return;
     }
-    const voice = arabicVoice();
-    if (!voice) {
-      if (note) {
-        note.textContent = "لا يوجد صوت عربي مثبت على هذا الجهاز، فتعذرت القراءة. " +
-          "يمكنك تثبيت صوت عربي من إعدادات تحويل النص إلى كلام في الجهاز ثم المحاولة مجدداً.";
-      }
-      /* Voices often load asynchronously; retry once they arrive. */
-      window.speechSynthesis.onvoiceschanged = () => {
-        window.speechSynthesis.onvoiceschanged = null;
-        if (arabicVoice() && note) note.textContent = "صار الصوت العربي جاهزاً، اضغط «استمع للوصف».";
-      };
-      return;
-    }
-    if (note) note.textContent = "";
-    window.speechSynthesis.cancel();
+    if (note) note.textContent = "جارٍ تجهيز الصوت…";
+    const voice = await waitForArabicVoice(1800);
     const chunks = chunkText(speechText(place));
     speaking = true;
     paused = false;
-    chunks.forEach((chunk, i) => {
-      const utter = new SpeechSynthesisUtterance(chunk);
-      utter.voice = voice;
-      utter.lang = voice.lang || "ar";
-      utter.rate = 0.95;
-      if (i === chunks.length - 1) {
-        utter.onend = () => { speaking = false; paused = false; updateSpeechButton(); };
-      }
-      utter.onerror = () => { speaking = false; paused = false; updateSpeechButton(); };
-      window.speechSynthesis.speak(utter);
-    });
+    if (voice) {
+      audioMode = false;
+      if (note) note.textContent = "";
+      window.speechSynthesis.cancel();
+      chunks.forEach((chunk, i) => {
+        const utter = new SpeechSynthesisUtterance(chunk);
+        utter.voice = voice;
+        utter.lang = voice.lang || "ar";
+        utter.rate = 0.95;
+        if (i === chunks.length - 1) {
+          utter.onend = () => { speaking = false; paused = false; updateSpeechButton(); };
+        }
+        utter.onerror = () => { speaking = false; paused = false; updateSpeechButton(); };
+        window.speechSynthesis.speak(utter);
+      });
+    } else {
+      /* No Arabic voice on the device: stream the online Arabic voice. */
+      audioMode = true;
+      audioQueue = chunks.slice();
+      if (note) note.textContent = "يُقرأ الوصف بصوت عربي عبر الإنترنت.";
+      playNextChunk(note);
+    }
     updateSpeechButton();
   }
 
