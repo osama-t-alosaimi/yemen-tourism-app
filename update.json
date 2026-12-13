@@ -1,10 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "files": [
     {
       "path": "index.html",
-      "sha256": "4b28281d6dcf1cc20e61a937d90fe37302ef168ea0733a905a15e8607e950b49",
-      "bytes": 12449
+      "sha256": "9a39601a79f13a7e851392291ad3f0b28397e31a2c20977fa346f5d067037b84",
+      "bytes": 12433
     },
     {
       "path": "privacy.html",
@@ -13,12 +13,12 @@
     },
     {
       "path": "manifest.webmanifest",
-      "sha256": "879aa38cdaac7f22716e7773fb049dbef94392c549fab5b32d3b0c4c43dde413",
-      "bytes": 736
+      "sha256": "6c17105fe6421ae1251cf1aea37c88b9a30c3d8b4c664340d3d65b264c5f90d2",
+      "bytes": 880
     },
     {
       "path": "sw.js",
-      "sha256": "4e6097a75f06d5ff0456a1476b146ae69cf8b0b8d3430da9e83e9f9d1d6b76c8",
+      "sha256": "c369442c4280c735d613fe077e1cbe20b862f63b4493e2a45d8fcafaa21f3082",
       "bytes": 5226
     },
     {
@@ -92,24 +92,9 @@
       "bytes": 124219
     },
     {
-      "path": "icons/icon-192.png",
-      "sha256": "a67c28ad6bc544ca9a6cbf789f0bf6c33efd01f7dd3c62b08c5f9a87e28f7a03",
-      "bytes": 18784
-    },
-    {
-      "path": "icons/icon-512.png",
-      "sha256": "f57ad7f18d910c41ff68dc8f6b7b777f8261a1209b8d3d1d8e98968c6dfec94a",
-      "bytes": 45227
-    },
-    {
-      "path": "icons/icon-maskable-512.png",
-      "sha256": "586bbcab333744750a7a7e5d667b3919038171f560c94e40fc3461d24c5f778f",
-      "bytes": 37924
-    },
-    {
-      "path": "icons/apple-touch-icon.png",
-      "sha256": "95053b1bbec09da5afb142127db780c72a0a70cfd11b550e6426bb2ef6dddbed",
-      "bytes": 16929
+      "path": "icons/icon.svg",
+      "sha256": "a2cf7b3326cf920465ddc916386eb4035fb29bc3ef0c7354b9f04f8744a9223c",
+      "bytes": 444979
     }
   ]
 }
