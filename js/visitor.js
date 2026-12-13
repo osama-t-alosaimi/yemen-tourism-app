@@ -171,20 +171,19 @@
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
       const ctx = new AC();
-      /* Soft oud-like rising arpeggio: D5 F#5 A5 D6 */
-      [587.33, 739.99, 880, 1174.66].forEach((freq, i) => {
+      /* Calm exploratory chime: two soft bell notes, E5 then B5. */
+      [659.25, 987.77].forEach((freq, i) => {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
-        osc.type = "triangle";
+        osc.type = "sine";
         osc.frequency.value = freq;
-        const t = ctx.currentTime + i * 0.14;
+        const t = ctx.currentTime + i * 0.22;
         gain.gain.setValueAtTime(0.0001, t);
-        gain.gain.exponentialRampToValueAtTime(0.32, t + 0.02);
-        /* Long smooth fade-out: the tone slowly disappears. */
-        gain.gain.setTargetAtTime(0.0001, t + 0.25, 0.55);
+        gain.gain.exponentialRampToValueAtTime(0.28, t + 0.04);
+        gain.gain.setTargetAtTime(0.0001, t + 0.15, 0.35);
         osc.connect(gain).connect(ctx.destination);
         osc.start(t);
-        osc.stop(t + 2.6);
+        osc.stop(t + 1.6);
       });
     } catch (e) { /* sound is optional */ }
     try { if (navigator.vibrate) navigator.vibrate([120, 60, 120]); } catch (e) {}
