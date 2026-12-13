@@ -507,7 +507,7 @@ function openDetails(place) {
       (isHotel || !window.YemenFeatures ? "" : window.YemenFeatures.speechHtml()) +
       rich +
       (isHotel || !window.YemenFeatures ? "" : window.YemenFeatures.videosHtml(place)) +
-      (isHotel ? "" : socialLinksHtml(place)) +
+      socialLinksHtml(place) +
       /* Visitor comments belong to landmarks (as requested); hotel pages
          keep their booking/contact layout unchanged. */
       '<div id="commentsMount"></div>' +
