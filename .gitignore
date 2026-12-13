@@ -15,3 +15,7 @@ temp/
 node_modules/
 dist/
 .env
+
+# ملفات الصوت الفردية تبقى محلية؛ المنشور هو الـsprites والفهرس فقط
+audio/*.mp3
+!audio/sprite-*.mp3

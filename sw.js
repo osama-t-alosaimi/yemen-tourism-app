@@ -6,7 +6,7 @@
    Bump CACHE_VERSION when the shell changes; old caches are deleted on
    activate so users are never stuck on an old version. */
 
-const CACHE_VERSION = "v14";
+const CACHE_VERSION = "v15";
 const SHELL_CACHE = "yemen-tourism-shell-" + CACHE_VERSION;
 const IMAGE_CACHE = "yemen-tourism-images-" + CACHE_VERSION;
 
@@ -34,6 +34,7 @@ const APP_SHELL = [
   "icons/apple-touch-icon.png",
   "data/places.json",
   "data/governorates.json",
+  "audio/index.json",
   /* Hisn Hub gallery thumbnails (small); full photos cache on first view. */
   "images/hisn-hub/thumbs/hisn-hub-1.jpg",
   "images/hisn-hub/thumbs/hisn-hub-2.jpg",
@@ -138,6 +139,10 @@ self.addEventListener("fetch", (event) => {
     }
     return;
   }
+
+  /* Audio sprites use HTTP range requests for seeking; let the
+     browser handle them directly instead of caching partials. */
+  if (/\/audio\/[^/]+\.mp3$/.test(url.pathname)) return;
 
   if (isPageRequest(request, url) || isDataRequest(url) || isCodeRequest(url)) {
     event.respondWith(networkFirst(request));

@@ -1,8 +1,8 @@
-/* Yemen Tourism App — visitor features: Arabic text-to-speech,
+/* Yemen Tourism App — visitor features: Arabic narration,
    legitimate video embeds/links, and smart Wikipedia search for a
-   landmark that is not in the app yet. No audio/video files are
-   downloaded or copied; speech uses the device voice or an online Arabic stream and videos stay
-   on their original platforms. */
+   landmark that is not in the app yet. Narration is bundled as audio
+   sprites (audio/sprite-*.mp3 + audio/index.json); videos stay on
+   their original platforms. */
 (function () {
   "use strict";
 
@@ -26,6 +26,9 @@
   let audioQueue = [];
   let audioEl = null;
   let audioMode = false;
+  let spriteIndexPromise = null;
+  let spriteEnd = null;
+  let spriteTimer = null;
 
   function arabicVoice() {
     if (!("speechSynthesis" in window)) return null;
@@ -53,8 +56,25 @@
     });
   }
 
+  function clearSpriteWatch() {
+    if (spriteTimer) { clearInterval(spriteTimer); spriteTimer = null; }
+    spriteEnd = null;
+    if (audioEl) audioEl.ontimeupdate = null;
+  }
+
+  function finishAudio() {
+    clearSpriteWatch();
+    if (audioEl) audioEl.pause();
+    audioQueue = [];
+    audioMode = false;
+    speaking = false;
+    paused = false;
+    updateSpeechButton();
+  }
+
   function stopSpeech() {
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    clearSpriteWatch();
     if (audioEl) { audioEl.pause(); audioEl.removeAttribute("src"); audioEl.load(); }
     audioQueue = [];
     audioMode = false;
@@ -141,30 +161,63 @@
     audioEl.play().catch(() => { if (audioEl.onerror) audioEl.onerror(); });
   }
 
-  function playLocalAudio(place, note) {
+  /* Bundled narration lives in ~6 sprite files; audio/index.json maps
+     each landmark id to {file, start, duration} inside its sprite. */
+  function loadSpriteIndex() {
+    if (!spriteIndexPromise) {
+      spriteIndexPromise = fetch("audio/index.json")
+        .then((r) => { if (!r.ok) throw new Error("index"); return r.json(); })
+        .catch(() => null);
+    }
+    return spriteIndexPromise;
+  }
+
+  function watchSpriteEnd(end) {
+    clearSpriteWatch();
+    spriteEnd = end;
+    const check = () => {
+      if (spriteEnd == null || !audioEl || paused) return;
+      if (audioEl.currentTime >= spriteEnd - 0.05) finishAudio();
+    };
+    if (audioEl) audioEl.ontimeupdate = check;
+    spriteTimer = setInterval(check, 100);
+  }
+
+  async function playSpriteAudio(place, note) {
+    if (!place || !place.id) return false;
+    const index = await loadSpriteIndex();
+    const entry = index && index[place.id];
+    if (!entry || !entry.file) return false;
+    const start = Number(entry.start) || 0;
+    const duration = Number(entry.duration) || 0;
+    if (!(duration > 0)) return false;
+    if (!audioEl) audioEl = new Audio();
     return new Promise((resolve) => {
-      if (!place || !place.id) { resolve(false); return; }
-      if (!audioEl) audioEl = new Audio();
       let settled = false;
-      const fail = () => { if (!settled) { settled = true; resolve(false); } };
-      audioEl.oncanplay = () => {
+      const fail = () => {
         if (settled) return;
         settled = true;
+        clearSpriteWatch();
+        resolve(false);
+      };
+      audioEl.onloadedmetadata = () => {
+        try { audioEl.currentTime = start; } catch (e) { fail(); return; }
         audioMode = true;
         audioQueue = [];
         speaking = true;
         paused = false;
+        watchSpriteEnd(start + duration);
         if (note) note.textContent = "يُقرأ الوصف بصوت عربي مسجل داخل التطبيق.";
-        audioEl.play().then(() => resolve(true)).catch(() => resolve(false));
+        audioEl.play().then(() => {
+          if (!settled) { settled = true; resolve(true); }
+        }).catch(fail);
       };
-      audioEl.onended = () => {
-        speaking = false; paused = false; audioMode = false;
-        updateSpeechButton();
-      };
+      audioEl.onended = finishAudio;
       audioEl.onerror = fail;
-      audioEl.src = "audio/" + encodeURIComponent(place.id) + ".mp3";
+      audioEl.preload = "auto";
+      audioEl.src = "audio/" + encodeURIComponent(entry.file);
       audioEl.load();
-      setTimeout(fail, 6000);
+      setTimeout(fail, 8000);
     });
   }
 
@@ -186,10 +239,10 @@
     }
     if (note) note.textContent = "جارٍ تجهيز الصوت…";
     /* First choice: the pre-generated Arabic narration bundled with
-       the app (audio/<id>.mp3) — works on every phone, including
+       the app as audio sprites — works on every phone, including
        Samsung devices with no Arabic voice installed, and offline
        once cached. Falls back to device/online voices if missing. */
-    const localOk = await playLocalAudio(place, note);
+    const localOk = await playSpriteAudio(place, note);
     if (localOk) { updateSpeechButton(); return; }
     const voice = await waitForArabicVoice(1800);
     const chunks = chunkText(speechText(place));
