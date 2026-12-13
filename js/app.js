@@ -549,12 +549,20 @@ function creditsHtml(place) {
 function socialLinksHtml(place) {
   const links = (place.socialLinks || []).filter((s) => /^https:\/\//i.test(s.url || ""));
   if (!links.length) return "";
-  const cards = links.map((s) =>
-    '<a class="social-card" href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener">' +
-      '<span class="social-platform">' + escapeHtml(s.platform || "منشور") + "</span>" +
-      '<span class="social-title">' + escapeHtml(s.title || place.name) + "</span>" +
-      (s.author ? '<span class="social-author">بقلم ' + escapeHtml(s.author) + "</span>" : "") +
-    "</a>").join("");
+  const cards = links.map((s) => {
+    const handle = /(?:^|\s)@([A-Za-z0-9._]+)\s*$/.exec(s.author || "");
+    const isInstagram = /^https:\/\/(www\.)?instagram\.com\//.test(s.url || "");
+    const author = !s.author ? "" : handle && isInstagram
+      ? '<a class="social-author social-author-link" href="https://www.instagram.com/' +
+        escapeHtml(handle[1]) + '/" target="_blank" rel="noopener">بقلم ' +
+        escapeHtml(s.author) + "</a>"
+      : '<span class="social-author">بقلم ' + escapeHtml(s.author) + "</span>";
+    return '<div class="social-card">' +
+      '<a class="social-post-link" href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener">' +
+        '<span class="social-platform">' + escapeHtml(s.platform || "منشور") + "</span>" +
+        '<span class="social-title">' + escapeHtml(s.title || place.name) + "</span>" +
+      "</a>" + author + "</div>";
+  }).join("");
   return '<section class="detail-section social-section"><h3>' +
     '<span class="detail-section-icon">' + SECTION_ICONS.sources + "</span>" +
     "شاهدها على إنستغرام وفيسبوك</h3>" +
@@ -872,6 +880,18 @@ function openProfile() {
   }
   render();
   startHeroSlideshow();
+  /* Live update: opening never waits on the network. In the background,
+     check the CDN mirror for newer published content; when found, swap
+     it in (local additions preserved) and tell the visitor. */
+  if (typeof refreshPlacesFromMirror === "function") {
+    refreshPlacesFromMirror(state.places, seedVersion).then((fresh) => {
+      if (!fresh) return;
+      state.places = fresh.places;
+      seedVersion = fresh.seedVersion;
+      render();
+      showToast("وصل تحديث جديد للمحتوى ✅");
+    }).catch(() => {});
+  }
   const accountLabel = document.getElementById("userName");
   if (accountLabel) {
     accountLabel.style.cursor = "pointer";

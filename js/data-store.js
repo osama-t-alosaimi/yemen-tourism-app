@@ -9,6 +9,25 @@
 
 const PLACES_KEY = "yemenTourism.places.v1";
 const FAVORITES_KEY = "yemenTourism.favorites.v1";
+const GOVERNORATES_KEY = "yemenTourism.governorates.v1";
+
+/* Live-update mirror: jsDelivr serves the published repo through a CDN
+   that stays reachable where github.io is blocked (e.g. Yemen). The
+   installed Android app opens instantly from its bundled assets, then
+   checks this mirror in the background; a newer dataVersion is merged
+   over local data (local additions and uploaded photos preserved) and
+   saved, so the next open starts from the newest content offline.
+   jsDelivr caches branch files at the edge (s-maxage 12h); after each
+   publish we purge via https://purge.jsdelivr.net/gh/<repo>@main/<path>
+   so updates reach devices promptly instead of waiting out the cache. */
+const MIRROR_BASE =
+  "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/yemen-tourism-app@main/";
+
+async function fetchMirrorJson(path) {
+  const res = await fetch(MIRROR_BASE + path, { cache: "no-store" });
+  if (!res.ok) throw new Error("mirror " + path + " HTTP " + res.status);
+  return res.json();
+}
 
 const CATEGORIES = ["الكل", "معالم أثرية", "مدن تاريخية", "طبيعة", "سواحل وشواطئ", "منتزهات وحدائق", "فنادق", "المفضلة"];
 
@@ -357,6 +376,63 @@ async function loadPlaces() {
        simply runs again next load. */
   }
   return { places: merged, source: "merged", seedVersion: seed.dataVersion };
+}
+
+/* Background live update (never blocks opening): fetch the mirror's
+   places.json; if its dataVersion is newer than what this device runs,
+   merge it over the current places — local-only additions and uploaded
+   device photos survive via mergeSeedPlaces — save to localStorage for
+   the next open, and return { places, seedVersion }. Returns null when
+   offline, unreachable, or already up to date. */
+async function refreshPlacesFromMirror(currentPlaces, currentSeedVersion) {
+  let data;
+  try {
+    data = await fetchMirrorJson("data/places.json");
+  } catch (err) {
+    return null;
+  }
+  const remotePlaces = extractPlaces(data);
+  const remoteVersion = dataVersionOf(data);
+  if (!remotePlaces || !remotePlaces.length) return null;
+  if (remoteVersion <= (Number(currentSeedVersion) || 0)) return null;
+  const merged = mergeSeedPlaces(remotePlaces, currentPlaces || []);
+  try {
+    saveLocalPlaces(merged, remoteVersion);
+  } catch (err) {
+    /* Storage full: still hand back the merged data for this session. */
+  }
+  return { places: merged, seedVersion: remoteVersion };
+}
+
+/* Same idea for governorate profiles: the newest fetched copy is kept
+   in localStorage and used on the next open; returns the fresh list
+   when it changed, otherwise null. */
+async function refreshGovernoratesFromMirror() {
+  let data;
+  try {
+    data = await fetchMirrorJson("data/governorates.json");
+  } catch (err) {
+    return null;
+  }
+  const list = data && Array.isArray(data.governorates) ? data.governorates : null;
+  if (!list || !list.length) return null;
+  const serialized = JSON.stringify(list);
+  try {
+    if (localStorage.getItem(GOVERNORATES_KEY) === serialized) return null;
+    localStorage.setItem(GOVERNORATES_KEY, serialized);
+  } catch (err) {
+    /* Storage full/unavailable: still return the fresh copy. */
+  }
+  return list;
+}
+
+function readCachedGovernorates() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(GOVERNORATES_KEY) || "null");
+    return Array.isArray(parsed) && parsed.length ? parsed : null;
+  } catch (err) {
+    return null;
+  }
 }
 
 function readFavorites() {

@@ -111,6 +111,19 @@
 
   function load() {
     if (governorates !== null || loadFailed) return Promise.resolve(governorates);
+    /* Instant copy from the last live update, refreshed in background. */
+    if (typeof readCachedGovernorates === "function") {
+      var cached = readCachedGovernorates();
+      if (cached) {
+        governorates = cached;
+        if (typeof refreshGovernoratesFromMirror === "function") {
+          refreshGovernoratesFromMirror().then(function (fresh) {
+            if (fresh) governorates = fresh;
+          }).catch(function () {});
+        }
+        return Promise.resolve(governorates);
+      }
+    }
     return fetch("data/governorates.json", { cache: "no-cache" })
       .then(function (res) {
         if (!res.ok) throw new Error("governorates " + res.status);
