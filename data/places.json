@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 9,
+  "dataVersion": 10,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -5598,10 +5598,28 @@
       "city": "الحديدة",
       "shortDescription": "غابات شبه استوائية نادرة على جبل غرانيتي شرق الحديدة، محمية محيط حيوي لليونسكو.",
       "description": "شرق باجل في محافظة الحديدة يرتفع جبل بُرع، كتلة غرانيتية تصل إلى نحو 2,200 متر، تخفي وديانها غابات كثيفة تعد من آخر بقايا الغابات شبه الاستوائية في شبه جزيرة العرب. أُدرج الجبل في القائمة التمهيدية لليونسكو سنة 2002، وأصبح محمية محيط حيوي ضمن برنامج الإنسان والمحيط الحيوي سنة 2011، وهو ليس موقع تراث عالمي مسجلاً. تضم المحمية مئات الأنواع النباتية وعشرات أنواع الطيور، وتختلف الأرقام بين المصادر، وتتدرج قراها ومدرجاتها على سفوح خضراء تفاجئ زائر تهامة الحارة.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20panoramio.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20panoramio.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20panoramio.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20Bura%27a%20Protected%20Village%20-%20panoramio.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20panoramio.jpg?width=1600",
+          "title": "محمية برع - panoramio.jpg",
+          "author": "Mohammed haidan",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20Bura%27a%20Protected%20Village%20-%20panoramio.jpg?width=1600",
+          "title": "محمية برع - Bura'a Protected Village - panoramio.jpg",
+          "author": "Tariq Ahmed",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%B9%20-%20Bura%27a%20Protected%20Village%20-%20panoramio.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.87,
       "lng": 43.43,
@@ -5870,10 +5888,20 @@
       "city": "عدن",
       "shortDescription": "أعلى قمم شبه جزيرة عدن البركانية، بتحصينات تاريخية وإطلالة على المدينة والميناء.",
       "description": "يهيمن جبل شمسان على شبه جزيرة عدن البركانية بارتفاع تختلف المصادر فيه بين نحو 525 و541 متراً، وهو أعلى نقطة في المدينة. على قممه وسفوحه بقايا تحصينات وأسوار وأبراج، بعضها عثماني وربما أجزاء أقدم تعود إلى أواخر القرن الثاني عشر بحسب دراسة منقولة، فيلزم الحذر في نسبة كل جزء. من علاه تنكشف عدن كلها: كريتر داخل الفوهة، والميناء، والتواهي والمعلا وخليج عدن، في بانوراما بركانية نادرة.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aden%20crater.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aden%20crater.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Aden%20crater.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aden%20crater.jpg?width=1600",
+          "title": "Aden crater.jpg",
+          "author": "Haimasoph",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aden%20crater.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 12.77005,
       "lng": 45.01181,
@@ -6201,10 +6229,36 @@
       "city": "لحج",
       "shortDescription": "دلتا خضراء وبساتين تاريخية ودار الشاعر القمندان على ضفاف وادي تبن.",
       "description": "يأتي وادي تبن من مرتفعات إب والضالع وتعز ليشكل في لحج دلتا خصبة قبل أن تتبدد مياهه قرب خليج عدن، وتختلف المصادر في طوله بين 160 كيلومتراً ونحو 240 كيلومتراً من ذي سفال إلى المصب. على ضفافه بساتين الحسيني، نحو 6 كيلومترات شمال الحوطة، أنشأها الأمير أحمد فضل القمندان في ثلاثينيات القرن العشرين بحسب مصادر محلية فكانت معلماً زراعياً وسياحياً، وشمالاً بنحو 21–23 كيلومتراً أطلال دار العرائس، مسكن القمندان وملتقاه الأدبي، يطل عليه حصن العند. إنها لحج الخضراء كما عرفها الشعر والغناء.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3.JPG?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3.JPG",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3.JPG?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3%20%282%29.JPG?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3%20%283%29.JPG?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3.JPG?width=1600",
+          "title": "دار العرائس.JPG",
+          "author": "Krzys kurd",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3%20%282%29.JPG?width=1600",
+          "title": "دار العرائس (2).JPG",
+          "author": "Krzys kurd",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3%20%282%29.JPG"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3%20%283%29.JPG?width=1600",
+          "title": "دار العرائس (3).JPG",
+          "author": "Krzys kurd",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3%20%283%29.JPG"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.1,
       "lng": 44.88,
@@ -6285,10 +6339,20 @@
       "city": "أبين",
       "shortDescription": "عاصمة أبين بجوار وادي بنا في الدلتا، بساحل صيد ومنتجع صغير ومتحف.",
       "description": "زنجبار هي عاصمة محافظة أبين، قامت بجوار وادي بنا في قلب دلتا أبين الخصبة، على بعد نحو 60 كيلومتراً شرق عدن بحسب المركز الوطني للمعلومات. أصبحت عاصمة السلطنة الفضلية إدارياً من 1962 إلى 1967 بعد انتقالها من شقرة، وفيها ساحل للصيد ومنتجع ساحلي صغير ومتحف افتتح سنة 1981 بحسب مصدر ثانوي. تجمع المدينة بين خضرة الدلتا وزرقة خليج عدن، وهي بوابة أبين الإدارية والزراعية.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinjibar%20market%2C%20Oct%202011.png?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zinjibar%20market%2C%20Oct%202011.png",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zinjibar%20market%2C%20Oct%202011.png?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinjibar%20market%2C%20Oct%202011.png?width=1600",
+          "title": "Zinjibar market, Oct 2011.png",
+          "author": "Mohammed Atbuosh",
+          "license": "CC BY 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Zinjibar%20market%2C%20Oct%202011.png"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.13,
       "lng": 45.38,
@@ -6367,10 +6431,20 @@
       "city": "أبين",
       "shortDescription": "من أخصب أراضي جنوب اليمن: دلتا بنا وحسان وقطن طويل التيلة ومدينة جعار.",
       "description": "بين واديي بنا وحسان تمتد دلتا أبين، من أخصب أراضي جنوب اليمن، حيث حولت مشاريع الري السيول الموسمية إلى حقول قطن طويل التيلة وحبوب وخضروات. ارتبطت الدلتا بلجنة أبين الزراعية سنة 1948 وحاجز باتيس التحويلي سنة 1954 ومحطة أبحاث الكود سنة 1955 ومحالج القطن في الكود وجعار، بحسب بوابة أبين الثقافية ومصادر محلية. وجعار، مركز مديرية خنفر ومن أكبر مدن أبين نشاطاً، تقوم قرب جبل وحصن خنفر المطل على الدلتا والحاجز، سوقاً للدلتا كلها.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaar%2C%20Yemen1.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaar%2C%20Yemen1.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jaar%2C%20Yemen1.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaar%2C%20Yemen1.jpg?width=1600",
+          "title": "Jaar, Yemen1.jpg",
+          "author": "USAID",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Jaar%2C%20Yemen1.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.22306,
       "lng": 45.30556,
@@ -7395,10 +7469,28 @@
       "city": "شبوة",
       "shortDescription": "ميناء حضرموت على البحر العربي عند حصن الغراب البركاني، بوابة البخور إلى الهند والخليج.",
       "description": "قنا (قني) ميناء مملكة حضرموت القديم قرب قرية بير علي على ساحل شبوة، عند سفح صخرة حصن الغراب البركانية. كان ملتقى طرق بحرية بين الهند والقرن الأفريقي وأكسوم والبحر الأحمر، تُخزن فيه الراتنجات العطرية وتشحن، وذُكر في المصادر الكلاسيكية باسم كاني. ينقسم الموقع لمدينة سفلى وحصن أعلى الصخرة.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali-Shabwah.JPG?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg?width=1600",
+          "title": "Bir Ali Beach Shabwah Yemen.jpg",
+          "author": "Okansoyluturk",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bir%20Ali%20Beach%20Shabwah%20Yemen.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bir%20Ali-Shabwah.JPG?width=1600",
+          "title": "Bir Ali-Shabwah.JPG",
+          "author": "Email4mobile",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bir%20Ali-Shabwah.JPG"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.00693,
       "lng": 48.3262,
@@ -7534,10 +7626,20 @@
       "city": "شبوة",
       "shortDescription": "بحيرة في فوهة بركان دائرية قرب بير علي، ضمن محمية بالحاف/بروم الساحلية المرشحة لليونسكو.",
       "description": "بحيرة شعران (فوهة بير علي/بالحاف) بحيرة بركانية دائرية على بعد نحو 3 كم شرق بير علي في مديرية رضوم بشبوة، ضمن حقل بركاني ساحلي ومحمية بالحاف–بير علي الطبيعية. قطرها نحو 1.35 كم وارتفاعها نحو 220 متراً عن سطح البحر وفق ملف اليونسكو، مياهها خضراء داكنة تحيط بها أشجار مانغروف، وبجوارها واحة بالحاف وكثبان بيضاء وحقول حمم سوداء. تختلف المصادر في إحداثيات نقطة المحمية؛ الإحداثيات هنا للفوهة.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BirAli%20Crater.JPG?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BirAli%20Crater.JPG",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/BirAli%20Crater.JPG?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BirAli%20Crater.JPG?width=1600",
+          "title": "BirAli Crater.JPG",
+          "author": "Email4mobile",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:BirAli%20Crater.JPG"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.02723,
       "lng": 48.38044,
@@ -10043,10 +10145,20 @@
       "city": "ذمار",
       "shortDescription": "محمية طبيعية أُعلنت عام 1999 غرب ذمار، غابات ومدرجات خضراء على منحدرات نحو تهامة.",
       "description": "تقع عتمة غرب محافظة ذمار، نحو 58 كم عن مدينة ذمار ونحو 155 كم عن صنعاء، وتتدرج ارتفاعاتها تقريباً بين 920 و2800م، فتجمع غابات وأحراشاً ومدرجات زراعية ومراعي في مشهد أخضر نادر بالمرتفعات.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%8A%D9%85%D9%86%20-%20%D8%B0%D9%85%D8%A7%D8%B1%20-%20%D8%B9%D8%AA%D9%85%D8%A9%20-%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20-%20%D8%A7%D9%84%D9%85%D9%82%D9%84%D8%AD.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%8A%D9%85%D9%86%20-%20%D8%B0%D9%85%D8%A7%D8%B1%20-%20%D8%B9%D8%AA%D9%85%D8%A9%20-%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20-%20%D8%A7%D9%84%D9%85%D9%82%D9%84%D8%AD.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%8A%D9%85%D9%86%20-%20%D8%B0%D9%85%D8%A7%D8%B1%20-%20%D8%B9%D8%AA%D9%85%D8%A9%20-%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20-%20%D8%A7%D9%84%D9%85%D9%82%D9%84%D8%AD.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%8A%D9%85%D9%86%20-%20%D8%B0%D9%85%D8%A7%D8%B1%20-%20%D8%B9%D8%AA%D9%85%D8%A9%20-%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20-%20%D8%A7%D9%84%D9%85%D9%82%D9%84%D8%AD.jpg?width=1600",
+          "title": "اليمن - ذمار - عتمة - بيت البحري - المقلح.jpg",
+          "author": "Balbahri",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%8A%D9%85%D9%86%20-%20%D8%B0%D9%85%D8%A7%D8%B1%20-%20%D8%B9%D8%AA%D9%85%D8%A9%20-%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20-%20%D8%A7%D9%84%D9%85%D9%82%D9%84%D8%AD.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.65,
       "lng": 43.95,
@@ -10089,10 +10201,20 @@
       "city": "الضالع",
       "shortDescription": "ينابيع كبريتية حارة وفوهة حرضة في وسط دمت على وادي بنا، أشهر منتجعات السياحة العلاجية باليمن.",
       "description": "دمت منطقة ينابيع معدنية على وادي بنا، تذكر المصادر السياحية نحو 15 حماماً طبيعياً داخل مدينة صغيرة، بينما يذكر المركز الوطني للمعلومات حتى 48 عيناً. تتوسطها حرضة دمت، تكوين مخروطي في قاعه مياه كبريتية حارة.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hardha%20volcano%20in%20the%20center%20of%20Damt%20city.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Al-Hardha%20volcano%20in%20the%20center%20of%20Damt%20city.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hardha%20volcano%20in%20the%20center%20of%20Damt%20city.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hardha%20volcano%20in%20the%20center%20of%20Damt%20city.jpg?width=1600",
+          "title": "Al-Hardha volcano in the center of Damt city.jpg",
+          "author": "Bsa Alsayyadi",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Hardha%20volcano%20in%20the%20center%20of%20Damt%20city.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.1065,
       "lng": 44.70018,
@@ -10143,10 +10265,28 @@
       "city": "الضالع",
       "shortDescription": "مدينة الملوك الطاهرية، فيها المدرسة المنصورية وقلعة جبن وحصن القرين وأضرحة ملوك بني طاهر.",
       "description": "تقع جبن على بعد نحو 55 كم من رداع و35 كم من قعطبة بحسب المركز الوطني للمعلومات، وكانت مع المقرانة مركزاً للدولة الطاهرية، ولذلك لُقبت مدينة الملوك.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Juban%2C%20Yemen%20-%20panoramio.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Juban%2C%20Yemen%20-%20panoramio.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Juban%2C%20Yemen%20-%20panoramio.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%B1%D9%8A%D8%A9.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juban%2C%20Yemen%20-%20panoramio.jpg?width=1600",
+          "title": "Juban, Yemen - panoramio.jpg",
+          "author": "saleh k aldubaishi",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Juban%2C%20Yemen%20-%20panoramio.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%B1%D9%8A%D8%A9.jpg?width=1600",
+          "title": "العامرية.jpg",
+          "author": "Muneer Aldharhani",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%B1%D9%8A%D8%A9.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.0116,
       "lng": 44.8746,
@@ -10238,10 +10378,28 @@
       "city": "الضالع",
       "shortDescription": "كتلة جبلية غرب سهل الضالع، أعلى قممها المنار بنحو 2390م، قرى على سفوحها الشرقية وأودية عميقة.",
       "description": "يلتف جبل جحاف بالناحية الغربية لسهل مدينة الضالع، هضبته الوسطى نحو 7000 قدم وأعلى قمة فيه جبل المنار بارتفاع 7840 قدماً أي نحو 2390م، بتضاريس متكسرة ومنحدرات شديدة وقرى على السفح الشرقي.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A8%D9%84%20%D8%AC%D8%AD%D8%A7%D9%81.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84%20%D8%AC%D8%AD%D8%A7%D9%81.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A8%D9%84%20%D8%AC%D8%AD%D8%A7%D9%81.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/IMG%20%D8%AC%D8%AD%D8%A7%D9%81%20%D9%82%D8%B1%D9%86%D8%A9.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A8%D9%84%20%D8%AC%D8%AD%D8%A7%D9%81.jpg?width=1600",
+          "title": "جبل جحاف.jpg",
+          "author": "بليغ الفقيه",
+          "license": "CC0 1.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84%20%D8%AC%D8%AD%D8%A7%D9%81.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IMG%20%D8%AC%D8%AD%D8%A7%D9%81%20%D9%82%D8%B1%D9%86%D8%A9.jpg?width=1600",
+          "title": "IMG جحاف قرنة.jpg",
+          "author": "بليغ الفقيه",
+          "license": "CC0 1.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:IMG%20%D8%AC%D8%AD%D8%A7%D9%81%20%D9%82%D8%B1%D9%86%D8%A9.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.7257,
       "lng": 44.6576,
@@ -10525,10 +10683,20 @@
       "city": "محافظة صنعاء",
       "shortDescription": "أعلى قمة في اليمن وشبه الجزيرة العربية بارتفاع 3666م في مديرية بني مطر غرب العاصمة.",
       "description": "يسمى أيضاً جبل حضور، يقع في مديرية بني مطر بمحافظة صنعاء ضمن سلسلة السراة وحراز، وارتفاعه المعتمد في المصادر الحديثة 3666م، مع أرقام أخرى مثل 3760م في مصادر عربية أقدم تعكس اختلاف القياسات.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg?width=1600",
+          "title": "Manakhah, Haraz Mountains, Yemen (4325549968).jpg",
+          "author": "yeowatzup (Kok Leng Yeo)",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.27917,
       "lng": 43.97583,
@@ -10859,10 +11027,28 @@
       "city": "عمران",
       "shortDescription": "بلدة محصنة بين ثلاء وشبام كوكبان بسور حجري وثلاث بوابات وصهريج ماء شهير.",
       "description": "حبابة بلدة وعزلة في مديرية ثلاء بمحافظة عمران، بين ثلاء وشبام كوكبان، سكانها 9,496 نسمة في تعداد 2004، وتشكل معهما مثلث مزارات تاريخية قريبة من صنعاء.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hababa%2C%20Haraz%20Mountains%2C%20Yemen%20%284324877203%29.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hababa%2C%20Haraz%20Mountains%2C%20Yemen%20%284324877203%29.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hababa%2C%20Haraz%20Mountains%2C%20Yemen%20%284324877203%29.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hababa%201987%2011.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hababa%2C%20Haraz%20Mountains%2C%20Yemen%20%284324877203%29.jpg?width=1600",
+          "title": "Hababa, Haraz Mountains, Yemen (4324877203).jpg",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hababa%2C%20Haraz%20Mountains%2C%20Yemen%20%284324877203%29.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hababa%201987%2011.jpg?width=1600",
+          "title": "Hababa 1987 11.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hababa%201987%2011.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.54418,
       "lng": 43.87563,
@@ -11071,10 +11257,28 @@
       "city": "المحويت",
       "shortDescription": "مدينة الضباب عند سفح جبل القرانع، بيوت حجرية وسوق قديم وحصون على خمس قمم بركانية.",
       "description": "الطويلة مدينة تاريخية في المحويت، نحو 77 كم غرب صنعاء بحسب صحيفة الثورة، عند سفح جبل القرانع وارتفاعها أكثر من 2000م، تلقب مدينة الضباب، وتربطها الطرق التاريخية بمسور وثلاء وهمدان والمحويت وحراز.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Tawila.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Al-Tawila.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Tawila.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20landscape%2005.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Tawila.jpg?width=1600",
+          "title": "Al-Tawila.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Al-Tawila.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yemen%20landscape%2005.jpg?width=1600",
+          "title": "Yemen landscape 05.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen%20landscape%2005.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.44,
       "lng": 43.77,
@@ -11173,10 +11377,28 @@
       "city": "المحويت",
       "shortDescription": "عين باردة وأخرى حامية كبريتية تلتقيان في وادٍ أخضر دائم الجريان نحو البحر الأحمر.",
       "description": "عيون سردد في محافظة المحويت منطقة وديان خضراء وعيون تتدفق طوال العام، فيها عين باردة وأخرى حامية كبريتية تلتقيان في موضع يسمى الملتقى، وهي مصدر أساسي لوادي سردد الذي يمر بخميس بني سعد وينحدر إلى تهامة والبحر الأحمر جنوب الزيدية.",
-      "image": "",
-      "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg?width=1600",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg",
+      "images": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg?width=1600",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B7%D8%B1%D9%8A%D9%82%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg?width=1600"
+      ],
+      "imageCredits": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg?width=1600",
+          "title": "وادي سردد.jpg",
+          "author": "Sabros514",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B7%D8%B1%D9%8A%D9%82%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg?width=1600",
+          "title": "طريق وادي سردد.jpg",
+          "author": "Sabros514",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%B1%D9%8A%D9%82%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B3%D8%B1%D8%AF%D8%AF.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.346535,
       "lng": 43.765003,
