@@ -141,6 +141,33 @@
     audioEl.play().catch(() => { if (audioEl.onerror) audioEl.onerror(); });
   }
 
+  function playLocalAudio(place, note) {
+    return new Promise((resolve) => {
+      if (!place || !place.id) { resolve(false); return; }
+      if (!audioEl) audioEl = new Audio();
+      let settled = false;
+      const fail = () => { if (!settled) { settled = true; resolve(false); } };
+      audioEl.oncanplay = () => {
+        if (settled) return;
+        settled = true;
+        audioMode = true;
+        audioQueue = [];
+        speaking = true;
+        paused = false;
+        if (note) note.textContent = "يُقرأ الوصف بصوت عربي مسجل داخل التطبيق.";
+        audioEl.play().then(() => resolve(true)).catch(() => resolve(false));
+      };
+      audioEl.onended = () => {
+        speaking = false; paused = false; audioMode = false;
+        updateSpeechButton();
+      };
+      audioEl.onerror = fail;
+      audioEl.src = "audio/" + encodeURIComponent(place.id) + ".mp3";
+      audioEl.load();
+      setTimeout(fail, 6000);
+    });
+  }
+
   async function toggleSpeech(place) {
     const note = document.getElementById("speechNote");
     if (speaking && !paused) {
@@ -158,6 +185,12 @@
       return;
     }
     if (note) note.textContent = "جارٍ تجهيز الصوت…";
+    /* First choice: the pre-generated Arabic narration bundled with
+       the app (audio/<id>.mp3) — works on every phone, including
+       Samsung devices with no Arabic voice installed, and offline
+       once cached. Falls back to device/online voices if missing. */
+    const localOk = await playLocalAudio(place, note);
+    if (localOk) { updateSpeechButton(); return; }
     const voice = await waitForArabicVoice(1800);
     const chunks = chunkText(speechText(place));
     speaking = true;
