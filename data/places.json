@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 21,
+  "dataVersion": 22,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -12,7 +12,9 @@
       "short": "شارع شيراتون (نشوان الحميري)، ظهر حمير قرب سعوان",
       "description": "فندق جراند ادرس، المعروف سابقاً بفندق شيراتون صنعاء، من أشهر فنادق العاصمة، يقع على تلة ظهر حمير في شارع شيراتون قرب منطقة سعوان ويطل على مدينة صنعاء. يضم نحو 240 غرفة و7 قاعات ومطاعم ومسبحين خارجيين وصالة رياضية وساونا وملاعب تنس وحدائق واسعة. حالة التشغيل الحالية غير مؤكدة إذ ورد إغلاق مؤقت للصيانة، فيُرجى تأكيد الحجز والأسعار مع إدارة الفندق مباشرة قبل الوصول. بريد الحجوزات: reservation@grandaddresshotel.com",
       "image": "https://universalyemen.com/files/galleries/sliders/19974_1625472620_ga-banner2.jpg",
-      "images": [],
+      "images": [
+        "https://universalyemen.com/files/galleries/companies/40692_1617261757_Grand-Address.png"
+      ],
       "imageSource": "بإذن إدارة الفندق كما أكد اسامه 2026-12-13",
       "imageCredits": [
         {
@@ -11323,10 +11325,17 @@
       "city": "عمران",
       "shortDescription": "مدينة تاريخية على طريق صنعاء صعدة عند رأس وادي ذيبين، سوق أسبوعي وعمارة حاشدية وبكيلية.",
       "description": "خمر مدينة في محافظة عمران على طريق صنعاء صعدة شمال ريدة، مركز مديرية خمر وسوقها الأسبوعي يوم الأحد بحسب المركز الوطني للمعلومات، وسكان المدينة 18,645 نسمة في تعداد 2004.",
-      "image": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AE%D9%85%D8%B1.jpg",
       "imageSource": "",
       "images": [],
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "أسامه عبدالله هديان",
+          "license": "CC BY-SA 4.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AE%D9%85%D8%B1.jpg",
+          "title": "مدينة خمر القديمة"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.98889,
       "lng": 43.95889,
@@ -12100,10 +12109,20 @@
       "city": "حجة",
       "shortDescription": "من أكبر أودية اليمن الموسمية، يجمع مياه مرتفعات حجة وعمران وصعدة ويصب في البحر الأحمر.",
       "description": "وادي مور من أكبر الأودية الموسمية في اليمن؛ حوضه نحو 9,263 كم2 بحسب موسوعة أرابيكا (وتذكر مصادر أخرى نحو 7,500 كم2 وطولاً يقارب 300 كم، فتختلف المصادر). يشمل أجزاء واسعة من حجة وعمران وصعدة والمحويت، ويمتد غرباً عبر تهامة حتى البحر الأحمر قرب اللحية في الحديدة، بمروحة فيضية خصبة غنية بالمياه الجوفية.",
-      "image": "",
+      "image": "http://hajjah.info/wp-content/uploads/2020/06/Snapshot1059-1024x576.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "http://hajjah.info/wp-content/uploads/2020/06/Snapshot1057-1024x576.jpg",
+        "http://hajjah.info/wp-content/uploads/2020/06/Snapshot1054-1024x576.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "موقع محافظة حجة الرسمي",
+          "license": "مصدر حكومي رسمي",
+          "pageUrl": "https://hajjah.info/?p=3707",
+          "title": "جسر وادي مور"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.85,
       "lng": 43.15,
