@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 24,
+  "dataVersion": 25,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -49,7 +49,7 @@
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton+Sanaa+Hotel",
       "contact": "9671237501",
-      "pricePerNight": 123,
+      "pricePerNight": null,
       "currency": "$",
       "bookingStatus": "يُرجى التأكد من الفندق — ورد إغلاق مؤقت للصيانة",
       "bookingStartDate": "",
@@ -849,8 +849,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk_Al_Milh,_Sana,_Yemen_(4324333157).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325159944%29.jpg?width=1200",
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325073196%29.jpg?width=1200",
-        "https://upload.wikimedia.org/wikipedia/commons/7/76/%D8%B3%D9%85%D8%B3%D8%B1%D8%A9_%D8%A7%D9%86%D9%86%D8%AD%D8%A7%D8%B3_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%85%D9%86_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD.jpg"
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Souk%20Al%20Milh%2C%20Sana%2C%20Yemen%20%284325073196%29.jpg?width=1200"
       ],
       "imageCredits": [
         {
@@ -901,13 +900,6 @@
           "author": "yeowatzup",
           "license": "CC BY 2.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh%2C_Sana%2C_Yemen_(4325073196).jpg"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D8%B3%D9%85%D8%B3%D8%B1%D8%A9_%D8%A7%D9%86%D9%86%D8%AD%D8%A7%D8%B3_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%85%D9%86_%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%84%D8%AD.jpg",
-          "title": "سمسرة النحاس سوق الملح",
-          "author": "Sabros514",
-          "license": "CC BY-SA 4.0",
-          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=134740501"
         }
       ],
       "videos": [],
@@ -1187,10 +1179,6 @@
         {
           "title": "Architectural Icons and Intellectual Beacons: Ibb City’s Islamic Schools and Omar’s Mosque (IntechOpen, 2025)",
           "url": "https://www.intechopen.com/chapters/1198882"
-        },
-        {
-          "title": "جبلة وإب القديمة.. مدن تأريخية تحرسها الذاكرة – ريف اليمن",
-          "url": "https://reefyemen.net/%D8%AC%D8%A8%D9%84%D8%A9-%D9%88%D8%A5%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%85%D8%AF%D9%86-%D8%AA%D8%A3%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D8%AA%D8%AD%D9%92%D8%B1%D9%8F%D8%B3%D9%87"
         },
         {
           "title": "Ibb: The Old City in the Lap of the Green Province – Yemen Times",
@@ -1588,10 +1576,6 @@
       ],
       "sources": [
         {
-          "title": "مسجد الملكة أروى بنت أحمد الصليحي – ويكيبيديا العربية",
-          "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%83%D9%84%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A"
-        },
-        {
           "title": "Jiblah city – UNESCO Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/6863/"
         }
@@ -1860,10 +1844,6 @@
         {
           "title": "إب.. شلال المشنة متنزه طبيعي آسر يفتقر للخدمات – يمن شباب نت 2023",
           "url": "https://www.yemen-shabab.com/reports/87352"
-        },
-        {
-          "title": "أجمل شلالات محافظة إب – إب7برس",
-          "url": "https://ibb7.org/2025/02/21/%D8%A3%D8%AC%D9%85%D9%84-%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A5%D8%A8-%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B7%D8%A8%D9%8A/"
         }
       ],
       "images": [
@@ -1970,10 +1950,6 @@
         "يروي مساحات زراعية واسعة في دلتا أبين مع وادي حسان"
       ],
       "sources": [
-        {
-          "title": "محافظة أبين والمنظومة الهيدرولوجية: وادي بنا – بيئة أبوظبي (دراسة تحليلية)",
-          "url": "https://abudhabienv.ae/%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d8%a3%d8%a8%d9%8a%d9%86-%d9%88%d8%ad%d9%84%d9%85-%d8%a7%d9%84%d9%87%d8%b1%d9%88%d8%a8-%d9%85%d9%86-%d9%83%d9%88%d8%a7%d8%b1%d8%aa-%d8%a7%d9%84%d8%aa%d8%ba%d9%8a/"
-        },
         {
           "title": "صفة جزيرة العرب للهمداني – ذكر بنا وأبين",
           "url": "https://islamarchive.cc/ketab_content/54898/p-152"
@@ -4276,10 +4252,20 @@
           "url": "https://www.mindat.org/feature-76154.html"
         }
       ],
-      "image": "",
-      "images": [],
+      "image": "https://yementimes.com/wp-content/uploads/e-archive/photos/891/lastpage2_1.jpg",
+      "images": [
+        "https://yementimes.com/wp-content/uploads/e-archive/photos/891/lastpage2_1.jpg"
+      ],
       "imageSource": "",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "يمن تايمز (Yemen Times)",
+          "license": "بإذن المصور",
+          "pageUrl": "https://yementimes.com/thi-al-sufal-a-town-of-monuments-archives2005-891-last-page/",
+          "title": "منارة الجامع الكبير بذي السفال، إب",
+          "url": "https://yementimes.com/wp-content/uploads/e-archive/photos/891/lastpage2_1.jpg"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "Facebook",
@@ -5244,10 +5230,20 @@
       "mapUrl": "",
       "contact": "",
       "featured": false,
-      "image": "",
-      "images": [],
+      "image": "https://www.alsahil.net/uploads/news/06-21-23-7630518.jpg",
+      "images": [
+        "https://www.alsahil.net/uploads/news/06-21-23-7630518.jpg"
+      ],
       "imageSource": "",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "الساحل الغربي",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.alsahil.net/cat1.html?page=701",
+          "title": "جبل الدومر، مديرية السلفية، ريمة",
+          "url": "https://www.alsahil.net/uploads/news/06-21-23-7630518.jpg"
+        }
+      ],
       "id": "jabal-al-dawmar-ajabam",
       "category": "معالم أثرية",
       "name": "جبل الدومر ومدينة عجبم القديمة",
@@ -5354,7 +5350,6 @@
         "https://live.staticflickr.com/5514/9564294914_c92a9d9549_b.jpg",
         "https://live.staticflickr.com/3735/9228127707_1eaea14d87_b.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%86%D8%A8%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%A7%D8%AE_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/5/5f/%D9%85%D8%B4%D8%B1%D8%B9%D8%A9_%D9%88_%D8%AD%D8%AF%D9%86%D8%A7%D9%86_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.png",
         "https://upload.wikimedia.org/wikipedia/commons/6/63/%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84_%D8%AA%D8%B9%D8%B2_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/f/fe/%D9%82%D9%85%D8%A9_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D9%81%D9%8A_%D8%AA%D8%B9%D8%B2_%D8%AD%D9%8A%D8%AB_%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D9%85_%D8%AA%D8%AA%D9%82%D8%A7%D8%A8%D9%84_%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86.jpg"
       ],
@@ -5386,13 +5381,6 @@
           "author": "Abdoh75",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193464043"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%D9%85%D8%B4%D8%B1%D8%B9%D8%A9_%D9%88_%D8%AD%D8%AF%D9%86%D8%A7%D9%86_%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%AA%D8%B9%D8%B2.png",
-          "title": "مشرعة وحدنان جبل صبر",
-          "author": "Abdoh75",
-          "license": "CC BY-SA 4.0",
-          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=193464052"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D8%AC%D8%A8%D9%84_%D8%B5%D8%A8%D8%B1_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84_%D8%AA%D8%B9%D8%B2_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg",
@@ -6761,10 +6749,20 @@
       "city": "أبين",
       "shortDescription": "ميناء صيد تاريخي وعاصمة السلطنة الفضلية حتى 1962.",
       "description": "شقرة مدينة ساحلية وميناء صيد مهم على خليج عدن شرق زنجبار، كانت عاصمة السلطنة الفضلية حتى سنة 1962 وبقي مقر الإقامة الملكي فيها بعد انتقال الإدارة إلى زنجبار. في مرساها تصطف قوارب الصيد، وفيها مصنع لتعليب الأسماك، وبيوت ساحلية تحكي زمن السلطنات وتجارة السمك. إنها وجه أبين البحري الأصيل، حيث يبدأ النهار مع عودة القوارب محملة بصيد الخليج.",
-      "image": "",
+      "image": "https://www.alayyam.info/uploads/content/2011/8E0Y8BVL-M2FNCM-979B/2.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://www.alayyam.info/uploads/content/2011/8E0Y8BVL-M2FNCM-979B/2.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "صحيفة الأيام",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.alayyam.info/news/8E0Y8BVL-M2FNCM-979B",
+          "title": "قوارب الصيد وساحل مدينة شقرة، أبين",
+          "url": "https://www.alayyam.info/uploads/content/2011/8E0Y8BVL-M2FNCM-979B/2.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.35583,
       "lng": 45.69972,
@@ -10811,10 +10809,6 @@
           "url": "https://yemen-nic.info/gover/althalea/tursm/"
         },
         {
-          "title": "جبن مدينة الملوك",
-          "url": "https://www.alndaa.net/3924/cheese-city-kings-civilization-verge-extinction"
-        },
-        {
           "title": "المدرسة المنصورية بجبن",
           "url": "https://alayyam.info/news/2DAP9MO0-A4F73F"
         }
@@ -11049,20 +11043,10 @@
       "city": "محافظة صنعاء",
       "shortDescription": "قرية على منصة حجر رملي أحمر في حراز تشرف على نحو عشرين قرية ومدرجات، فيها ضريح حاتم محيي الدين.",
       "description": "تقع الحطيب في مديرية مناخة بمحافظة صنعاء، نحو 90 كم غرب مدينة صنعاء، مبنية على منصة حجر رملي أحمر وتشرف على نحو عشرين قرية ومدرجات حراز، وسكانها 65 نسمة فقط في تعداد 2004.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Al_Hutayb_in_the_Haraz_region_of_Yemen%2C_the_home_and_final_resting_place_of_the_3rd_Dai_Syedna_Hatim_Mohiyuddin.jpg",
+      "image": "",
       "imageSource": "https://commons.wikimedia.org/w/index.php?curid=151098899",
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/b/b2/Al_Hutayb_in_the_Haraz_region_of_Yemen%2C_the_home_and_final_resting_place_of_the_3rd_Dai_Syedna_Hatim_Mohiyuddin.jpg"
-      ],
-      "imageCredits": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Al_Hutayb_in_the_Haraz_region_of_Yemen%2C_the_home_and_final_resting_place_of_the_3rd_Dai_Syedna_Hatim_Mohiyuddin.jpg",
-          "title": "Al Hutayb Haraz",
-          "author": "Thilsebatti",
-          "license": "CC0 1.0",
-          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=151098899"
-        }
-      ],
+      "images": [],
+      "imageCredits": [],
       "mapUrl": "",
       "lat": 15.08,
       "lng": 43.71,
@@ -11850,10 +11834,28 @@
       "city": "المحويت",
       "shortDescription": "سلسلة خضراء ضبابية غرب المحويت بارتفاع نحو 2490م، مدرجات وشلالات وحصون وقرى.",
       "description": "حفاش سلسلة جبلية ومديرية غرب مدينة المحويت بنحو 45 كم، ارتفاع جبلها نحو 2490م، خضرة وضباب ومدرجات وواحات وشلالات ومنحدرات بركانية، وقرى منها الصفقين بسوقها وعزان في الذاري.",
-      "image": "",
+      "image": "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc04ff_%D8%A7%D9%84%D9%85%D8%AD%D9%88%D9%8A%D8%AA-%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B5%D9%84%D9%88%D9%8A-%20%D8%AE%D9%8A%D9%88%D8%B7.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc04ff_%D8%A7%D9%84%D9%85%D8%AD%D9%88%D9%8A%D8%AA-%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B5%D9%84%D9%88%D9%8A-%20%D8%AE%D9%8A%D9%88%D8%B7.jpg",
+        "https://yemendiscover.com/wp-content/uploads/2023/11/%D8%AD%D9%81%D8%A7%D8%B4-1-600x400.png.webp"
+      ],
+      "imageCredits": [
+        {
+          "author": "محمد الصلوي عبر منصة خيوط",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.khuyut.net/blog/huffash",
+          "title": "حفاش، المحويت",
+          "url": "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc04ff_%D8%A7%D9%84%D9%85%D8%AD%D9%88%D9%8A%D8%AA-%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B5%D9%84%D9%88%D9%8A-%20%D8%AE%D9%8A%D9%88%D8%B7.jpg"
+        },
+        {
+          "author": "اكتشف اليمن (Yemen Discover)",
+          "license": "بإذن المصور",
+          "pageUrl": "https://yemendiscover.com/",
+          "title": "جبل حفاش، المحويت",
+          "url": "https://yemendiscover.com/wp-content/uploads/2023/11/%D8%AD%D9%81%D8%A7%D8%B4-1-600x400.png.webp"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.3747,
       "lng": 43.4265,
@@ -12143,10 +12145,20 @@
       "city": "حجة",
       "shortDescription": "مدينة جبلية شرق حجة عُرفت تاريخياً بكحلان تاج الدين، يتوّجها حصن على امتداد صخري منيع.",
       "description": "تقع كحلان عفار شرق مدينة حجة ويفصل بينهما وادي شرس، عند الطرف الجنوبي لسلسلة جبال عفار، وارتفاع المدينة نحو 2,368 متراً. فيها حصن كحلان عفار والجامع الكبير وأسواق ومدرجات زراعية وحرف كالكوافي الخيزران والأواني الحجرية والفخارية.",
-      "image": "",
+      "image": "https://austria-forum.org/attach/Geography/Asia/Yemen/Pictures/Yemen/Kuchlan_1/HH-VO-IS-07-255_Kuchlan.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://austria-forum.org/attach/Geography/Asia/Yemen/Pictures/Yemen/Kuchlan_1/HH-VO-IS-07-255_Kuchlan.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "Austria-Forum (HH-VO-IS)",
+          "license": "بإذن المصور",
+          "pageUrl": "https://austria-forum.org/af/Geography/Asia/Yemen/Pictures/Yemen/Kuchlan_1",
+          "title": "كحلان عفار، حجة",
+          "url": "https://austria-forum.org/attach/Geography/Asia/Yemen/Pictures/Yemen/Kuchlan_1/HH-VO-IS-07-255_Kuchlan.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.755,
       "lng": 43.697,
@@ -12380,10 +12392,36 @@
       "city": "حجة",
       "shortDescription": "جزر في البحر الأحمر قبالة ميدي بشعاب مرجانية ومصائد غنية وكثبان رملية.",
       "description": "تتبع مديرية ميدي جزر عديدة، أبرزها ذو حراب غرب المدينة بمساحة 4.56 كم2 محاطة بالشعاب المرجانية، وبكلان بمساحة 7.6 كم2 المأهولة بسكان يعملون بالصيد وفيها محطة تحلية، والدويمة الطويلة الموازية للساحل على بعد نحو 300 متر من شاطئ ميدي بطول 7 كم وعرض 1 كم وكثبان تصل إلى 5 أمتار. الأرقام والمسافات بحسب المصادر المحلية وتختلف في بعضها.",
-      "image": "",
+      "image": "https://reefyemen.net/wp-content/uploads/2026/09/2026-09-13-00-29-26_259366-683x1024.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://reefyemen.net/wp-content/uploads/2026/09/2026-09-13-00-29-26_259366-683x1024.jpg",
+        "https://yemendiscover.com/wp-content/uploads/2023/10/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1-%D8%B0%D9%88-%D8%AD%D8%B1%D8%A7%D8%A8-1.png.webp",
+        "https://yemenfuture.net/upimgs/images/YF2021-02-22-9554.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "عبد الرحمن الغابري عبر ريف اليمن",
+          "license": "بإذن المصور",
+          "pageUrl": "https://reefyemen.net/",
+          "title": "جزيرة بكلان، ميدي، حجة",
+          "url": "https://reefyemen.net/wp-content/uploads/2026/09/2026-09-13-00-29-26_259366-683x1024.jpg"
+        },
+        {
+          "author": "اكتشف اليمن (Yemen Discover)",
+          "license": "بإذن المصور",
+          "pageUrl": "https://yemendiscover.com/marine-islands/",
+          "title": "جزيرة ذو حراب، ميدي، حجة",
+          "url": "https://yemendiscover.com/wp-content/uploads/2023/10/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1-%D8%B0%D9%88-%D8%AD%D8%B1%D8%A7%D8%A8-1.png.webp"
+        },
+        {
+          "author": "يمن فيوتشر",
+          "license": "بإذن المصور",
+          "pageUrl": "https://yemenfuture.net/photo/16",
+          "title": "جزيرة الدويمة، ميدي، حجة",
+          "url": "https://yemenfuture.net/upimgs/images/YF2021-02-22-9554.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.3,
       "lng": 42.65,
@@ -12426,10 +12464,20 @@
       "city": "حجة",
       "shortDescription": "مدينة تهامية شمالية على طريق التجارة البري، يمر بها وادي حرض نحو الساحل.",
       "description": "حرض من أهم مدن محافظة حجة في سهل تهامة الشمالي، ومركز مديرية واسعة بلغ سكانها 93,523 نسمة في تعداد 2004. يمر بها وادي حرض النازل من جبال وشحة وقارة نحو ميدي والساحل، وكانت على طرق القوافل والتجارة البرية شمالاً، وفي نطاقها عيون حارة بحسب مصادر السياحة.",
-      "image": "",
+      "image": "https://yemenat.net/wp-content/uploads/2015/12/%D8%AD%D8%B1%D8%B6.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://yemenat.net/wp-content/uploads/2015/12/%D8%AD%D8%B1%D8%B6.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "يمنات",
+          "license": "بإذن المصور",
+          "pageUrl": "https://yemenat.net/archives/198988",
+          "title": "مدخل مدينة حرض، حجة",
+          "url": "https://yemenat.net/wp-content/uploads/2015/12/%D8%AD%D8%B1%D8%B6.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.404,
       "lng": 43.077,
@@ -12752,10 +12800,20 @@
       "city": "صعدة",
       "shortDescription": "قلعة على جبل جنوب مدينة صعدة ضمن حصون حراسة المدينة التاريخية.",
       "description": "تقع قلعة السنارة جنوب مدينة صعدة على بعد نحو 15 كم بحسب المصادر المحلية، على جبل في وادي العبدين، وتعد من أهم قلاع المحافظة. كانت ضمن حصون خارج المدينة القديمة لحراستها مع حصون الصمع وترمس والعبلاء.",
-      "image": "",
+      "image": "https://www.saba.ye/storage/larage/163837518461a79f10a3220.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://www.saba.ye/storage/larage/163837518461a79f10a3220.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "وكالة سبأ",
+          "license": "مصدر حكومي رسمي",
+          "pageUrl": "https://www.saba.ye/ar/print3166246.htm",
+          "title": "قلعة السنارة، صعدة",
+          "url": "https://www.saba.ye/storage/larage/163837518461a79f10a3220.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.81,
       "lng": 43.76,
@@ -13390,7 +13448,7 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+فيرمونت+عدن",
-      "contact": "967777777998",
+      "contact": "",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
@@ -13453,7 +13511,8 @@
       "history": "",
       "architecture": "",
       "significance": "",
-      "facts": []
+      "facts": [],
+      "contactNote": "رقم التواصل قيد التأكيد من الفندق"
     },
     {
       "id": "dream-hotel-aden",
@@ -13463,10 +13522,28 @@
       "city": "عدن",
       "short": "المنصورة، ريمي، كورنيش المحافظ",
       "description": "فندق الأحلام في المنصورة بمنطقة ريمي على كورنيش المحافظ، غرف وأجنحة وشقق فندقية مفروشة مطلة على الكورنيش. بريد التواصل: info@dreamhoteladen.com",
-      "image": "",
-      "images": [],
+      "image": "https://safariy.com/public/assets/imgs/hotels/galary/1786523246_6c16bcef8827f339471a.jpg",
+      "images": [
+        "https://safariy.com/public/assets/imgs/hotels/galary/1786523246_6c16bcef8827f339471a.jpg",
+        "https://safariy.com/public/assets/imgs/hotels/imgs/1786523246_d5cd3f3682439f69e257.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "فندق الأحلام عدن عبر Safari Daleelcom",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://safariy.com/ar/hotel_detail/12",
+          "title": "فندق الأحلام عدن",
+          "url": "https://safariy.com/public/assets/imgs/hotels/galary/1786523246_6c16bcef8827f339471a.jpg"
+        },
+        {
+          "author": "فندق الأحلام عدن عبر Safari Daleelcom",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://safariy.com/ar/hotel_detail/12",
+          "title": "فندق الأحلام عدن ليلاً",
+          "url": "https://safariy.com/public/assets/imgs/hotels/imgs/1786523246_d5cd3f3682439f69e257.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -13541,10 +13618,8 @@
       "city": "إب",
       "short": "شارع الثلاثين مقابل جامعة العلوم والتكنولوجيا",
       "description": "فندق مضياف العرب في شارع الثلاثين بإب مقابل جامعة العلوم والتكنولوجيا، قريب من مدينة إب القديمة ومنتزه مشورة. بريد التواصل: info@midyafarab.com",
-      "image": "https://img5.glotels.com/622/368/122326186796223687.jpg",
-      "images": [
-        "https://img4.glotels.com/222/368/122325909332223687.jpg"
-      ],
+      "image": "",
+      "images": [],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
       "imageCredits": [
         {
@@ -13708,7 +13783,7 @@
       "city": "إب",
       "short": "شارع الثلاثين جوار الجامعة الماليزية",
       "description": "فندق هلتون إب في شارع الثلاثين جوار الجامعة الماليزية، قريب من مدينة إب القديمة. الاسم محلي ولا دليل على تبعية لسلسلة هيلتون العالمية. بريد التواصل: hltonibb@gmail.com",
-      "image": "https://img5.glotels.com/968/657/524469919686576.jpg",
+      "image": "",
       "images": [],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
       "imageCredits": [
@@ -13769,12 +13844,8 @@
       "city": "إب",
       "short": "الدائري الغربي أمام سور الجامعة، جوار مطاعم الدار",
       "description": "فندق توب إبروتيل السياحي في الدائري الغربي بإب، قريب من مدينة إب القديمة وجبل بعدان.",
-      "image": "https://img3.glotels.com/303/378/1060400543033787.jpg",
-      "images": [
-        "https://img3.glotels.com/110/444/1013027261104449.jpg",
-        "https://img5.glotels.com/623/168/995088286231680.jpg",
-        "https://img5.glotels.com/298/310/994240692983106.jpg"
-      ],
+      "image": "",
+      "images": [],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
       "imageCredits": [
         {
@@ -13850,10 +13921,8 @@
       "city": "إب",
       "short": "المعاين، جولة المنصوب (الخط الدائري)",
       "description": "فندق إكليل بارك في منطقة المعاين بجولة المنصوب على الخط الدائري بإب، افتُتح في 24 يونيو 2023، قريب من مدينة إب القديمة.",
-      "image": "https://img5.glotels.com/227/545/975196382275453.jpg",
-      "images": [
-        "https://img4.glotels.com/880/038/943280418800383.jpg"
-      ],
+      "image": "",
+      "images": [],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
       "imageCredits": [
         {
@@ -13872,7 +13941,7 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://maps.app.goo.gl/9n9msnWRZRqN7LWBA",
-      "contact": "967777795533",
+      "contact": "",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
@@ -13912,7 +13981,8 @@
       "history": "",
       "architecture": "",
       "significance": "",
-      "facts": []
+      "facts": [],
+      "contactNote": "رقم التواصل قيد التأكيد من الفندق"
     }
   ]
 }

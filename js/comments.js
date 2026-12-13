@@ -196,7 +196,7 @@
   var REASON_TEXT = {
     "signed-out": "سجّل دخولك من الأعلى لتكتب تعليقاً باسمك.",
     "expired": "انتهت جلستك؛ سجّل دخولك من جديد لتكتب تعليقاً.",
-    "not-favorite": "اضغط القلب ♥ على هذا المعلم أولاً، ثم اكتب تعليقك."
+    "not-favorite": "اضغط القلب ♥ على هذا المكان أولاً، ثم اكتب تعليقك."
   };
 
   /* Mount the comments section for one place into `container`.
@@ -233,13 +233,13 @@
     function listHtml() {
       if (!configured) {
         return '<p class="comments-note">التعليقات قيد التجهيز، وستظهر هنا ' +
-          "تعليقات الزوار الذين شاهدوا هذا المعلم عند تفعيل خدمة الدخول.</p>";
+          "تعليقات الزوار الذين شاهدوا هذا المكان عند تفعيل خدمة الدخول.</p>";
       }
       if (loadError) return '<p class="comments-note">' + escapeHtml(loadError) + "</p>";
       if (comments === null) return '<p class="comments-note">جارٍ تحميل التعليقات…</p>';
       if (!comments.length) {
         return '<p class="comments-note">لا تعليقات بعد. كن أول من يشارك ' +
-          "انطباعه عن هذا المعلم.</p>";
+          "انطباعه عن هذا المكان.</p>";
       }
       var session = currentSession();
       var myId = session && session.user ? session.user.id : "";
@@ -287,7 +287,7 @@
             '" aria-label="' + n + ' نجوم">★</button>';
         }).join("") + "</span></div>" +
         '<textarea id="commentBody" rows="3" maxlength="' + MAX_LENGTH + '" ' +
-          'placeholder="شارك انطباعك عن هذا المعلم…"></textarea>' +
+          'placeholder="شارك انطباعك عن هذا المكان…"></textarea>' +
         '<div class="comment-form-row">' +
           '<span class="comment-status" id="commentStatus" role="status"></span>' +
           '<button type="submit" class="btn small" id="commentSubmit">نشر التعليق</button>' +
