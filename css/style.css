@@ -885,3 +885,21 @@ a.source-badge:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(
 .comment-stars .star { color:#d8c9a8; font-size:17px; }
 .comment-stars .star.on { color:#e8a812; }
 .comments-average { display:flex; align-items:center; gap:8px; font-weight:600; margin:8px 0; }
+
+/* Admin panel: tidy square tiles */
+.admin-shortcuts { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0; }
+.admin-shortcut { aspect-ratio:1; border-radius:18px; background:var(--paper); border:1.5px solid var(--line);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
+  color:var(--brown-dark); font-weight:700; text-decoration:none; font-size:.92rem; text-align:center; padding:8px; }
+.admin-shortcut .ic { width:46px; height:46px; border-radius:14px; display:grid; place-items:center;
+  background:linear-gradient(145deg,#e9c46a,#c9972f); font-size:24px; }
+.admin-list { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.admin-item { flex-direction:column; align-items:stretch; padding:0; overflow:hidden; border-radius:16px; }
+.admin-item .thumb, .admin-item img { width:100% !important; height:92px !important; object-fit:cover; border-radius:0 !important; }
+.admin-item .info { padding:8px 10px 0; }
+.admin-item .info b { font-size:.9rem; display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.admin-item .gallery-strip { display:none; }
+.admin-item .row-actions { padding:8px; }
+.admin-item .row-actions .btn { flex:1; justify-content:center; padding:6px 2px; font-size:.8rem; }
+.panel { border-radius:20px; }
+@media (max-width:560px){ .admin-list{grid-template-columns:repeat(2,1fr);} .admin-shortcuts{grid-template-columns:repeat(4,1fr);} }

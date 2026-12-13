@@ -42,7 +42,14 @@
       لنشرها للجميع: اضغط زر <strong>«تصدير البيانات JSON»</strong> ثم ارفع الملف المُصدَّر إلى مستودع GitHub بدل ملف <code>data/places.json</code>، أو أرسله للمساعد ليرفعه عنك.
     </div>
 
-    <section class="panel">
+    <nav class="admin-shortcuts" aria-label="أقسام لوحة المسؤول">
+      <a class="admin-shortcut" href="#addPanel"><span class="ic">➕</span>إضافة</a>
+      <a class="admin-shortcut" href="#listPanel"><span class="ic">🏛️</span>الأماكن</a>
+      <a class="admin-shortcut" href="#analyticsPanel"><span class="ic">📊</span>الإحصائيات</a>
+      <a class="admin-shortcut" href="#dataPanel"><span class="ic">💾</span>البيانات</a>
+    </nav>
+
+    <section class="panel" id="dataPanel">
       <h2>البيانات</h2>
       <p class="hint" id="sourceHint">جارٍ تحميل البيانات…</p>
       <div class="toolbar">
@@ -66,7 +73,7 @@
       </div>
     </section>
 
-    <section class="panel">
+    <section class="panel" id="addPanel">
       <h2 id="formTitle">إضافة مكان جديد</h2>
       <p class="hint">الحقول المعلّمة بـ <span class="req">*</span> مطلوبة. يمكنك رفع الصور من جهازك أو استخدام روابط صور، والخريطة والتواصل اختيارية.</p>
       <form id="placeForm" novalidate>
@@ -207,7 +214,7 @@
       </form>
     </section>
 
-    <section class="panel">
+    <section class="panel" id="listPanel">
       <h2>الأماكن والفنادق الحالية</h2>
       <p class="hint">اضغط «تعديل» لتحميل العنصر في النموذج أعلاه، أو «حذف» لإزالته. كل تغيير يُحفظ فوراً في هذا الجهاز.</p>
       <div class="search-box" style="box-shadow:none;border:1.5px solid var(--line)">
