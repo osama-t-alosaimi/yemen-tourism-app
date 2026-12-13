@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 17,
+  "dataVersion": 18,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -74,7 +74,24 @@
       "architecture": "",
       "significance": "",
       "facts": [],
-      "googleRating": "4.2 من 5 (355 مراجعة)"
+      "googleRating": "4.2 من 5 (355 مراجعة)",
+      "starRating": 5,
+      "amenities": [
+        "واي فاي",
+        "فطور",
+        "موقف سيارات",
+        "مسبح خارجي",
+        "صالة رياضية",
+        "سبا",
+        "مطعم",
+        "غسيل ملابس"
+      ],
+      "nearestLandmark": {
+        "id": "al-bakiriyya-mosque",
+        "name": "جامع البكيرية",
+        "distanceKm": 1.8
+      },
+      "shortDescription": "فندق خمس نجوم في ظهر حمير قرب سعوان، شارع نشوان الحميري"
     },
     {
       "id": "old-sanaa",

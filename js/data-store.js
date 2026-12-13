@@ -65,6 +65,14 @@ function normalizePlace(raw, index) {
     bookingStartDate: /^\d{4}-\d{2}-\d{2}$/.test(rawBookingDate) ? rawBookingDate : "",
     bookingStatus: String(p.bookingStatus || "").trim(),
     googleRating: String(p.googleRating || "").trim(),
+    starRating: Math.min(5, Math.max(0, Number(p.starRating) || 0)),
+    amenities: (Array.isArray(p.amenities) ? p.amenities : String(p.amenities || "").split(/[,\n]/))
+      .map((a) => String(a || "").trim()).filter(Boolean),
+    nearestLandmark: p.nearestLandmark && typeof p.nearestLandmark === "object"
+      ? { id: String(p.nearestLandmark.id || "").trim(),
+          name: String(p.nearestLandmark.name || "").trim(),
+          distanceKm: Number(p.nearestLandmark.distanceKm) || null }
+      : { id: "", name: String(p.nearestLandmark || "").trim(), distanceKm: null },
     rooms: (Array.isArray(p.rooms) ? p.rooms : [])
       .map((r) => ({
         name: String((r && r.name) || "").trim(),

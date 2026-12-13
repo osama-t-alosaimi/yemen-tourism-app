@@ -197,6 +197,19 @@
             <label for="fBookingStartDate">تاريخ بداية الحجز</label>
             <input id="fBookingStartDate" type="date">
           </div>
+          <div class="field hotel-field hidden">
+            <label for="fStarRating">تصنيف النجوم</label>
+            <input id="fStarRating" type="number" min="0" max="5" step="1" placeholder="5">
+          </div>
+          <div class="field hotel-field hidden">
+            <label for="fGoogleRating">تقييم جوجل</label>
+            <input id="fGoogleRating" type="text" placeholder="4.2 من 5 (355 مراجعة)">
+          </div>
+          <div class="field full hotel-field hidden">
+            <label for="fAmenities">مرافق وخدمات الفندق (سطر لكل مرفق)</label>
+            <textarea id="fAmenities" rows="4" placeholder="واي فاي&#10;فطور&#10;مسبح خارجي&#10;موقف سيارات"></textarea>
+            <div class="sub">أدخل المرافق المؤكدة فقط؛ تظهر بأيقونات في البطاقة وصفحة الفندق.</div>
+          </div>
           <div class="field full">
             <label for="fRooms">غرف وشقق الفندق (سطر لكل غرفة: الاسم | السعر | السعة | متاحة أو محجوزة)</label>
             <textarea id="fRooms" rows="4" placeholder="غرفة مزدوجة | 20000 | شخصان | متاحة&#10;شقة عائلية | 45000 | 5 أشخاص | محجوزة"></textarea>
@@ -244,7 +257,7 @@
         ["الأساسيات", ["fName", "fType", "fCategory", "fCity", "fShort"]],
         ["الوصف والتاريخ", ["fDesc", "fFounded", "fHistory", "fArchitecture", "fSignificance", "fFacts", "fSources"]],
         ["الصور", ["fPhotoFiles", "fImage", "fImages", "fImageSource"]],
-        ["الفندق والخريطة والتواصل", ["fMapUrl", "fContact", "fPrice", "fCurrency", "fBookingStatus", "fBookingStartDate", "fRooms", "fLat", "fLng"]]
+        ["الفندق والخريطة والتواصل", ["fMapUrl", "fContact", "fPrice", "fCurrency", "fBookingStatus", "fBookingStartDate", "fStarRating", "fGoogleRating", "fAmenities", "fRooms", "fLat", "fLng"]]
       ];
       groups.forEach(function (g, idx) {
         var details = document.createElement("details");

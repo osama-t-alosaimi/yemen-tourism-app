@@ -86,8 +86,33 @@
         <button type="button" class="chip" data-sort="priceAsc">السعر: من الأقل</button>
         <button type="button" class="chip" data-sort="priceDesc">السعر: من الأعلى</button>
         <button type="button" class="chip" data-sort="nearest">الأقرب إليك</button>
+        <button type="button" class="chip" data-sort="rating">الأعلى تقييماً</button>
       </nav>
-      <div class="grid" id="hotelsGrid"></div>
+      <div class="hotel-filters" aria-label="فلاتر الفنادق">
+        <label>الحد الأقصى للسعر
+          <select id="hotelMaxPrice">
+            <option value="">كل الأسعار</option><option value="50">حتى 50</option>
+            <option value="100">حتى 100</option><option value="150">حتى 150</option>
+            <option value="250">حتى 250</option>
+          </select>
+        </label>
+        <label>تقييم جوجل
+          <select id="hotelMinRating">
+            <option value="">كل التقييمات</option><option value="4">4 فأكثر</option>
+            <option value="4.5">4.5 فأكثر</option>
+          </select>
+        </label>
+        <label>مرفق مهم
+          <select id="hotelAmenity">
+            <option value="">كل المرافق</option><option value="واي فاي">واي فاي</option>
+            <option value="فطور">فطور</option><option value="مسبح">مسبح</option>
+            <option value="موقف">موقف سيارات</option><option value="مطعم">مطعم</option>
+            <option value="سبا">سبا</option>
+          </select>
+        </label>
+        <button type="button" class="btn ghost small" id="hotelFiltersReset">إعادة تعيين</button>
+      </div>
+      <div class="grid hotels-grid" id="hotelsGrid"></div>
       <div class="empty hidden" id="hotelsEmpty">لا توجد فنادق مضافة بعد، وستظهر هنا عند توفرها.</div>
     </section>
   </main>

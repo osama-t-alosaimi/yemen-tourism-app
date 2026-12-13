@@ -51,6 +51,9 @@ const els = {
     bookingStatus: document.getElementById("fBookingStatus"),
     bookingStartDate: document.getElementById("fBookingStartDate"),
     rooms: document.getElementById("fRooms"),
+    starRating: document.getElementById("fStarRating"),
+    googleRating: document.getElementById("fGoogleRating"),
+    amenities: document.getElementById("fAmenities"),
     founded: document.getElementById("fFounded"),
     history: document.getElementById("fHistory"),
     architecture: document.getElementById("fArchitecture"),
@@ -333,6 +336,9 @@ function fillForm(place) {
   els.f.currency.value = place.currency || "";
   els.f.bookingStatus.value = place.bookingStatus || "";
   els.f.bookingStartDate.value = place.bookingStartDate || "";
+  els.f.starRating.value = place.starRating || "";
+  els.f.googleRating.value = place.googleRating || "";
+  els.f.amenities.value = (place.amenities || []).join("\n");
   els.f.rooms.value = (place.rooms || []).map((r) =>
     [r.name, r.price || "", r.capacity || "", r.available === false ? "محجوزة" : "متاحة"].join(" | ")).join("\n");
   syncHotelFields();
@@ -446,6 +452,12 @@ els.form.addEventListener("submit", (event) => {
     currency: type === "hotel" ? els.f.currency.value : "",
     bookingStatus: type === "hotel" ? els.f.bookingStatus.value : "",
     bookingStartDate: type === "hotel" ? els.f.bookingStartDate.value : "",
+    starRating: type === "hotel" ? Number(els.f.starRating.value) || 0 : 0,
+    googleRating: type === "hotel" ? els.f.googleRating.value.trim() : "",
+    amenities: type === "hotel" ? els.f.amenities.value.split("\n")
+      .map((a) => a.trim()).filter(Boolean) : [],
+    nearestLandmark: editingId
+      ? ((places.find((p) => p.id === editingId) || {}).nearestLandmark || null) : null,
     rooms: type === "hotel" ? els.f.rooms.value.split("\n").map((line) => {
       const parts = line.split("|").map((s) => s.trim());
       if (!parts[0]) return null;

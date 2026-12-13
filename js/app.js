@@ -13,6 +13,9 @@ const state = {
   city: ALL_CITIES,
   query: "",
   hotelSort: "featured",
+  hotelMaxPrice: "",
+  hotelMinRating: "",
+  hotelAmenity: "",
   favorites: readFavorites()
 };
 
@@ -84,11 +87,57 @@ function cityRank(city) {
   return idx === -1 ? PRIORITY_CITIES.length : idx;
 }
 
+function googleRatingValue(place) {
+  const match = String(place.googleRating || "").replace(",", ".").match(/\d+(?:\.\d+)?/);
+  return match ? Number(match[0]) : null;
+}
+const AMENITY_ICONS = [
+  [/واي فاي|إنترنت|انترنت/, "📶"], [/فطور|إفطار/, "☕"], [/موقف/, "🅿️"],
+  [/مسبح/, "🏊"], [/رياض|جيم|لياقة/, "🏋️"], [/سبا|ساونا|مساج/, "🧖"],
+  [/مطعم/, "🍽️"], [/غسيل|مغسلة/, "🧺"], [/قاع|مؤتمر|اجتماع/, "🎤"],
+  [/حديقة/, "🌿"], [/تكييف|مكيف/, "❄️"], [/خدمة غرف/, "🛎️"]
+];
+function amenityIcon(name) {
+  const found = AMENITY_ICONS.find(([pattern]) => pattern.test(name));
+  return found ? found[1] : "✓";
+}
+function nearestLandmarkFor(place) {
+  if (place.nearestLandmark && place.nearestLandmark.name) return place.nearestLandmark;
+  if (place.lat == null || place.lng == null) return null;
+  let best = null;
+  state.places.forEach((candidate) => {
+    if (candidate.type !== "place" || candidate.lat == null || candidate.lng == null) return;
+    const rad = Math.PI / 180;
+    const dLat = (candidate.lat - place.lat) * rad;
+    const dLng = (candidate.lng - place.lng) * rad;
+    const a = Math.sin(dLat / 2) ** 2 +
+      Math.cos(place.lat * rad) * Math.cos(candidate.lat * rad) * Math.sin(dLng / 2) ** 2;
+    const distanceKm = 12742 * Math.asin(Math.sqrt(a));
+    if (!best || distanceKm < best.distanceKm) {
+      best = { id: candidate.id, name: candidate.name, distanceKm };
+    }
+  });
+  return best;
+}
+function nearestLandmarkLabel(place) {
+  const nearest = nearestLandmarkFor(place);
+  if (!nearest) return "";
+  const distance = nearest.distanceKm == null ? "" :
+    " · " + Number(nearest.distanceKm).toLocaleString("ar", { maximumFractionDigits: 1 }) + " كم";
+  return "🏛️ أقرب معلم: " + nearest.name + distance;
+}
+
 function filteredPlaces() {
   const results = state.places.filter((p) => {
     if (p.type !== sectionType()) return false;
     if (!matchesQuery(p)) return false;
     if (state.city !== ALL_CITIES && (p.city || "").trim() !== state.city) return false;
+    if (state.section === "hotels") {
+      if (state.hotelMaxPrice && !(Number(p.pricePerNight) > 0 &&
+          Number(p.pricePerNight) <= Number(state.hotelMaxPrice))) return false;
+      if (state.hotelMinRating && !(googleRatingValue(p) >= Number(state.hotelMinRating))) return false;
+      if (state.hotelAmenity && !(p.amenities || []).some((a) => a.includes(state.hotelAmenity))) return false;
+    }
     if (state.category === "الكل") return true;
     if (state.category === "المفضلة") return isFavorite(p.id);
     return p.category === state.category;
@@ -108,6 +157,12 @@ function filteredPlaces() {
         }
         if (pa != null && pb == null) return -1;
         if (pa == null && pb != null) return 1;
+      }
+      if (hotelSort === "rating") {
+        const ra = googleRatingValue(a.p), rb = googleRatingValue(b.p);
+        if (ra != null && rb != null && ra !== rb) return rb - ra;
+        if (ra != null && rb == null) return -1;
+        if (ra == null && rb != null) return 1;
       }
       if (located || hotelSort === "nearest") {
         const da = window.YemenVisitor.placeDistanceKm(a.p);
@@ -150,6 +205,35 @@ function hotelFactsHtml(place, cssClass) {
     (price ? '<span>💰 ' + escapeHtml(price) + "</span>" : "") +
     (booking ? '<span>🗓️ ' + escapeHtml(booking) + "</span>" : "") +
     "</div>";
+}
+
+function hotelAmenitiesHtml(place, limit) {
+  const amenities = Array.isArray(place.amenities) ? place.amenities : [];
+  if (!amenities.length) return "";
+  const shown = limit ? amenities.slice(0, limit) : amenities;
+  const more = limit && amenities.length > limit
+    ? '<span class="amenity-chip more">+' + (amenities.length - limit) + "</span>" : "";
+  return '<div class="amenity-list">' + shown.map((name) =>
+    '<span class="amenity-chip"><span aria-hidden="true">' + amenityIcon(name) +
+    "</span>" + escapeHtml(name) + "</span>").join("") + more + "</div>";
+}
+function hotelSummaryHtml(place) {
+  if (place.type !== "hotel") return "";
+  const rating = googleRatingValue(place);
+  const nearest = nearestLandmarkLabel(place);
+  const stars = place.starRating ? "★".repeat(place.starRating) : "";
+  return '<section class="hotel-summary">' +
+    (rating != null ? '<div class="google-rating-badge"><strong>' +
+      rating.toLocaleString("ar", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) +
+      '</strong><span>تقييم جوجل<br>' + escapeHtml(place.googleRating) + "</span></div>" : "") +
+    '<div class="hotel-summary-main">' +
+      (stars ? '<span class="hotel-stars" aria-label="' + place.starRating + ' نجوم">' + stars + "</span>" : "") +
+      (nearest ? '<span>' + escapeHtml(nearest) + "</span>" : "") +
+      (place.shortDescription ? '<span>' + escapeHtml(place.shortDescription) + "</span>" : "") +
+    "</div></section>" +
+    (place.amenities && place.amenities.length
+      ? '<section class="hotel-amenities"><h3>المرافق والخدمات</h3>' +
+        hotelAmenitiesHtml(place) + "</section>" : "");
 }
 
 /* Hotel rooms/units: each room has its own price and availability,
@@ -232,6 +316,29 @@ function mountBooking(place) {
 
 function cardHtml(place) {
   const fav = isFavorite(place.id);
+  if (place.type === "hotel") {
+    const price = hotelPriceLabel(place);
+    const rating = googleRatingValue(place);
+    const nearest = nearestLandmarkLabel(place);
+    return '<article class="card hotel-card" data-id="' + escapeHtml(place.id) +
+      '" tabindex="0" role="button" aria-label="' + escapeHtml(place.name) + '">' +
+      mediaHtml(place, "card-media hotel-card-media", 900) +
+      '<span class="badge">فندق</span>' +
+      (rating != null ? '<span class="hotel-card-rating">★ ' +
+        rating.toLocaleString("ar", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) +
+        "<small>جوجل</small></span>" : "") +
+      '<button class="fav-btn' + (fav ? " is-fav" : "") + '" data-fav="' + escapeHtml(place.id) +
+        '" aria-label="المفضلة" title="المفضلة">' + (fav ? "♥" : "♡") + "</button>" +
+      '<div class="hotel-card-body"><div class="hotel-card-title"><h3>' + escapeHtml(place.name) + "</h3>" +
+      (place.starRating ? '<span class="hotel-stars">' + "★".repeat(place.starRating) + "</span>" : "") + "</div>" +
+      '<span class="hotel-card-city">📍 ' + escapeHtml(place.city) + "</span>" +
+      (nearest ? '<span class="hotel-card-nearest">' + escapeHtml(nearest) + "</span>" : "") +
+      hotelAmenitiesHtml(place, 4) +
+      '<div class="hotel-card-foot"><span>' +
+        (place.rooms && place.rooms.length ? "🛏️ " + place.rooms.length + " أنواع غرف" : "تفاصيل الإقامة") +
+        '</span><strong>' + escapeHtml(price || "السعر عند التواصل") + "</strong></div>" +
+      "</div></article>";
+  }
   const badge = place.type === "hotel" ? "فندق" : place.category;
   const price = place.type === "hotel" ? hotelPriceLabel(place) : "";
   return (
@@ -404,11 +511,18 @@ function galleryPageHtml(place) {
     ? '<button type="button" class="gallery-arrow prev" id="galleryPrev" aria-label="الصورة السابقة">›</button>' +
       '<button type="button" class="gallery-arrow next" id="galleryNext" aria-label="الصورة التالية">‹</button>'
     : "";
+  const thumbs = images.length > 1
+    ? '<div class="gallery-thumbs" aria-label="معرض الصور">' + images.map((src, i) =>
+        '<button type="button" class="gallery-thumb' + (i === 0 ? " active" : "") +
+        '" data-thumb="' + i + '" aria-label="عرض الصورة ' + (i + 1) + '">' +
+        '<img src="' + escapeHtml(imageAtWidth(src, 240)) + '" alt="" loading="lazy" decoding="async">' +
+        "</button>").join("") + "</div>"
+    : "";
   return '<div class="detail-gallery">' +
     '<div class="detail-gallery-track" id="galleryTrack" dir="ltr">' + slides + "</div>" +
     arrows +
     '<span class="gallery-counter" id="galleryCounter">1 / ' + images.length + "</span>" +
-    dots + "</div>";
+    dots + "</div>" + thumbs;
 }
 
 function creditsHtml(place) {
@@ -497,6 +611,7 @@ function openDetails(place) {
           ? '<span class="meta-pill">' + escapeHtml(window.YemenVisitor.distanceLabel(place)) + "</span>" : "") +
       "</div>" +
       '<p class="details-desc">' + escapeHtml(place.description) + "</p>" +
+      hotelSummaryHtml(place) +
       hotelFactsHtml(place, "hotel-facts details-facts") +
       hotelRoomsHtml(place) +
       '<div class="details-actions">' +
@@ -555,13 +670,16 @@ function openDetails(place) {
     const total = placeImages(place).length;
     const counter = document.getElementById("galleryCounter");
     const dots = els.detailPage.querySelectorAll(".gallery-dot");
+    const thumbs = els.detailPage.querySelectorAll(".gallery-thumb");
     const goTo = (i) => track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
     track.addEventListener("scroll", () => {
       const i = Math.min(total - 1, Math.max(0, Math.round(track.scrollLeft / track.clientWidth)));
       if (counter) counter.textContent = (i + 1) + " / " + total;
       dots.forEach((d, di) => d.classList.toggle("active", di === i));
+      thumbs.forEach((d, di) => d.classList.toggle("active", di === i));
     }, { passive: true });
     dots.forEach((d) => d.addEventListener("click", () => goTo(Number(d.dataset.dot))));
+    thumbs.forEach((d) => d.addEventListener("click", () => goTo(Number(d.dataset.thumb))));
     const prev = document.getElementById("galleryPrev");
     const next = document.getElementById("galleryNext");
     const current = () => Math.round(track.scrollLeft / track.clientWidth);
@@ -596,6 +714,20 @@ if (hotelSortEl) hotelSortEl.addEventListener("click", (event) => {
   state.hotelSort = btn.dataset.sort;
   hotelSortEl.querySelectorAll(".chip").forEach((c) =>
     c.classList.toggle("active", c === btn));
+  render();
+});
+
+[["hotelMaxPrice", "hotelMaxPrice"], ["hotelMinRating", "hotelMinRating"],
+ ["hotelAmenity", "hotelAmenity"]].forEach(([id, key]) => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener("change", () => { state[key] = el.value; render(); });
+});
+const hotelFiltersReset = document.getElementById("hotelFiltersReset");
+if (hotelFiltersReset) hotelFiltersReset.addEventListener("click", () => {
+  state.hotelMaxPrice = ""; state.hotelMinRating = ""; state.hotelAmenity = "";
+  ["hotelMaxPrice", "hotelMinRating", "hotelAmenity"].forEach((id) => {
+    const el = document.getElementById(id); if (el) el.value = "";
+  });
   render();
 });
 
