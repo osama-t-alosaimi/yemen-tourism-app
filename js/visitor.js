@@ -156,7 +156,31 @@
   }
 
   /* ---------- What's-new notifications ---------- */
+  /* App notification chime (synthesized, inspired by the tone the
+     owner chose: https://youtu.be/ByNW04d97PI). */
+  function playNotificationChime() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      const ctx = new AC();
+      [1318.5, 1760].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.0001, ctx.currentTime + i * 0.18);
+        gain.gain.exponentialRampToValueAtTime(0.25, ctx.currentTime + i * 0.18 + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + i * 0.18 + 0.45);
+        osc.connect(gain).connect(ctx.destination);
+        osc.start(ctx.currentTime + i * 0.18);
+        osc.stop(ctx.currentTime + i * 0.18 + 0.5);
+      });
+    } catch (e) { /* sound is optional */ }
+    try { if (navigator.vibrate) navigator.vibrate([120, 60, 120]); } catch (e) {}
+  }
+
   async function showLocalNotification(title, body) {
+    playNotificationChime();
     if (!("Notification" in window) || Notification.permission !== "granted") return false;
     try {
       if ("serviceWorker" in navigator) {
