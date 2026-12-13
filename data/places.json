@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 15,
+  "dataVersion": 16,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -66,7 +66,8 @@
       "history": "",
       "architecture": "",
       "significance": "",
-      "facts": []
+      "facts": [],
+      "googleRating": "4.2 من 5 (355 مراجعة)"
     },
     {
       "id": "old-sanaa",

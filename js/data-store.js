@@ -64,6 +64,16 @@ function normalizePlace(raw, index) {
     currency: String(p.currency || "").trim(),
     bookingStartDate: /^\d{4}-\d{2}-\d{2}$/.test(rawBookingDate) ? rawBookingDate : "",
     bookingStatus: String(p.bookingStatus || "").trim(),
+    googleRating: String(p.googleRating || "").trim(),
+    rooms: (Array.isArray(p.rooms) ? p.rooms : [])
+      .map((r) => ({
+        name: String((r && r.name) || "").trim(),
+        price: Number(r && r.price) || null,
+        currency: String((r && r.currency) || "").trim(),
+        capacity: String((r && r.capacity) || "").trim(),
+        available: !r || r.available !== false
+      }))
+      .filter((r) => r.name),
     /* Rich landmark content (history sections); hotels leave these empty. */
     founded: String(p.founded || "").trim(),
     history: String(p.history || "").trim(),

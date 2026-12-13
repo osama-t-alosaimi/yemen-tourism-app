@@ -142,8 +142,11 @@ function mediaHtml(place, cssClass, width, srcOverride, imgId) {
 function hotelFactsHtml(place, cssClass) {
   const price = hotelPriceLabel(place);
   const booking = hotelBookingLabel(place);
-  if (!price && !booking) return "";
+  const roomsCount = Array.isArray(place.rooms) ? place.rooms.length : 0;
+  if (!price && !booking && !place.googleRating && !roomsCount) return "";
   return '<div class="' + cssClass + '">' +
+    (place.googleRating ? '<span>⭐ تقييم جوجل: ' + escapeHtml(place.googleRating) + "</span>" : "") +
+    (roomsCount ? '<span>🛏️ ' + roomsCount + " أنواع غرف وشقق</span>" : "") +
     (price ? '<span>💰 ' + escapeHtml(price) + "</span>" : "") +
     (booking ? '<span>🗓️ ' + escapeHtml(booking) + "</span>" : "") +
     "</div>";
