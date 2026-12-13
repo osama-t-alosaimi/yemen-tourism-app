@@ -1,8 +1,73 @@
 {
   "version": 1,
-  "dataVersion": 14,
+  "dataVersion": 15,
   "updatedAt": "2026-12-13",
   "places": [
+    {
+      "id": "sheraton-sanaa",
+      "type": "hotel",
+      "name": "فندق شيراتون صنعاء",
+      "category": "فندق",
+      "city": "صنعاء",
+      "short": "فندق خمس نجوم في ظهر حمير قرب سعوان، شارع نشوان الحميري",
+      "description": "فندق شيراتون صنعاء من أشهر فنادق العاصمة، يقع على تلة ظهر حمير في شارع نشوان الحميري قرب منطقة سعوان، ويطل على مدينة صنعاء. يضم نحو 240 غرفة وجناحاً وقاعات مؤتمرات ومطاعم ومسبحاً وصالة رياضية. عُرف لاحقاً باسم جراند أدرس، وأشار موقعه إلى إغلاق مؤقت للصيانة، فيُرجى تأكيد حالة الحجز والأسعار الحالية مع الفندق مباشرة قبل الوصول.",
+      "image": "",
+      "images": [],
+      "imageSource": "بإذن الفندق — الصور تُضاف من إدارة الفندق",
+      "imageCredits": [],
+      "sources": [
+        {
+          "title": "مجلس الترويج السياحي اليمني",
+          "url": "https://www.yementourism.com/ar/tourism-services-2/hotels/hotel/71-sheraton-sana-a-2"
+        },
+        {
+          "title": "ZenHotels",
+          "url": "https://www.zenhotels.com/hotel/en-us/yemen/sana'a/mid10052623/sheraton_41/"
+        }
+      ],
+      "socialLinks": [],
+      "videos": [],
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton+Sanaa+Hotel",
+      "contact": "9671237500",
+      "pricePerNight": 124,
+      "currency": "$",
+      "bookingStatus": "يُرجى التأكد من الفندق — ورد إغلاق مؤقت للصيانة",
+      "bookingStartDate": "",
+      "rooms": [
+        {
+          "name": "غرفة مفردة تنفيذية",
+          "price": 124,
+          "capacity": "شخص واحد",
+          "available": true
+        },
+        {
+          "name": "غرفة مزدوجة",
+          "price": null,
+          "capacity": "شخصان",
+          "available": true
+        },
+        {
+          "name": "غرفة ثلاثية",
+          "price": null,
+          "capacity": "3 أشخاص",
+          "available": true
+        },
+        {
+          "name": "جناح تنفيذي",
+          "price": null,
+          "capacity": "عائلة",
+          "available": true
+        }
+      ],
+      "lat": 15.369296,
+      "lng": 44.228982,
+      "featured": true,
+      "founded": "",
+      "history": "",
+      "architecture": "",
+      "significance": "",
+      "facts": []
+    },
     {
       "id": "old-sanaa",
       "type": "place",
