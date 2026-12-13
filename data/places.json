@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 16,
+  "dataVersion": 17,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -13,7 +13,7 @@
       "description": "فندق شيراتون صنعاء من أشهر فنادق العاصمة، يقع على تلة ظهر حمير في شارع نشوان الحميري قرب منطقة سعوان، ويطل على مدينة صنعاء. يضم نحو 240 غرفة وجناحاً وقاعات مؤتمرات ومطاعم ومسبحاً وصالة رياضية. عُرف لاحقاً باسم جراند أدرس، وأشار موقعه إلى إغلاق مؤقت للصيانة، فيُرجى تأكيد حالة الحجز والأسعار الحالية مع الفندق مباشرة قبل الوصول.",
       "image": "",
       "images": [],
-      "imageSource": "بإذن الفندق — الصور تُضاف من إدارة الفندق",
+      "imageSource": "بإذن إدارة الفندق كما أكد اسامه 2026-12-13",
       "imageCredits": [],
       "sources": [
         {
@@ -25,7 +25,14 @@
           "url": "https://www.zenhotels.com/hotel/en-us/yemen/sana'a/mid10052623/sheraton_41/"
         }
       ],
-      "socialLinks": [],
+      "socialLinks": [
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/GRANDADDRESSHOTEL",
+          "author": "فندق جراند أدرس (شيراتون سابقاً)",
+          "title": "الصفحة الرسمية وصور الفندق"
+        }
+      ],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton+Sanaa+Hotel",
       "contact": "9671237500",
