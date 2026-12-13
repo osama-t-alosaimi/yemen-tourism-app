@@ -366,7 +366,7 @@
     mount.innerHTML =
       '<div class="smart-search">' +
       "<h3>لم تجد «" + esc(query) + "» في التطبيق بعد؟</h3>" +
-      "<p>ابحث عنه الآن مباشرة، وإذا وجدته أضفه إلى معالمك على هذا الجهاز.</p>" +
+      "<p>ابحث عنه الآن مباشرة، وإذا وجدته اقترح إضافته وسنراجعه ونضيفه بعد التحقق منه.</p>" +
       '<button type="button" class="btn gold" id="smartSearchBtn">🔎 ابحث عنه الآن</button>' +
       '<div id="smartSearchResult" aria-live="polite"></div></div>';
     const btn = mount.querySelector("#smartSearchBtn");
@@ -390,9 +390,8 @@
           '<p class="smart-source">المصدر: <a href="' + esc(hit.pageUrl) +
           '" target="_blank" rel="noopener">ويكيبيديا العربية</a></p>' +
           externalSearchLinks(query) +
-          '<button type="button" class="btn gold" id="smartAddBtn">➕ أضفه لمعالمي</button>' +
-          '<p class="smart-note">الإضافة تحفظه في جهازك أنت فقط ويظهر عندك في التطبيق. ' +
-          "نشره لجميع الزوار يكون عبر لوحة المسؤول وتحديث بيانات التطبيق.</p></article>";
+          '<button type="button" class="btn gold" id="smartAddBtn">➕ اقترح إضافته للتطبيق</button>' +
+          '<p class="smart-note" id="smartSuggestStatus"></p></article>';
         const addBtn = result.querySelector("#smartAddBtn");
         addBtn.addEventListener("click", () => {
           const place = {
@@ -416,10 +415,37 @@
             facts: [], videos: [], socialLinks: [],
             sources: [{ title: "ويكيبيديا العربية – " + hit.title, url: hit.pageUrl }]
           };
-          const added = onAdd(place);
           addBtn.disabled = true;
-          addBtn.textContent = added ? "✓ أُضيف إلى معالمك على هذا الجهاز"
-            : "هذا المعلم موجود عندك أصلاً";
+          addBtn.textContent = "جارٍ إرسال الاقتراح…";
+          const cfg = window.YEMEN_AUTH_CONFIG || {};
+          fetch(String(cfg.SUPABASE_URL || "").replace(/\/$/, "") +
+            "/rest/v1/place_suggestions", {
+            method: "POST",
+            headers: {
+              "apikey": cfg.SUPABASE_ANON_KEY || "",
+              "Content-Type": "application/json",
+              "Prefer": "return=minimal"
+            },
+            body: JSON.stringify({
+              name: hit.title,
+              summary: hit.extract,
+              source_url: hit.pageUrl,
+              image_url: hit.image || null,
+              lat: hit.lat, lng: hit.lng
+            })
+          }).then((res) => {
+            if (!res.ok) throw new Error("suggest failed");
+            onAdd(place);
+            addBtn.textContent = "✓ وصل اقتراحك — قيد المراجعة";
+            const st = result.querySelector("#smartSuggestStatus");
+            if (st) st.textContent =
+              "شكراً لك. سنتحقق من المكان وصوره وتاريخه، وإذا ثبتت صحته نضيفه لجميع الزوار.";
+          }).catch(() => {
+            addBtn.disabled = false;
+            addBtn.textContent = "➕ اقترح إضافته للتطبيق";
+            const st = result.querySelector("#smartSuggestStatus");
+            if (st) st.textContent = "تعذر إرسال الاقتراح الآن، حاول مرة أخرى.";
+          });
         });
       } catch (err) {
         result.innerHTML = '<p class="smart-status">تعذر الجلب الآن (اتصال أو خدمة). ' +
