@@ -159,6 +159,50 @@
       "</h3><p>" + escapeHtml(body) + "</p></section>";
   }
 
+  /* Traditional clothing + famous dishes of the governorate.
+     Data: gov.culture = { clothing: {title,text,photo}, food: {...} }
+     Photos are documented free/permissioned only; credits go to the
+     sources block at the very bottom of the page. */
+  function cultureCardHtml(kindLabel, item) {
+    if (!item || (!item.text && !item.photo)) return "";
+    var photo = item.photo && item.photo.url
+      ? '<figure class="gov-culture-photo"><img src="' +
+        escapeHtml(item.photo.url) + '" alt="' +
+        escapeHtml(item.title || kindLabel) +
+        '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></figure>'
+      : "";
+    return '<article class="gov-culture-card">' + photo +
+      '<div class="gov-culture-body"><span class="gov-culture-kind">' +
+      escapeHtml(kindLabel) + "</span>" +
+      (item.title ? "<h4>" + escapeHtml(item.title) + "</h4>" : "") +
+      (item.text ? "<p>" + escapeHtml(item.text) + "</p>" : "") +
+      "</div></article>";
+  }
+
+  function cultureHtml(gov) {
+    var c = gov.culture;
+    if (!c) return "";
+    var cards = cultureCardHtml("الزي الشعبي", c.clothing) +
+      cultureCardHtml("الأكلات المشهورة", c.food);
+    if (!cards) return "";
+    return '<section class="detail-section gov-culture"><h3>الزي الشعبي والأكلات</h3>' +
+      '<div class="gov-culture-grid">' + cards + "</div></section>";
+  }
+
+  function cultureCredits(gov) {
+    var c = gov.culture || {};
+    return [c.clothing, c.food].filter(function (item) {
+      return item && item.photo && (item.photo.author || item.photo.pageUrl);
+    }).map(function (item) {
+      return {
+        author: item.photo.author || "",
+        license: item.photo.license || "",
+        pageUrl: item.photo.pageUrl || "",
+        title: item.photo.title || item.title || ""
+      };
+    });
+  }
+
   function openProfile(gov) {
     var page = document.getElementById("govPage");
     if (!page) return;
@@ -175,7 +219,7 @@
       : "";
     /* Trusted sources last of all, as small badges. */
     var sources = global.YemenSources
-      ? global.YemenSources.badgesHtml(gov.sources, [])
+      ? global.YemenSources.badgesHtml(gov.sources, cultureCredits(gov))
       : "";
     page.innerHTML =
       '<div class="detail-topbar"><button type="button" class="btn ghost small" id="govBack">→ رجوع</button>' +
@@ -193,6 +237,7 @@
         sectionHtml("المناخ", gov.climate) +
         sectionHtml("التضاريس", gov.terrain) +
         sectionHtml("لمحة تاريخية", gov.history) +
+        cultureHtml(gov) +
         landmarks + facts +
         sectionHtml("ملاحظات الأرقام ومصادرها",
           [gov.population && gov.population.source

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "files": [
     {
       "path": "index.html",
@@ -18,13 +18,13 @@
     },
     {
       "path": "sw.js",
-      "sha256": "c369442c4280c735d613fe077e1cbe20b862f63b4493e2a45d8fcafaa21f3082",
+      "sha256": "4e6097a75f06d5ff0456a1476b146ae69cf8b0b8d3430da9e83e9f9d1d6b76c8",
       "bytes": 5226
     },
     {
       "path": "css/style.css",
-      "sha256": "adc76f64133b2753f2c0f82eab0349cbd9871e2274b67105622e7d8d62b9e8d9",
-      "bytes": 43020
+      "sha256": "52cf648d17739719836c7875c7f1982581f5409843eb8c7a1abef8fef0fc212e",
+      "bytes": 43877
     },
     {
       "path": "js/data-store.js",
@@ -53,13 +53,13 @@
     },
     {
       "path": "js/comments.js",
-      "sha256": "59dff2e3335c2ddeb95eb70525a416008c39c648a1ad95df221ebe63be026413",
+      "sha256": "4546e3ed3643a4bcae5274d41be82c24bfe5a0bb69a9bb34ad4a4eae18e802ee",
       "bytes": 14592
     },
     {
       "path": "js/governorates.js",
-      "sha256": "926c25a9e5e0a43c2d82ef6fbe86174f5bab7529c3c3689812f255b668ee319e",
-      "bytes": 10223
+      "sha256": "129fe8bf456d8324cf3686d36032b1e1d3eb3792cd9ea9c56e68cc2386acde1f",
+      "bytes": 12127
     },
     {
       "path": "js/features.js",
@@ -83,13 +83,13 @@
     },
     {
       "path": "data/places.json",
-      "sha256": "8d044525c4420101b324f601275c473b43b8963c9376794e1dcdc3d0e3bc7767",
-      "bytes": 990417
+      "sha256": "177255b6d78f1718e636f92d411b3c7cdd4f3085053308f537f6769d8e76eda0",
+      "bytes": 993335
     },
     {
       "path": "data/governorates.json",
-      "sha256": "078a6de1edbf876dc72a8266acf9bf483beb3b91183f182c9989dcf24868c7e6",
-      "bytes": 124219
+      "sha256": "4feb94e563fbf648f400ebee6358046786fed41fc5562cadf5250b8e19d942f4",
+      "bytes": 173191
     },
     {
       "path": "icons/icon.svg",

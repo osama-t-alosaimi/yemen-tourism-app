@@ -73,12 +73,44 @@
         {
           "title": "مجلة جامعة عدن للعلوم الطبيعية والتطبيقية - التوزيع المكاني للبؤر الزلزالية السطحية في محافظة إب (إحداثيات حدود المحافظة)",
           "url": "https://uajnas.adenuniv.com/index.php/uajnas/article/download/232/221"
+        },
+        {
+          "title": "Traditional Yemeni costumes - Yemen Times",
+          "url": "https://yementimes.com/traditional-yemeni-costumes-diverse-eye-catching-and-beautifulbeauty-in-yemeni-eyes-part-1-2-archives2003-632-culture/"
+        },
+        {
+          "title": "تنوع تراث الطهي - صوت الأمل",
+          "url": "https://sawt-alamal.net/2023/08/28/%d8%aa%d9%86%d9%88%d8%b9-%d8%aa%d8%b1%d8%a7%d8%ab-%d8%a7%d9%84%d8%b7%d9%87%d9%8a-%d8%b9%d8%a7%d9%85%d9%84-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%85%d9%87%d9%85%d9%91-%d9%88%d8%aa%d8%b1%d8%a7/"
         }
       ],
       "terrain": "تضاريس وعرة جداً: مرتفعات جبلية تتخللها وديان عميقة ضيقة شديدة الانحدار ومدرجات زراعية واسعة وقرى معلقة على القمم والسفوح. تنقسم إلى مرتفعات شمالية (جبال يريم وجبل بني مسلم الذي يقارب 3,000 متر غرب يريم، وجبال ظفار، وجبل بعدان وحصن حب، وجبل المنار، وحبيش، ومشورة، وصهبان، والعود) ومرتفعات جنوبية/غربية (جبال العدين وبني مليك والمذيخرة وحمير والأشعوب وسلسلة التعكر والعنسيين). من أشهر الأودية: وادي بنا (من يريم وقاع الحقل عبر السدة جنوباً)، ووادي زبيد (من شمال مدينة إب عبر السحول غرباً نحو تهامة والبحر الأحمر)، ووادي ميتم، ووادي عنّة ووادي الدور في العدين؛ أغلب الأودية الغربية تصب في سهل تهامة، بينما تتجه أودية الشرق نحو خليج عدن عبر وادي تبن/أبين. تكثر الغيول والينابيع والحمامات المعدنية الحارة.",
       "villagesCount": 2724,
       "title": "محافظة إب",
-      "summary": "اللواء الأخضر في المرتفعات الوسطى جنوب صنعاء، عاصمة اليمن الخضراء بمدرجاتها ووديانها ومدنها التاريخية، ومنها بعدان وجبلة وحصن حب."
+      "summary": "اللواء الأخضر في المرتفعات الوسطى جنوب صنعاء، عاصمة اليمن الخضراء بمدرجاتها ووديانها ومدنها التاريخية، ومنها بعدان وجبلة وحصن حب.",
+      "culture": {
+        "clothing": {
+          "title": "الشرشف والزنة المطرزة",
+          "text": "تنتمي إب إلى أزياء المناطق الجبلية الوسطى، حيث يلبس الرجال الثوب أو القميص مع الشال والجنبية، ويلبس كثيرون المعوز والشميز في الحياة اليومية والعمل. وتلبس المرأة الثوب أو الزنة المطرزة مع الشرشف الأسود عند الخروج، وتبرز الألوان والتطريز أكثر في الأعراس والمناسبات.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Traditional%2C_Jibla%2C_Yemen_%2814270331924%29.jpg/960px-Traditional%2C_Jibla%2C_Yemen_%2814270331924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rod Waddington from Kergunyah, Australia",
+            "license": "CC BY-SA 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Traditional,_Jibla,_Yemen_(14270331924).jpg",
+            "title": "File:Traditional, Jibla, Yemen (14270331924).jpg"
+          }
+        },
+        "food": {
+          "title": "السبايا والعصيد والشفوت",
+          "text": "من أكلات إب الشعبية العصيد بالمرق، والشفوت باللحوح والحقين، والسبايا وبنت الصحن بالسمن والعسل. وتعكس مائدتها وفرة الحبوب والخضار في اللواء الأخضر، مع أطباق لحم ومرق تقدم ساخنة في المناسبات والولائم.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sabaya.jpg/960px-Sabaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Linoydvd",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Sabaya.jpg",
+            "title": "File:Sabaya.jpg"
+          }
+        }
+      }
     },
     {
       "areaKm2": {
@@ -152,12 +184,44 @@
         {
           "title": "Encyclopaedia Britannica - Sanaa (التاريخ وصنعاء القديمة والتراث العالمي 1986م)",
           "url": "https://www.britannica.com/place/Sanaa"
+        },
+        {
+          "title": "عرض للأزياء اليمنية التقليدية في متحف قطر الوطني",
+          "url": "https://yearsofculture.qa/ar/posts/yemeni-traditional-fashion-showcase-at-the-national-museum-of-qatar"
+        },
+        {
+          "title": "عادات رمضانية في صنعاء - العربي",
+          "url": "https://alarabi.nccal.gov.kw/Home/Article/24658"
         }
       ],
       "terrain": "تقع على منخفض/قاع واسع مستوٍ ذي طابع سهلي يمتد طولياً من الجنوب إلى الشمال، أوسع في طرفيه الجنوبي والشمالي وأضيق نسبياً في الوسط، وينحدر تدريجياً شمالاً، وقشرته العلوية طينية سميكة خصبة تاريخياً مع مياه جوفية. تصرّف مجارٍ مائية مياه أمطار المرتفعات المحيطة من الغرب والجنوب والشرق إلى السائلة الكبرى التي تتوسط العاصمة وتنحدر شمالاً نحو أراضي بني الحارث ووادي الخارد. تحيط بها سلاسل جبلية من الشرق والجنوب والغرب أشهرها نقم وعيبان وعصر وعطان، وهي التي حدّت التمدد شرقاً وغرباً ودفعته شمالاً وجنوباً. أغلب النطاق اليوم عمراني كثيف، مع بقايا بساتين ومقاشم في صنعاء القديمة ومناطق خضراء كحدة وسناع وعصر والروضة.",
       "villagesCount": 52,
       "title": "صنعاء — أمانة العاصمة",
-      "summary": "العاصمة السياسية والتاريخية لليمن في الهضبة الشمالية، تحتضن صنعاء القديمة المدرجة في التراث العالمي؛ وهي أمانة العاصمة، غير محافظة صنعاء المحيطة بها."
+      "summary": "العاصمة السياسية والتاريخية لليمن في الهضبة الشمالية، تحتضن صنعاء القديمة المدرجة في التراث العالمي؛ وهي أمانة العاصمة، غير محافظة صنعاء المحيطة بها.",
+      "culture": {
+        "clothing": {
+          "title": "الزنة والستارة الصنعانية",
+          "text": "يتميز الزي الصنعاني الرجالي بالثوب الأبيض الطويل والسترة فوقه والشال أو العمامة والجنبية المثبتة بحزام مزخرف حول الخصر. أما المرأة فتشتهر بالزنة المطرزة والعصبة أو المصعر المزين بالحلي الفضية، وبالستارة الصنعانية المزخرفة عند الخروج، وتختلف الزخارف بين اليومي ولباس المناسبات والأعراس.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D8%B9%D8%AC%D9%88%D8%B2_%D9%8A%D9%85%D9%86%D9%8A%D8%A9.jpg/960px-%D8%B9%D8%AC%D9%88%D8%B2_%D9%8A%D9%85%D9%86%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Adelalhaimi",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%AC%D9%88%D8%B2_%D9%8A%D9%85%D9%86%D9%8A%D8%A9.jpg",
+            "title": "File:عجوز يمنية.jpg"
+          }
+        },
+        "food": {
+          "title": "السلتة والفحسة وبنت الصحن",
+          "text": "تتصدر السلتة والفحسة مائدة صنعاء، وتقدمان ساخنتين في قدر حجري وتعلوهما الحلبة المخفوقة، وتؤكلان بخبز الملوج. ومن أطباقها المعروفة أيضاً الشفوت باللحوح والحقين، وبنت الصحن طبقات العجين بالسمن التي تقدم مع العسل.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Saltah.jpg/960px-Saltah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rania al-Bahara",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Saltah.jpg",
+            "title": "File:Saltah.jpg"
+          }
+        }
+      }
     },
     {
       "id": "hadhramaut",
@@ -218,10 +282,38 @@
         {
           "title": "ويكيبيديا: محافظة حضرموت",
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA"
+        },
+        {
+          "title": "مطبخ حضرمي - ويكيبيديا العربية",
+          "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A8%D8%AE_%D8%AD%D8%B6%D8%B1%D9%85%D9%8A"
         }
       ],
       "title": "محافظة حضرموت",
-      "summary": "أكبر محافظات اليمن شرقاً على ساحل بحر العرب، أرض شبام ووادي دوعن ومدن الطين والبخور عبر التاريخ."
+      "summary": "أكبر محافظات اليمن شرقاً على ساحل بحر العرب، أرض شبام ووادي دوعن ومدن الطين والبخور عبر التاريخ.",
+      "culture": {
+        "clothing": {
+          "title": "الفوطة والمظلة الخوصية",
+          "text": "يميز الرجل الحضرمي المعوز أو الفوطة المزخرفة مع القميص والشال العريض والكوفية الخوصية، وقد يلبس العقال والغترة فوق الفوطة في المناسبات. وتلبس نساء الساحل الثوب الشحري، ونساء الداخل الثوب الدوعني أو السيئوني مع الحزام الفضي، وتعتمر نساء الأرياف قبعة الخوص الكبيرة المظلة للوقاية من الشمس.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/YEMEN_-_Shibam.jpg/960px-YEMEN_-_Shibam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Aysegul Tastaban from Turkey",
+            "license": "CC BY 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:YEMEN_-_Shibam.jpg",
+            "title": "File:YEMEN - Shibam.jpg"
+          }
+        },
+        "food": {
+          "title": "المندي الحضرمي وعسل دوعن",
+          "text": "المندي الحضرمي أشهر أطباق حضرموت، ويطهى اللحم أو الدجاج المتبل في تنور تحت الأرض ويقدم مع الأرز، ويحضر في الأعراس والولائم. وتشتهر دوعن بالعسل الدوعني، ومدن الساحل بأكلات السمك كالصيادية، بينما تأثر الداخل بمطبخ جنوب شرق آسيا بسبب هجرة الحضارم.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Yemeni_food_-_Mandi_-_2011.jpg/960px-Yemeni_food_-_Mandi_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Evan Bench",
+            "license": "CC BY 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemeni_food_-_Mandi_-_2011.jpg",
+            "title": "File:Yemeni food - Mandi - 2011.jpg"
+          }
+        }
+      }
     },
     {
       "id": "socotra",
@@ -282,10 +374,38 @@
         {
           "title": "UNESCO: ملف ترشيح أرخبيل سقطرى للتراث العالمي",
           "url": "https://whc.unesco.org/document/168954"
+        },
+        {
+          "title": "Food in Socotra: A Guide to Local Cuisine",
+          "url": "https://www.wildsocotratours.com/socotra-travel-guide/socotra-food"
         }
       ],
       "title": "محافظة أرخبيل سقطرى",
-      "summary": "أرخبيل في بحر العرب قرب خليج عدن، من أغنى جزر العالم بالتنوع الحيوي الفريد وأشجار دم الأخوين."
+      "summary": "أرخبيل في بحر العرب قرب خليج عدن، من أغنى جزر العالم بالتنوع الحيوي الفريد وأشجار دم الأخوين.",
+      "culture": {
+        "clothing": {
+          "title": "الفوطة السقطرية",
+          "text": "يلبس الرجل السقطري الفوطة أو المعوز الخفيف مع قميص بسيط وشال يلف حول الخصر أو الرأس، بما يناسب الصيد والرعي ومناخ الجزيرة. وتلبس المرأة ثوباً قطنياً واسعاً ملوناً مع شال يغطي الرأس، وتتزين بقلائد الخرز والفضة في المناسبات.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yemeni_man_portrait_in_Firmin_Plateau%2C_Socotra_%2852711797219%29.jpg/960px-Yemeni_man_portrait_in_Firmin_Plateau%2C_Socotra_%2852711797219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Valerian Guillot",
+            "license": "CC BY 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemeni_man_portrait_in_Firmin_Plateau,_Socotra_(52711797219).jpg",
+            "title": "File:Yemeni man portrait in Firmin Plateau, Socotra (52711797219).jpg"
+          }
+        },
+        "food": {
+          "title": "السمك واللبن الرائب مع الأرز",
+          "text": "تعتمد مائدة سقطرى على السمك الطازج المشوي أو المطبوخ مع الأرز والخبز، وعلى لحم الماعز والتمر والعسل السقطري. وفي الداخل الرعوي تحضر منتجات اللبن الرائب والسمن مع الأرز أو الشعير، وهي أكلات بسيطة مرتبطة بالبحر والمواشي.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Soured_Milk_and_Rice-Socotra_Island.jpg/960px-Soured_Milk_and_Rice-Socotra_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rod Waddington from Kergunyah, Australia",
+            "license": "CC BY-SA 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Soured_Milk_and_Rice-Socotra_Island.jpg",
+            "title": "File:Soured Milk and Rice-Socotra Island.jpg"
+          }
+        }
+      }
     },
     {
       "id": "amran",
@@ -345,10 +465,38 @@
         {
           "title": "المركز الوطني للمعلومات: السياحة في محافظة عمران",
           "url": "https://www.yemen-nic.info/tourism_site/locations/govers/amran/brife/"
+        },
+        {
+          "title": "شهارة المدينة تفرد ذراعيها للزائرين",
+          "url": "https://14october.com/News/7SWPEFF2-ND3LJW"
         }
       ],
       "title": "محافظة عمران",
-      "summary": "شمال صنعاء في المرتفعات الشمالية، أرض ثلاء وشهارة وحصون الجبال ووديانها."
+      "summary": "شمال صنعاء في المرتفعات الشمالية، أرض ثلاء وشهارة وحصون الجبال ووديانها.",
+      "culture": {
+        "clothing": {
+          "title": "الثوب والشال العمراني",
+          "text": "يرتدي الرجل العمراني الثوب دون سترة، مع الجنبية وشال يُربط حول الرأس بطريقة مميزة في محافظة عمران. ومن الأزياء النسائية الموثقة زي الولادة المخملي المزين، مع مقرمة مطرزة بالفضة وترجول وجناجول فضيين.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Amran_1987_18.jpg/960px-Amran_1987_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "LBM1948",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Amran_1987_18.jpg",
+            "title": "File:Amran 1987 18.jpg"
+          }
+        },
+        "food": {
+          "title": "العصيد وبنت الصحن وقرص القرم",
+          "text": "من الأكلات الشعبية في شهارة بعمران العصيد والسلتة وبنت الصحن والفتة بالعسل والسمن واللحوم البلدية. ويُعرف قرص الذرة في عمران باسم «القرم»، ما يعكس حضور الذرة في المائدة المحلية.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bint_al_Sahn.png/960px-Bint_al_Sahn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rukn950",
+            "license": "CC BY-SA 3.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Bint_al_Sahn.png",
+            "title": "File:Bint al Sahn.png"
+          }
+        }
+      }
     },
     {
       "id": "al-hudaydah",
@@ -409,10 +557,31 @@
         {
           "title": "المرصد اليمني للمعلومات: محافظة الحديدة",
           "url": "https://www.almarsd.net/hudaydahgovernorate"
+        },
+        {
+          "title": "الأكلات الشعبية في الحديدة - الحديدة نيوز",
+          "url": "https://hodnews.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a7%d9%83%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d8%b2%d9%8a%d9%86-%d9%85%d9%88%d8%a7/"
         }
       ],
       "title": "محافظة الحديدة",
-      "summary": "بوابة اليمن على البحر الأحمر في سهل تهامة غرباً، وفيها زبيد التاريخية مدينة العلم."
+      "summary": "بوابة اليمن على البحر الأحمر في سهل تهامة غرباً، وفيها زبيد التاريخية مدينة العلم.",
+      "culture": {
+        "clothing": {
+          "title": "المعوز التهامي والدرع الخفيف",
+          "text": "أزياء تهامة في الحديدة خفيفة قطنية تناسب الحر والرطوبة، فيلبس الرجال المعوز أو الفوطة مع الشميز، وقد يعتمرون قبعة الخوص الظلة في العمل والساحل. وتلبس المرأة الدرع الخفيف المطرز في البيت والمناسبات، والطراني المكون من فوطة وصديرية وشيلة وغطاء رأس من السعف عند العمل في المزارع.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%D8%A3%D8%B9%D8%B1%D8%A7%D8%B3_%D8%AA%D9%87%D8%A7%D9%85%D8%A9_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg/960px-%D8%A3%D8%B9%D8%B1%D8%A7%D8%B3_%D8%AA%D9%87%D8%A7%D9%85%D8%A9_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "BasharW992",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%B9%D8%B1%D8%A7%D8%B3_%D8%AA%D9%87%D8%A7%D9%85%D8%A9_%D8%A7%D9%84%D9%8A%D9%85%D9%86.jpg",
+            "title": "File:أعراس تهامة اليمن.jpg"
+          }
+        },
+        "food": {
+          "title": "فتة الدخن والمقلى والخاجلة",
+          "text": "من أكلات الحديدة وتهامة فتة الدخن أو الكدر التي تفتت وتؤكل بالمرق والسمن أو الحليب، والمقلى السمك التهامي مع الأرز، والباجية والمخلوطة من اللوبيا. ومن حلوياتها الخاجلة المحشوة بالقشطة والمكسرات والمشربة بالشيرة، وتحضر بنت الصحن على موائد رمضان أيضاً."
+        }
+      }
     },
     {
       "id": "taiz",
@@ -473,10 +642,38 @@
         {
           "title": "المركز الوطني للمعلومات: السياحة في محافظة تعز",
           "url": "https://www.yemen-nic.info/gover/taiz/tursm/"
+        },
+        {
+          "title": "Traditional Yemeni costumes: Taiz and Jabal Sabir - Yemen Times",
+          "url": "https://yementimes.com/traditional-yemeni-costumes-diverse-eye-catching-and-beautifulbeauty-in-yemeni-eyes-part-2-2-archives2003-633-culture/"
         }
       ],
       "title": "محافظة تعز",
-      "summary": "جنوب غرب اليمن عند سفح جبل صبر، مدينة الثقافة وقلعة القاهرة، وتطل على باب المندب."
+      "summary": "جنوب غرب اليمن عند سفح جبل صبر، مدينة الثقافة وقلعة القاهرة، وتطل على باب المندب.",
+      "culture": {
+        "clothing": {
+          "title": "المعوز التعزي وأثواب صبر والحجرية",
+          "text": "الزي الأصلي لرجال تعز هو القميص الطويل مع اليلق والعمامة أو الكوفية والشال على الكتف والجنبية حول الخصر، ويلبس المعوز التعزي مع الشميز في اليومي. وتلبس المرأة ثوباً متوسط الطول مع سروال مزخرف الأسفل، وفوقه الشرشف الأسود من قطعتين عند الخروج، وتشتهر نساء صبر والحجرية بأثواب زاهية مطرزة يدوياً.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Man_in_Taiz%2C_Yemen.jpg/960px-Man_in_Taiz%2C_Yemen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rod Waddington",
+            "license": "CC BY-SA 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Man_in_Taiz,_Yemen.jpg",
+            "title": "File:Man in Taiz, Yemen.jpg"
+          }
+        },
+        "food": {
+          "title": "الوزف والعصيد",
+          "text": "يشتهر في تعز الوزف، وهو سمك صغير مجفف يطبخ بالبهارات ويؤكل مع العصيد أو الخبز، إلى جانب العصيد بالحقين أو الحلبة والسمن. ومن أطباقها أيضاً الشفوت والملوح التعزي وبنت الصحن، وهي أكلات تجمع بين المرتفعات وساحل المخا.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Wazef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "Shamiri",
+            "license": "CC BY-SA 3.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Wazef.jpg",
+            "title": "File:Wazef.jpg"
+          }
+        }
+      }
     },
     {
       "id": "aden",
@@ -537,10 +734,38 @@
         {
           "title": "المرصد اليمني للمعلومات: محافظة عدن",
           "url": "https://www.almarsd.net/adengovernorate"
+        },
+        {
+          "title": "الموروث الثقافي للمرأة العدنية - عدن الغد",
+          "url": "https://www.adngad.net/news/64805"
         }
       ],
       "title": "محافظة عدن",
-      "summary": "ميناء اليمن التاريخي على خليج عدن قرب باب المندب، مدينة الصهاريج والقلاع البحرية."
+      "summary": "ميناء اليمن التاريخي على خليج عدن قرب باب المندب، مدينة الصهاريج والقلاع البحرية.",
+      "culture": {
+        "clothing": {
+          "title": "الدرع العدني",
+          "text": "تشتهر المرأة العدنية بالدرع العدني، وهو ثوب طويل خفيف من الحرير أو القطن المشجر يلبس تحته روب، ويزين بحزام عريض وشال ملون، ويبرز في طقوس الخميس مع الفل والبخور. أما الرجل فيلبس المعوز أو المقطب المنسوج مع الشميز القطني الخفيف والشال أو الكوفية، بما يناسب حرارة المدينة الساحلية.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%D8%A7%D9%84%D8%AF%D8%B1%D8%B9_%D8%A7%D9%84%D8%B9%D8%AF%D9%86%D9%8A_%28yemeni_dress%29_01.jpg/960px-%D8%A7%D9%84%D8%AF%D8%B1%D8%B9_%D8%A7%D9%84%D8%B9%D8%AF%D9%86%D9%8A_%28yemeni_dress%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Sisosaka",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AF%D8%B1%D8%B9_%D8%A7%D9%84%D8%B9%D8%AF%D9%86%D9%8A_(yemeni_dress)_01.jpg",
+            "title": "File:الدرع العدني (yemeni dress) 01.jpg"
+          }
+        },
+        "food": {
+          "title": "الزربيان والمطفاية",
+          "text": "من أشهر أكلات عدن الزربيان باللحم أو الدجاج والبطاطس والأرز المتبل، والمطفاية السمك بالبسباس الأحمر مع الأرز الأبيض والشتني العدني. ويحضر الشاي الملبن العدني بالهيل مع الكعك والسمبوسة والكاتلس في جلسات العصر والخميس.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zurbian_Image.jpg/960px-Zurbian_Image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "AninnymouseEditor",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Zurbian_Image.jpg",
+            "title": "File:Zurbian Image.jpg"
+          }
+        }
+      }
     },
     {
       "id": "al-mahwit",
@@ -600,10 +825,38 @@
         {
           "title": "Wikipedia: Al-Mahwit Governorate",
           "url": "https://en.wikipedia.org/wiki/Al-Mahwit_Governorate"
+        },
+        {
+          "title": "المحويت.. أرض خصبة لسياحة واعدة - الأزياء الشعبية",
+          "url": "https://www.yemeress.com/algomhoriah/2042169"
         }
       ],
       "title": "محافظة المحويت",
-      "summary": "في المرتفعات الغربية شمال غرب صنعاء، قرى معلقة على القمم ومنها شبام كوكبان."
+      "summary": "في المرتفعات الغربية شمال غرب صنعاء، قرى معلقة على القمم ومنها شبام كوكبان.",
+      "culture": {
+        "clothing": {
+          "title": "الثوب والكوت والزي الملحاني",
+          "text": "زي الرجال في المحويت يشمل الثوب والكوت والشال فوق الرأس والجنبية أو الثومة، مع مكملات فضية للحزام والخنجر. أما النساء فيرتدين القميص والمصر أو المقرمة والسروال والستارة، ويُعد الزي الملحاني الكتاني المطرز من أزياء العروس المعروفة في المحافظة.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kawkaban_Villagers%2C_Yemen_%2813941885929%29.jpg/960px-Kawkaban_Villagers%2C_Yemen_%2813941885929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rod Waddington from Kergunyah, Australia",
+            "license": "CC BY-SA 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Kawkaban_Villagers,_Yemen_(13941885929).jpg",
+            "title": "File:Kawkaban Villagers, Yemen (13941885929).jpg"
+          }
+        },
+        "food": {
+          "title": "اللحوح والشفوت والفتة",
+          "text": "تشتهر المحويت بصناعة أجود أنواع اللحوح، الخبز الرقيق الذي يُصنع منه الشفوت المنقوع في اللبن والأعشاب. كما تحضر الفتة بأنواعها، ومنها فتة الخبز مع الحليب أو الموز والسمن والعسل.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Plain_Shafoot.jpg/960px-Plain_Shafoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "غسان السقاف",
+            "license": "CC BY-SA 3.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Plain_Shafoot.jpg",
+            "title": "File:Plain Shafoot.jpg"
+          }
+        }
+      }
     },
     {
       "id": "marib",
@@ -663,10 +916,38 @@
         {
           "title": "المركز الوطني للمعلومات: السياحة في محافظة مأرب",
           "url": "http://www.yemen-nic.info/tourism_site/locations/govers/mareb/brife/"
+        },
+        {
+          "title": "البرقع المأربي - منصة يمن",
+          "url": "https://www.yemenplatform.org/ar/stories/lbrqaa-lm-rby-hwy-bdwy-thrsh-aaywn-lns-fy-m-rb"
         }
       ],
       "title": "محافظة مأرب",
-      "summary": "شمال شرق صنعاء على حافة الصحراء، قلب مملكة سبأ: عرش بلقيس ومعبد أوام وسد مأرب."
+      "summary": "شمال شرق صنعاء على حافة الصحراء، قلب مملكة سبأ: عرش بلقيس ومعبد أوام وسد مأرب.",
+      "culture": {
+        "clothing": {
+          "title": "البرقع المأربي وجنبية البدو",
+          "text": "من أبرز عناصر زي المرأة المأربية البرقع التقليدي، بسيطاً في الحياة اليومية ومطرزاً بالخرز الملون في الأعراس، ويُنسق مع الثوب الشعبي واللحفة والحلي الفضية. أما جنابي بدو مأرب والجوف فتختلف في شكلها عن جنابي صعدة وعمران وحجة وصنعاء.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sheikh_Zayed_dancing_with_Yemeni_locals.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "Unknown author",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_dancing_with_Yemeni_locals.png",
+            "title": "File:Sheikh Zayed dancing with Yemeni locals.png"
+          }
+        },
+        "food": {
+          "title": "الحنيذ وضيافة العيد",
+          "text": "يحضر الحنيذ بقوة في مأرب، خصوصاً في عيد الأضحى، إذ يُشوى جزء من الأضحية أو يُعد حنيذاً للأهل والضيوف. وتبدأ ضيافة العيد بالبن والتمر وجعالة العيد، مع الصبوح وتبادل لحوم الأضاحي بين الأقارب والجيران.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lamb_haneeth_at_Marib_restaurant%2C_Springfield%2C_Virginia.jpg/960px-Lamb_haneeth_at_Marib_restaurant%2C_Springfield%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Ser Amantio di Nicolao",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Lamb_haneeth_at_Marib_restaurant,_Springfield,_Virginia.jpg",
+            "title": "File:Lamb haneeth at Marib restaurant, Springfield, Virginia.jpg"
+          }
+        }
+      }
     },
     {
       "id": "raymah",
@@ -725,10 +1006,31 @@
         {
           "title": "المركز الوطني للمعلومات: السياحة في محافظة ريمة",
           "url": "https://www.yemen-nic.info/tourism_site/locations/govers/riymaa/brife/"
+        },
+        {
+          "title": "الموروث الشعبي في محافظة ريمة: الزي الشعبي",
+          "url": "https://bahrainanthropology.blogspot.com/2026/06/blog-post_13.html"
         }
       ],
       "title": "محافظة ريمة",
-      "summary": "في سلسلة الجبال الغربية بين صنعاء والحديدة، مدرجات خضراء وقرى جبلية وتراث عريق."
+      "summary": "في سلسلة الجبال الغربية بين صنعاء والحديدة، مدرجات خضراء وقرى جبلية وتراث عريق.",
+      "culture": {
+        "clothing": {
+          "title": "الثوب والكوت والضلة",
+          "text": "يتسم زي الرجل الريمي بالبساطة والعملية: ثوب أبيض أو ملون يعلوه الكوت السميك للتدفئة، وكوفية وعمامة، وجنبية بحزام منسوج يدوياً. أما زي المرأة فيتكون من الزنة والسروال والمصر والمقرمة والعباية واللثامة، وتضع في العمل الزراعي «الضلة» المصنوعة من جريد النخل حماية من الشمس."
+        },
+        "food": {
+          "title": "العبيك والمعصوبة",
+          "text": "تشتهر ريمة بوجبة «العبيك» الموسمية من الذرة الشامية الرطبة المطحونة والمخبوزة ثم المفتتة مع الحليب والسمن البلدي. ومن أكلاتها أيضاً الفحيطة والهريش والفتة والمعصوبة بالسمن والعسل والشفوت وفتة اللحوح.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Yemeni_Masoob.jpg/960px-Yemeni_Masoob.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "SharabSalam",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemeni_Masoob.jpg",
+            "title": "File:Yemeni Masoob.jpg"
+          }
+        }
+      }
     },
     {
       "id": "lahj",
@@ -785,8 +1087,36 @@
         {
           "title": "ويكيبيديا العربية: محافظة لحج",
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%84%D8%AD%D8%AC"
+        },
+        {
+          "title": "الحلوى اللحجية تُطهى بالحلة النحاسية",
+          "url": "https://alkhabarnow.net/%d8%a7%d9%84%d8%ad%d9%84%d9%88%d9%89-%d8%a7%d9%84%d9%84%d8%ad%d8%ac%d9%8a%d8%a9/"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "المعوز اللحجي والدرع",
+          "text": "يشتهر رجال لحج بالمعوز اللحجي، وهو إزار قطني ملون يُلف حول الخصر ويُلبس مع قميص خفيف، وتتميز نقشاته غالباً بخفتها مقارنة بأنواع أخرى. أما النساء فعُرفن بلبس «الدرع»، وهو ثوب خفيف واسع يُزين بالحزام والحلي الذهبية والمقرمة على الرأس.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%D8%B1%D8%AC%D9%84_%D9%8A%D9%85%D9%86%D9%8A_%D9%85%D9%86_%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9_%D9%84%D8%AD%D8%AC_%D9%81%D9%8A_%D8%B3%D8%A8%D8%B9%D9%8A%D9%86%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D8%B1%D9%86_%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9_%D8%B9%D8%B4%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "Unknown author",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%B1%D8%AC%D9%84_%D9%8A%D9%85%D9%86%D9%8A_%D9%85%D9%86_%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9_%D9%84%D8%AD%D8%AC_%D9%81%D9%8A_%D8%B3%D8%A8%D8%B9%D9%8A%D9%86%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D8%B1%D9%86_%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9_%D8%B9%D8%B4%D8%B1.jpg",
+            "title": "File:رجل يمني من مقاطعة لحج في سبعينيات القرن التاسع عشر.jpg"
+          }
+        },
+        "food": {
+          "title": "الحلوى اللحجية والزربيان",
+          "text": "من أشهر ما ارتبط بلحج الحلوى اللحجية بأنواعها مثل المضروب والقرمش والصابون الأبيض، وتُطهى تقليدياً في الحلة النحاسية وتقدم في المناسبات. كما يحضر الزربيان، طبق الأرز المتبل باللحم أو الدجاج والبطاطس، على موائد جنوب اليمن ومنها لحج في الولائم والمناسبات.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zurbian_Image.jpg/960px-Zurbian_Image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "AninnymouseEditor",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Zurbian_Image.jpg",
+            "title": "File:Zurbian Image.jpg"
+          }
+        }
+      }
     },
     {
       "id": "abyan",
@@ -848,8 +1178,36 @@
         {
           "title": "Yemen Local Governance: Abyan (OCHA 2025)",
           "url": "https://yemenlg.org/governorates/abyan/"
+        },
+        {
+          "title": "أطباق المطبخ الأبيني التقليدي - بوابة أبين الثقافية",
+          "url": "http://abyanportal.org/culture/%D8%A3%D8%B7%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D9%86%D9%8A-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9-%D8%88%D8%A7%D9%84%D9%85%D8%B7%D9%81%D8%A7%D9%8A%D8%A9-%D8%88%D8%A7%D9%84%D9%84%D8%AD%D9%88%D8%AD-%D8%88%D8%A7%D9%84%D9%85%D8%AE%D8%A8%D8%A7%D8%B2%D8%A9/"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "المعوز والفوطة والدرع",
+          "text": "يلبس رجال أبين المعوز أو الفوطة الملونة مع قميص خفيف يناسب حرارة الساحل والدلتا، ويُكمل بعضهم الزي بالشال والجنبية في المناسبات. وعُرفت نساء أبين، كعدن ولحج، بلبس «الدرع» الخفيف المزين بالحزام والحلي الذهبية والمقرمة.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Abyan_1960s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "Unknown author",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Abyan_1960s.jpg",
+            "title": "File:Abyan 1960s.jpg"
+          }
+        },
+        "food": {
+          "title": "الصيادية والمطفاية واللحوح",
+          "text": "يعكس المطبخ الأبيني ساحل بحر العرب ودلتا أبين؛ ففي شقرة وأحور وزنجبار تتصدر الصيادية، وهي أرز يُطهى مع السمك والبصل المحمر والتوابل، والمطفاية المسبكة بالطماطم والبهارات. ويحضر اللحوح الإسفنجي الرقيق مع المرق والشوربة، خاصة في رمضان.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Sayadiyah_Fish.jpg/960px-Sayadiyah_Fish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Miansari66",
+            "license": "CC0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Sayadiyah_Fish.jpg",
+            "title": "File:Sayadiyah Fish.jpg"
+          }
+        }
+      }
     },
     {
       "id": "al-jawf",
@@ -908,8 +1266,33 @@
         {
           "title": "UNESCO – Cities of Ma'in",
           "url": "https://whc.unesco.org/en/tentativelists/6844/"
+        },
+        {
+          "title": "عرض للأزياء اليمنية التقليدية في متحف قطر الوطني",
+          "url": "https://yearsofculture.qa/ar/posts/yemeni-traditional-fashion-showcase-at-the-national-museum-of-qatar"
+        },
+        {
+          "title": "مطبخ يمني - ويكيبيديا العربية",
+          "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A8%D8%AE_%D9%8A%D9%85%D9%86%D9%8A"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الدرع المطرز بالفضة",
+          "text": "من الأزياء النسائية الموثقة في الجوف «الدرع» المطرز بخيوط فضية، مع ترجول وجناجول فضيين ولثمة مطرزة بالفضة. ولدى الرجال تحضر الجنبية البدوية التي تختلف عن جنابي الشمال الجبلي، وتُلبس الحلي ذات الأحجار الحمراء والعنبر في مأرب والجوف."
+        },
+        "food": {
+          "title": "الفحسة والسلتة والحنيذ",
+          "text": "مائدة الجوف من مطبخ شمال اليمن وشرقه القبلي، وتحضر فيها السلتة والفحسة وأطباق اللحم والأرز بطيئة الطهي كالحنيذ والمندي. كما تحضر التمور من مزارع الواحات مع القهوة والشاي في الضيافة.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Fahsa.jpg/960px-Fahsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "غسان السقاف",
+            "license": "CC BY-SA 3.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Fahsa.jpg",
+            "title": "File:Fahsa.jpg"
+          }
+        }
+      }
     },
     {
       "id": "al-bayda",
@@ -968,8 +1351,36 @@
         {
           "title": "Al-Bayda Governorate – Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Al-Bayda_Governorate"
+        },
+        {
+          "title": "عرض الأزياء اليمنية التقليدية في متحف قطر الوطني",
+          "url": "https://yearsofculture.qa/ar/posts/yemeni-traditional-fashion-showcase-at-the-national-museum-of-qatar"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "المعوز البيضاني",
+          "text": "يشتهر رجال البيضاء بالمعوز البيضاني ذي الألوان الزاهية المائلة إلى الأصفر، ويُلبس مع القميص والشال والجنبية فوق حزام الخصر. وللنساء زي بيضاني تراثي موثق في عروض الأزياء اليمنية، يُرتدى أيضاً في مأرب المجاورة.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mukayras%2C_Al_Bayda%2CYemen-_1966_%288019476907%29.jpg/960px-Mukayras%2C_Al_Bayda%2CYemen-_1966_%288019476907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Brian Harrington Spier from Shanghai, China",
+            "license": "CC BY-SA 2.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Mukayras,_Al_Bayda,Yemen-_1966_(8019476907).jpg",
+            "title": "File:Mukayras, Al Bayda,Yemen- 1966 (8019476907).jpg"
+          }
+        },
+        "food": {
+          "title": "الملوح والمعصوبة والعصيد",
+          "text": "من الأكلات المميزة في البيضاء الملوح والمعصوبة والعصيد باللبن واللحم المسلوق مع مرقه والمسمن. وهي مائدة ريفية مشبعة تعتمد على الخبز والحبوب واللبن والسمن واللحم في الولائم والمناسبات.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D8%AE%D8%A8%D8%B2_%D9%85%D9%84%D9%88%D8%AD.jpg/960px-%D8%AE%D8%A8%D8%B2_%D9%85%D9%84%D9%88%D8%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "SharabSalam",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A8%D8%B2_%D9%85%D9%84%D9%88%D8%AD.jpg",
+            "title": "File:خبز ملوح.jpg"
+          }
+        }
+      }
     },
     {
       "id": "shabwa",
@@ -1029,8 +1440,36 @@
         {
           "title": "Shabwah Governorate – Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Shabwah_Governorate"
+        },
+        {
+          "title": "الأزياء الشعبية اليمنية القديمة - صوت الأمل",
+          "url": "https://sawt-alamal.net/2024/05/23/%d8%a7%d9%84%d8%a3%d8%b2%d9%8a%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%8a%d9%85%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d8%a5%d8%b1%d8%ab-%d8%ad/"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "المعوز الشبواني وطرحة الشبك",
+          "text": "يتميز رجال شبوة بالمعوز الشبواني الملون مع القميص والشال أو العمامة، وتبرز الجنبية البدوية والحزام في المناسبات والزامل. أما زي النساء التراثي فيختلف بطرحة الرأس المصنوعة من الشبك والمخاطة بخيوط مترابطة، مع الثياب المطرزة والحلي الفضية.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/HelfritzJourney_Al_Brek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "Hans Helfritz",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:HelfritzJourney_Al_Brek.jpg",
+            "title": "File:HelfritzJourney Al Brek.jpg"
+          }
+        },
+        "food": {
+          "title": "المندي والحنيذ",
+          "text": "ارتبطت شبوة، مع حضرموت شرق اليمن، بأطباق اللحم المطهو ببطء مثل المندي والحنيذ، حيث ينضج اللحم بحرارة التنور أو الحفرة ويُقدم على الأرز المتبل. وتُعد هذه الأطباق أطباق ولائم وضيافة في المناسبات القبلية والعائلية.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicken_Mandi_Rice_%D9%85%D9%86%D8%AF%D9%8A_%D8%AF%D8%AC%D8%A7%D8%AC.JPG/960px-Chicken_Mandi_Rice_%D9%85%D9%86%D8%AF%D9%8A_%D8%AF%D8%AC%D8%A7%D8%AC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Miansari66",
+            "license": "CC0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Mandi_Rice_%D9%85%D9%86%D8%AF%D9%8A_%D8%AF%D8%AC%D8%A7%D8%AC.JPG",
+            "title": "File:Chicken Mandi Rice مندي دجاج.JPG"
+          }
+        }
+      }
     },
     {
       "id": "al-mahrah",
@@ -1094,10 +1533,28 @@
         {
           "title": "Sana’a Center – Yemen’s Al-Mahra",
           "url": "https://sanaacenter.org/publications/policy-research/7606"
+        },
+        {
+          "title": "زي المهرة اليمنية - المهرية",
+          "url": "https://almahriah.net/panorama/24761"
+        },
+        {
+          "title": "مهن وأعمال سكان المهرة - موقع محافظة المهرة",
+          "url": "https://almahrahgov.com/detail_news/7390/"
         }
       ],
       "title": "محافظة المهرة",
-      "summary": "بوابة اليمن الشرقية على بحر العرب وحدود عُمان، أرض اللغة المهرية واللبان وغابات حوف الخضراء وسلطنة قشن التاريخية."
+      "summary": "بوابة اليمن الشرقية على بحر العرب وحدود عُمان، أرض اللغة المهرية واللبان وغابات حوف الخضراء وسلطنة قشن التاريخية.",
+      "culture": {
+        "clothing": {
+          "title": "ثوب أبو ذيل المهري",
+          "text": "ينفرد الزي النسائي المهري بثوب «أبو ذيل»: قصير من الأمام وطويل الذيل من الخلف ينسحب على الأرض، يُصنع من القطن أو المخمل ويُطرز بزخارف مهرية مع غطاء رأس بخيوط فضية. ويلبس الرجال المئزر والثياب الخفيفة والخنجر، ومن أزياء المناسبات القديمة «الصبيغة» في الأفراح والاحتفالات."
+        },
+        "food": {
+          "title": "السمك والبريس باللخم",
+          "text": "تعتمد مائدة المهرة الساحلية على صيد بحر العرب؛ فيُقدم السمك الطازج مقلياً أو مشوياً مع الأرز، ويُجفف السردين وأسماك كبيرة كالقرش للبيع والحفظ. ومن الأكلات التراثية في المسيلة «البريس» المصنوع من لحم القرش الصغير المعروف محلياً باللخم بعد سلخه وهرسه وتتبيله."
+        }
+      }
     },
     {
       "id": "dhamar",
@@ -1157,8 +1614,36 @@
         {
           "title": "محافظة ذمار - ويكيبيديا العربية",
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%B0%D9%85%D8%A7%D8%B1"
+        },
+        {
+          "title": "رمضان في ذمار - صحيفة 14 أكتوبر",
+          "url": "https://14october.com/News/7SWPR1H9-N35ASH"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الثوب والجرم والشال",
+          "text": "ينتمي زي ذمار الرجالي إلى نمط المحافظات الشمالية: ثوب أبيض طويل يصل إلى الكاحل، يعلوه الجرم أو الكوت، مع شال يربط حول الرأس وجنبية في الخصر. واشتهر صانعو الفضة في وصاب بذمار بخرز التوت المصنوع من حبيبات فضية دقيقة ملحومة بنمط معقد.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Yemen%2C_gente_1987_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "LBM1948",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen,_gente_1987_23.jpg",
+            "title": "File:Yemen, gente 1987 23.jpg"
+          }
+        },
+        "food": {
+          "title": "بنت الصحن والسلتة والرواني",
+          "text": "تتصدر مائدة ذمار بنت الصحن، ثم الهريش أو العصيد والزوم والشفوت، ومن أكلاتها المميزة السوسي والمعصوبة والسلتة بمذاقها الخاص. وفي وجبات أخرى تحضر الملوح والجحين والمطيط واللحوح والسبايا، ويأتي الرواني في مقدمة الحلويات.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Saltah.jpg/960px-Saltah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rania al-Bahara",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Saltah.jpg",
+            "title": "File:Saltah.jpg"
+          }
+        }
+      }
     },
     {
       "id": "al-dhalea",
@@ -1217,8 +1702,22 @@
         {
           "title": "منصة الحكم المحلي: الضالع",
           "url": "https://yemenlg.org/governorates/al-dhalea/"
+        },
+        {
+          "title": "محافظة الضالع - الجزيرة نت",
+          "url": "https://www.aljazeera.net/encyclopedia/2026/1/8/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%B6%D8%A7%D9%84%D8%B9-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A-%D9%88%D8%A8%D9%88%D8%A7%D8%A8%D8%A9"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الإزار والعمامة والجنبية العريضة",
+          "text": "ينتمي زي الضالع إلى نمط جنوب اليمن الجبلي: معوز أو إزار ملون مع قميص وشال يُلف على الرأس أو الكتف، وتُثبت الجنبية بحزام حول الخصر في المناسبات. وتوثق المصادر التاريخية للضالع لبس الإزار الداكن والعمامة الصغيرة وحمل الجنبية العريضة المنحنية، بينما لبست النساء ثوباً واسعاً مزركشاً عند الياقة مع غطاء رأس داكن."
+        },
+        "food": {
+          "title": "خبز التنور الضالعي والشتني",
+          "text": "من فطور الضالع المحبب خبز التنور على الطريقة الضالعية، ويُؤكل ساخناً مع الشتني أو الشطة المصنوعة من الطماطم والفلفل الأخضر. وتعتمد المائدة أيضاً على حبوب المحافظة كالذرة والدخن والقمح والعدس في الخبز والأطباق الريفية اليومية."
+        }
+      }
     },
     {
       "id": "sanaa-governorate",
@@ -1279,8 +1778,36 @@
         {
           "title": "منصة الحكم المحلي: صنعاء",
           "url": "https://yemenlg.org/ar/governorates/%D8%B5%D9%86%D8%B9%D8%A7%D8%A1/"
+        },
+        {
+          "title": "الزي اليمني التقليدي - الخبر الآن",
+          "url": "https://alkhabarnow.net/%d8%a7%d9%84%d8%b2%d9%8a-%d8%a7%d9%84%d9%8a%d9%85%d9%86%d9%8a-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a/"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الثوب والجنبية وزي حراز",
+          "text": "تتقاطع أزياء محافظة صنعاء مع الزي الصنعاني في الثوب والسترة والشال والجنبية للرجال، لكن مناطقها الجبلية تحتفظ بخصوصيات محلية واضحة. ففي حراز مثلاً تشتهر الزنة الحرازية الداكنة المزخرفة، وزي عروس حراز المخملي الأخضر بسراويل فضية ومرجانية وقرقوش غطاء للرأس.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Yemen_-_Man_with_jambiya_at_Dar_al-Hajar_2023.png/960px-Yemen_-_Man_with_jambiya_at_Dar_al-Hajar_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Bashar 0310",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen_-_Man_with_jambiya_at_Dar_al-Hajar_2023.png",
+            "title": "File:Yemen - Man with jambiya at Dar al-Hajar 2023.png"
+          }
+        },
+        "food": {
+          "title": "بنت الصحن والعصيد والشفوت",
+          "text": "تشترك مديريات المحافظة مع صنعاء في أطباق المرتفعات مثل العصيد بالمرق أو السمن والعسل، والشفوت، وبنت الصحن. وتعد بنت الصحن من أشهر مخبوزات محافظة صنعاء وإب، وهي رقائق عجين رقيقة تدهن بالسمن وتخبز وتقدم مع العسل وحبة البركة.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bint_al_Sahn.png/960px-Bint_al_Sahn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Rukn950",
+            "license": "CC BY-SA 3.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Bint_al_Sahn.png",
+            "title": "File:Bint al Sahn.png"
+          }
+        }
+      }
     },
     {
       "id": "hajjah",
@@ -1343,8 +1870,29 @@
         {
           "title": "ويكيبيديا العربية - محافظة حجة (جدول المديريات والقرى والجزر)",
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AD%D8%AC%D8%A9"
+        },
+        {
+          "title": "المحويت وحجة.. عادات رمضانية مغايرة",
+          "url": "https://almushahid.net/94786/"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الثوب والجنبية وكوافي أسلم",
+          "text": "يتنوع الزي في حجة بين المناطق الجبلية والسهل التهامي، ويحضر لدى الرجال الثوب والشال والجنبية، وتختلف جنابي صعدة وعمران وحجة وصنعاء في شكلها عن جنابي بدو مأرب والجوف. وتشتهر أسلم بصناعة الكوافي الخيزران الدقيقة التي قد تستغرق صناعة الواحدة منها نحو شهر."
+        },
+        "food": {
+          "title": "المجموز والمحشوش والشفوت",
+          "text": "من أكلات حجة الرمضانية «المجموز» المصنوع من حبوب الذرة والدخن، و«المحشوش» المكون من اللحم المقلي، إلى جانب السلتة والشفوت. وتدخل الذرة أيضاً في «الجحين» الذي يُعجن ويُدخل التنور ويؤكل فتة أو مع الفول والفاصوليا.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Shafoot_with_Vegetables.jpg/960px-Shafoot_with_Vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "غسان السقاف",
+            "license": "CC BY-SA 3.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Shafoot_with_Vegetables.jpg",
+            "title": "File:Shafoot with Vegetables.jpg"
+          }
+        }
+      }
     },
     {
       "id": "saada",
@@ -1407,8 +1955,36 @@
         {
           "title": "UNESCO - Historic City of Saada (Tentative List 6871)",
           "url": "https://whc.unesco.org/en/tentativelists/6871/"
+        },
+        {
+          "title": "صعدة.. معالم تاريخية حية",
+          "url": "https://www.yemeress.com/sep26/4897"
         }
-      ]
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الثوب والجنبية الصعدية",
+          "text": "يقوم زي الرجل في صعدة على الثوب والجنبية التي تتوسط الخصر والشال المتدلي على الكتفين، وهو من أنماط شمال اليمن القبلية. وتشتهر صعدة أيضاً بصياغة الفضة، ومنها الأساور ذات الحبيبات المعقدة، وبصناعة نصل الجنبية الصعدي تاريخياً.",
+          "photo": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yemen%2C_gente_1987_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "author": "LBM1948",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Yemen,_gente_1987_05.jpg",
+            "title": "File:Yemen, gente 1987 05.jpg"
+          }
+        },
+        "food": {
+          "title": "الكواعب والسبايا",
+          "text": "تتميز صعدة بأكلة «الكواعب»، وهي ملعقة من العجين المطبوخ تُحتسى مع حساء اللحم وتؤكل معه. كما تحضر على مائدتها السلتة وبنت الصحن والسبايا والسوسي ولحم الخراف المشوي.",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sabaya.jpg/960px-Sabaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "author": "Linoydvd",
+            "license": "CC BY-SA 4.0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Sabaya.jpg",
+            "title": "File:Sabaya.jpg"
+          }
+        }
+      }
     }
   ]
 }
