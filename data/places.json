@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 23,
+  "dataVersion": 24,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -3975,7 +3975,7 @@
           "url": "https://mapcarta.com/12491856"
         }
       ],
-      "image": "",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIVOvn5DSku8_RQwXEuq2eQwGS986JkBYUDaLRctZVgwK5iyH1Fi3F6pYJK8HejlV_Yd8fDQv71ajlDhC7D7IeJfWcFQo9F10Xr1QyyZNmDvSTWVpSor5Bil9p3P2THpj4-fvZJZSIc6I/s640/%25D8%25AD%25D8%25B5%25D9%2586+%25D8%25A7%25D9%2584%25D9%2585%25D9%2586%25D8%25A7%25D8%25B1+%25D9%2585%25D8%25B9+%25D8%25A7%25D9%2584%25D8%25AE%25D8%25B6%25D8%25B1%25D8%25A9+.jpg",
       "images": [],
       "imageSource": "",
       "imageCredits": [
@@ -3990,6 +3990,13 @@
           "license": "بإذن المصور",
           "pageUrl": "https://www.instagram.com/reel/DbbdHVqjMn1/",
           "title": "حصن المنار وجبل المنار في بعدان"
+        },
+        {
+          "author": "د. زكريا يحيى الدهوه",
+          "license": "بإذن المصور",
+          "pageUrl": "http://baadanpress.blogspot.com/2015/11/Al-Manar.historic.castle.html",
+          "title": "حصن المنار، عزلة المنار، بعدان، إب (2014)",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIVOvn5DSku8_RQwXEuq2eQwGS986JkBYUDaLRctZVgwK5iyH1Fi3F6pYJK8HejlV_Yd8fDQv71ajlDhC7D7IeJfWcFQo9F10Xr1QyyZNmDvSTWVpSor5Bil9p3P2THpj4-fvZJZSIc6I/s640/%25D8%25AD%25D8%25B5%25D9%2586+%25D8%25A7%25D9%2584%25D9%2585%25D9%2586%25D8%25A7%25D8%25B1+%25D9%2585%25D8%25B9+%25D8%25A7%25D9%2584%25D8%25AE%25D8%25B6%25D8%25B1%25D8%25A9+.jpg"
         }
       ],
       "socialLinks": [
@@ -4018,7 +4025,23 @@
           "title": "الوصول إلى حصن المنار"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "جولة داخل حصن المنار فوق جبل المنار",
+          "url": "https://www.instagram.com/reel/DQspwnMiEK2/",
+          "source": "احمد الخضر @09gp"
+        },
+        {
+          "title": "الوصول إلى حصن المنار",
+          "url": "https://www.instagram.com/reel/DEkrNiPNEu-/",
+          "source": "إتريك 24 @etreek24"
+        },
+        {
+          "title": "تصوير جوي لجبل المنار في بعدان",
+          "url": "https://www.instagram.com/reel/DIPGvXruxqR/",
+          "source": "حاشد القيدله @hashed.q"
+        }
+      ]
     },
     {
       "id": "al-jalaliya-madrasa-ibb",
@@ -4127,10 +4150,18 @@
           "url": "https://mapcarta.com/12486118"
         }
       ],
-      "image": "",
+      "image": "https://reefyemen.net/wp-content/uploads/2025/08/2025-08-22-23-38-29_1600458-480x360.avif",
       "images": [],
       "imageSource": "",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "محمد راجح عبر ريف اليمن",
+          "license": "بإذن المصور",
+          "pageUrl": "https://reefyemen.net/%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d9%83%d8%b1-%d8%a3%d9%83%d8%a8%d8%b1-%d8%a7%d9%84%d8%ad%d8%b5%d9%88%d9%86-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84",
+          "title": "جبل وحصن التعكر، إب",
+          "url": "https://reefyemen.net/wp-content/uploads/2025/08/2025-08-22-23-38-29_1600458-480x360.avif"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "Facebook",
@@ -4257,7 +4288,13 @@
           "title": "مدينة ذي السفال: تلال خضراء وبيوت حجرية ومدرجات"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "مدينة ذي السفال: تلال وبيوت حجرية ومدرجات",
+          "url": "https://www.facebook.com/reel/1399849785547353/",
+          "source": "يعقوب القادري"
+        }
+      ]
     },
     {
       "id": "zafar-yarim-himyar",
@@ -4889,10 +4926,18 @@
       "mapUrl": "",
       "contact": "",
       "featured": false,
-      "image": "",
+      "image": "https://raimhpost.com/wp-content/uploads/2021/08/منطقة-شاحط-الجبين-696x382.jpg",
       "images": [],
       "imageSource": "",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "ريمة بوست",
+          "license": "بإذن المصور",
+          "pageUrl": "http://raimhpost.com/2021/11/21/rr/",
+          "title": "منطقة شاحط، الجبين، ريمة",
+          "url": "https://raimhpost.com/wp-content/uploads/2021/08/منطقة-شاحط-الجبين-696x382.jpg"
+        }
+      ],
       "id": "al-jabin-historic-city",
       "category": "مدن تاريخية",
       "name": "مدينة الجبين التاريخية",
@@ -4938,9 +4983,21 @@
           "url": "https://www.instagram.com/p/DG8xodkNm6A/",
           "author": "فؤاد الشاوش @fwad.alshawsh",
           "title": "صورة جوية لبلدة الجبين"
+        },
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/ahmdmhmd.alwhysh/posts/pfbid0x4rByYgeEbB4EryWAupDuF2SQxABHti3nMXShpzTgZw2E5psuJmrCBm9QarBSwxnl",
+          "author": "أحمد الوحيش",
+          "title": "بانوراما الجبين، ريمة"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "تصوير جوي لمدينة الجبين",
+          "url": "https://www.instagram.com/reel/DL8NXKsq2VH/",
+          "source": "ℳ𝒜ℋℰℛ @m332aher_"
+        }
+      ]
     },
     {
       "type": "place",
@@ -4948,10 +5005,35 @@
       "mapUrl": "",
       "contact": "",
       "featured": false,
-      "image": "",
-      "images": [],
+      "image": "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc15e4_%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B9%D9%88%D8%B1%20%D8%B1%D9%8A%D9%85%D8%A9.jpeg",
+      "images": [
+        "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc15e3_%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B9%D9%88%D8%B1%202.jpeg",
+        "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc15e2_%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A7%D8%B9%D9%88%D8%B1%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84.jpeg"
+      ],
       "imageSource": "",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "منصة خيوط",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.khuyut.net/blog/alawar-mosque-raimah",
+          "title": "جامع الأعور، بني الضبيبي، الجبين، ريمة",
+          "url": "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc15e4_%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B9%D9%88%D8%B1%20%D8%B1%D9%8A%D9%85%D8%A9.jpeg"
+        },
+        {
+          "author": "منصة خيوط",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.khuyut.net/blog/alawar-mosque-raimah",
+          "title": "جامع الأعور، بني الضبيبي، الجبين، ريمة",
+          "url": "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc15e3_%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B9%D9%88%D8%B1%202.jpeg"
+        },
+        {
+          "author": "منصة خيوط",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.khuyut.net/blog/alawar-mosque-raimah",
+          "title": "جامع الأعور، بني الضبيبي، الجبين، ريمة",
+          "url": "https://cdn.prod.website-files.com/685025c572fb453154bbe7e0/685025c572fb453154bc15e2_%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A7%D8%B9%D9%88%D8%B1%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84.jpeg"
+        }
+      ],
       "id": "al-awar-mosque",
       "category": "معالم أثرية",
       "name": "مسجد الأعور في بني الضبيبي",
@@ -4989,7 +5071,13 @@
           "title": "جولة في جامع الأعور من الداخل والخارج"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "جولة في جامع الأعور من الداخل والخارج",
+          "url": "https://www.facebook.com/reel/4589731737948766/",
+          "source": "ابو اصيل مهدي الضبيبي"
+        }
+      ]
     },
     {
       "type": "place",
@@ -5201,7 +5289,13 @@
           "title": "جولة بصرية في جبل الدومر بريمة"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "جولة بصرية في جبل الدومر بريمة",
+          "url": "https://www.facebook.com/reel/2852013271866373/",
+          "source": "د. علي عبدالله الدومري"
+        }
+      ]
     },
     {
       "type": "place",
@@ -6557,10 +6651,27 @@
       "city": "لحج",
       "shortDescription": "ساحل لحج الغربي على خليج عدن قرب باب المندب، شواطئ هادئة وخلجان صيد.",
       "description": "في مديرية المضاربة والعارة غرب محافظة لحج يطل الساحل على خليج عدن قرب مدخل باب المندب، حيث يمتد رأس العارة بشواطئ رملية وصخرية وخلجان صغيرة تعيش عليها قرى الصيادين. إنه ساحل لحج الوحيد على البحر، بعيد عن صخب الموانئ، تحده جبال المقاطرة من الشمال ومياه الخليج من الجنوب، ويمنح زائره مشهداً خاماً لالتقاء الجبل بالبحر عند بوابة المضيق.",
-      "image": "",
+      "image": "https://www.adngad.net/UploadFiles/2025/Apr/29/03c953c0-d2f6-4692-9301-81d8e7aef068.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://www.adngad.net/UploadFiles/2025/Apr/29/ccd8341e-33aa-40d3-a835-f1439de76f6b.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "السلطة المحلية بمحافظة لحج عبر عدن الغد",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.adngad.net/news/795548",
+          "title": "رأس العارة والمضاربة، لحج",
+          "url": "https://www.adngad.net/UploadFiles/2025/Apr/29/03c953c0-d2f6-4692-9301-81d8e7aef068.jpg"
+        },
+        {
+          "author": "السلطة المحلية بمحافظة لحج عبر عدن الغد",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.adngad.net/news/795548",
+          "title": "رأس العارة والمضاربة، لحج",
+          "url": "https://www.adngad.net/UploadFiles/2025/Apr/29/ccd8341e-33aa-40d3-a835-f1439de76f6b.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 12.75,
       "lng": 43.85,
@@ -6589,7 +6700,13 @@
           "title": "ساحل رأس العارة والمضاربة"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "تصوير جوي لشبه جزيرة رأس العارة وساحلها",
+          "url": "https://www.facebook.com/reel/1725309715345397/",
+          "source": "صالح الصبيحي"
+        }
+      ]
     },
     {
       "id": "zinjibar-coast-abyan",
@@ -6681,7 +6798,18 @@
           "title": "شقرة"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "مصنع أسماك شقرة والبلدة الساحلية",
+          "url": "https://www.facebook.com/reel/4488127091451761/",
+          "source": "راجح عبدالرب العمري"
+        },
+        {
+          "title": "صيد الديرك قبالة شقرة، أبين",
+          "url": "https://www.instagram.com/reel/DQd_IQfEtaP/",
+          "source": "قناة بلقيس @belqees.tv"
+        }
+      ]
     },
     {
       "id": "abyan-delta-batis-ja-ar",
@@ -6747,10 +6875,27 @@
       "city": "أبين",
       "shortDescription": "عاصمة سلطنة العوالق السفلى سابقاً، حيث يصب وادي أحور في خليج عدن.",
       "description": "في شرق محافظة أبين تقع أحور، عاصمة سلطنة العوالق السفلى سابقاً، حيث ينحدر وادي أحور من الجبال ليصب في خليج عدن قرب بلدة ساحلية تعيش على الصيد والزراعة في بطن الوادي. في أحور متحف للمخطوطات والقطع والوثائق بحسب مصدر ثانوي، يحفظ ذاكرة السلطنة والمشيخات المجاورة. يجمع المكان بين وادٍ أخضر موسمي وساحل رملي واسع وذاكرة سلطانية، في أقصى شرق أبين على طريق شبوة.",
-      "image": "",
+      "image": "https://abyanmedia.com/wp-content/uploads/2024/08/IMG-20240821-WA0039-780x470.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://abyanmedia.com/wp-content/uploads/2023/10/IMG-20231026-WA0035.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "أبين ميديا",
+          "license": "بإذن المصور",
+          "pageUrl": "https://abyanmedia.com/archives/84464",
+          "title": "سيول وادي أحور، أبين",
+          "url": "https://abyanmedia.com/wp-content/uploads/2024/08/IMG-20240821-WA0039-780x470.jpg"
+        },
+        {
+          "author": "أبين ميديا",
+          "license": "بإذن المصور",
+          "pageUrl": "https://abyanmedia.com/archives/46593",
+          "title": "سيول وادي أحور، أبين",
+          "url": "https://abyanmedia.com/wp-content/uploads/2023/10/IMG-20231026-WA0035.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.517,
       "lng": 46.7,
@@ -7504,7 +7649,13 @@
           "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9_%D9%85%D9%83%D9%8A%D8%B1%D8%A7%D8%B3"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "قرية حسين في وادي شرجان",
+          "url": "https://www.instagram.com/reel/Db_LcGclSPS/",
+          "source": "جمال هيثم @jamalsaed9999"
+        }
+      ],
       "socialLinks": []
     },
     {
@@ -7677,10 +7828,18 @@
       "city": "شبوة",
       "shortDescription": "مدينة حضرمية مسوّرة في وادي ميفعة بتحصينات وأبراج ومعابد محفوظة جيداً.",
       "description": "نقب الهجر هو ميفعة القديمة في وادي ميفعة بمحافظة شبوة، مدينة مزدهرة على طريق البخور بعد شبوة باتجاه الساحل، تذكرها ملفات اليونسكو بتحصينات وأبراج ومعابد ذات بقايا محفوظة جيداً، وكانت من مراكز مملكة حضرموت المحصنة كالبريـرة.",
-      "image": "",
+      "image": "https://aden24.net/wp-content/uploads/2024/08/1420456257-1-1.jpg",
       "imageSource": "",
       "images": [],
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "عدن 24",
+          "license": "بإذن المصور",
+          "pageUrl": "https://aden24.net/news/295094",
+          "title": "نقب الهجر، ميفعة القديمة، شبوة",
+          "url": "https://aden24.net/wp-content/uploads/2024/08/1420456257-1-1.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 14.31966,
       "lng": 47.49999,
@@ -7705,7 +7864,18 @@
           "url": "https://whc.unesco.org/en/tentativelists/6855/"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "نقب الهجر",
+          "url": "https://www.facebook.com/reel/965331289307869/",
+          "source": "علي الهتار"
+        },
+        {
+          "title": "نقب الهجر",
+          "url": "https://www.facebook.com/reel/1072123101805919/",
+          "source": "محمد فريد بن همام"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "فيسبوك",
@@ -9110,10 +9280,18 @@
       "city": "المهرة",
       "shortDescription": "بلدة صيد وميناء سمكي على ساحل المهرة الغربي، منفذ المحافظة البحري التجاري.",
       "description": "سيحوت بلدة ساحلية في غرب المهرة عند مصب وادي المسيلة تقريباً، من أكبر تجمعات المحافظة الساحلية ومركز مديريتها، يعيش أهلها على الصيد والتجارة. وقربها ميناء نشطون، المنفذ البحري الرئيس للمهرة لتصدير الأسماك واستقبال البضائع، على ساحل رملي طويل تحفه الهضاب.",
-      "image": "",
+      "image": "https://saqeef.net/wp-content/uploads/2025/02/saqeef-2025-02-07-236441.jpg",
       "imageSource": "",
       "images": [],
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "منصة سقيف",
+          "license": "بإذن المصور",
+          "pageUrl": "https://saqeef.net/736",
+          "title": "بئر دنوجر قرب ساحل عتاب، سيحوت، المهرة",
+          "url": "https://saqeef.net/wp-content/uploads/2025/02/saqeef-2025-02-07-236441.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.211,
       "lng": 51.246,
@@ -9139,7 +9317,13 @@
           "url": "https://yemenlg.org/governorates/al-mahra/"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "سيحوت ونشطون",
+          "url": "https://www.facebook.com/reel/1878186676178036/",
+          "source": "سعوود النعماني"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "فيسبوك",
@@ -9214,10 +9398,59 @@
       "city": "المهرة",
       "shortDescription": "حفرة إذابة عميقة في صحراء شحن بالمهرة، نزلها فريق كهوف عُماني عام 2021م.",
       "description": "حفرة خسف طبيعية في منطقة فوجيت بمديرية شحن شمال المهرة، قطر فتحتها نحو 30 متراً وعمقها 112 متراً ويتسع قاعها إلى نحو 116 متراً. يسميها السكان محلياً بئر برهوت، لكن نسبتها إلى بئر برهوت المذكورة في التراث في وادٍ بحضرموت مختلف فيها، ويرجح باحثون أنها ليست المقصودة.",
-      "image": "",
+      "image": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت2-150x150.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت4-150x150.jpg",
+        "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت6-150x150.jpg",
+        "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت3-150x150.jpg",
+        "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت7-150x150.jpg",
+        "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت1-150x150.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "الفريق العماني لاستكشاف الكهوف عبر أبين اليوم",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.abyantoday.net/34029",
+          "title": "خسفيت فوجيت (بئر برهوت)، المهرة",
+          "url": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت2-150x150.jpg"
+        },
+        {
+          "author": "الفريق العماني لاستكشاف الكهوف عبر أبين اليوم",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.abyantoday.net/34029",
+          "title": "خسفيت فوجيت (بئر برهوت)، المهرة",
+          "url": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت4-150x150.jpg"
+        },
+        {
+          "author": "الفريق العماني لاستكشاف الكهوف عبر أبين اليوم",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.abyantoday.net/34029",
+          "title": "خسفيت فوجيت (بئر برهوت)، المهرة",
+          "url": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت6-150x150.jpg"
+        },
+        {
+          "author": "الفريق العماني لاستكشاف الكهوف عبر أبين اليوم",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.abyantoday.net/34029",
+          "title": "خسفيت فوجيت (بئر برهوت)، المهرة",
+          "url": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت3-150x150.jpg"
+        },
+        {
+          "author": "الفريق العماني لاستكشاف الكهوف عبر أبين اليوم",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.abyantoday.net/34029",
+          "title": "خسفيت فوجيت (بئر برهوت)، المهرة",
+          "url": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت7-150x150.jpg"
+        },
+        {
+          "author": "الفريق العماني لاستكشاف الكهوف عبر أبين اليوم",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.abyantoday.net/34029",
+          "title": "خسفيت فوجيت (بئر برهوت)، المهرة",
+          "url": "https://www.abyantoday.net/wp-content/uploads/2021/09/بئر-برهوت1-150x150.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 17.3403,
       "lng": 52.4439,
@@ -9244,7 +9477,18 @@
           "url": "https://al-ain.com/article/well-barhout-yemen"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "خسفيت فوجيت",
+          "url": "https://www.instagram.com/reel/DO1gKf3DFur/",
+          "source": "مدار المهرة"
+        },
+        {
+          "title": "خسفيت فوجيت",
+          "url": "https://www.instagram.com/reel/DeP2qlIuBSn/",
+          "source": "عمار ون"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "إنستغرام",
@@ -10599,10 +10843,18 @@
       "city": "الضالع",
       "shortDescription": "مدينة حدودية تاريخية قرب أطلال جيشان ولوحة جرف النابرة الصخرية برسوم وكتابات مسندية.",
       "description": "كانت قعطبة على خط تماس الشطرين قبل وحدة 1990. وعلى بعد نحو 15 كم شمال شرقها تقع أطلال جيشان، وفي منطقة هجار يقع جرف النابرة، لوحة صخرية طويلة برسوم حمراء وكتابات مسندية.",
-      "image": "",
+      "image": "https://reefyemen.net/wp-content/uploads/2026/08/2026-09-01-19-47-49_292069.jpg",
       "imageSource": "",
       "images": [],
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "ريف اليمن",
+          "license": "بإذن المصور",
+          "pageUrl": "https://reefyemen.net/%d8%ac%d9%8a%d8%b4%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d8%a8%d9%82%d8%a7%d9%8a%d8%a7-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9-%d8%aa%d9%86",
+          "title": "جيشان العود، الضالع",
+          "url": "https://reefyemen.net/wp-content/uploads/2026/08/2026-09-01-19-47-49_292069.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 13.85493,
       "lng": 44.7058,
@@ -11626,7 +11878,13 @@
           "url": "https://yemen-nic.info/gover/mahweet/tursm/"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "جبل حفاش",
+          "url": "https://www.facebook.com/reel/1147150620595244/",
+          "source": "صاحب المنشور"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "فيسبوك",
@@ -11931,7 +12189,18 @@
           "title": "كحلان عفار وحصنها"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "كحلان عفار وحصنها",
+          "url": "https://www.facebook.com/reel/1246992700937940/",
+          "source": "طارق حذافة"
+        },
+        {
+          "title": "كحلان عفار وحصنها",
+          "url": "https://www.facebook.com/reel/4478515335774329/",
+          "source": "توفيق"
+        }
+      ]
     },
     {
       "id": "al-mahabisha-sharafin",
@@ -11941,10 +12210,35 @@
       "city": "حجة",
       "shortDescription": "مدينة على ذروة جبال الشرفين شمال غرب حجة، بمدرجات خضراء وحصون وجوامع تاريخية.",
       "description": "تقع المحابشة بين مدينتي حجة وكحلان الشرف، على بعد نحو 85 كم من مركز المحافظة، في سلسلة جبال الشرفين التي تتراوح ارتفاعاتها بين 2,000 و2,500 متر بحسب المصادر. تشتهر بطبيعتها الخضراء ومدرجاتها وكهوفها ومدافنها الصخرية وحصونها وجوامعها التاريخية.",
-      "image": "",
+      "image": "https://reefyemen.net/wp-content/uploads/2024/03/2024-03-28-21-33-19_1568892.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://reefyemen.net/wp-content/uploads/2024/03/2024-03-28-21-36-45_1568900.jpg",
+        "https://www.saba.ye/storage/larage/465f89ca34e424713a81b3c935201b19.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "عبد الرحمن راشد عبر ريف اليمن",
+          "license": "بإذن المصور",
+          "pageUrl": "https://reefyemen.net/%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%a8%d8%b4%d8%a9-%d9%81%d9%8a-%d8%ad%d8%ac%d8%a9-%d9%88%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%b9%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%ad%d8%b1%d8%a9",
+          "title": "المحابشة، حجة",
+          "url": "https://reefyemen.net/wp-content/uploads/2024/03/2024-03-28-21-33-19_1568892.jpg"
+        },
+        {
+          "author": "عبد الرحمن راشد عبر ريف اليمن",
+          "license": "بإذن المصور",
+          "pageUrl": "https://reefyemen.net/%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%a8%d8%b4%d8%a9-%d9%81%d9%8a-%d8%ad%d8%ac%d8%a9-%d9%88%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%b9%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%ad%d8%b1%d8%a9",
+          "title": "المحابشة، حجة",
+          "url": "https://reefyemen.net/wp-content/uploads/2024/03/2024-03-28-21-36-45_1568900.jpg"
+        },
+        {
+          "author": "وكالة سبأ",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.saba.ye/ar/video772.htm",
+          "title": "مناظر الشرفين، حجة",
+          "url": "https://www.saba.ye/storage/larage/465f89ca34e424713a81b3c935201b19.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.929,
       "lng": 43.448,
@@ -11991,10 +12285,43 @@
       "city": "حجة",
       "shortDescription": "مدينة ساحلية على البحر الأحمر بشواطئ رملية وميناء تاريخي وقلعة القماحية.",
       "description": "ميدي مدينة ومركز مديرية على ساحل البحر الأحمر في تهامة حجة، بلغ سكان المدينة 7,377 نسمة في تعداد 2004. تتميز بشواطئ ناعمة وجزر متناثرة وشعاب مرجانية، وبأجزاء قديمة وقلاع تاريخية، وبأسواق شعبية ومشغولات من سعف النخيل.",
-      "image": "",
+      "image": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_2df79b0c-876f-4175-943f-72b135c69e04.jpg",
       "imageSource": "",
-      "images": [],
-      "imageCredits": [],
+      "images": [
+        "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_02255868-1f0c-4d1a-8509-9aab306e41fe.jpg",
+        "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_49ed24c0-0912-4bd1-bfe5-f05ab3bc91b6.jpg",
+        "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_2f7f3121-6f9f-40a2-8a68-f54dd53854a6.jpg"
+      ],
+      "imageCredits": [
+        {
+          "author": "Mohammed Al-Wafi / شينخوا",
+          "license": "بإذن المصور",
+          "pageUrl": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/c.html",
+          "title": "شاطئ مديرية ميدي، حجة",
+          "url": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_2df79b0c-876f-4175-943f-72b135c69e04.jpg"
+        },
+        {
+          "author": "Mohammed Al-Wafi / شينخوا",
+          "license": "بإذن المصور",
+          "pageUrl": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/c.html",
+          "title": "شاطئ مديرية ميدي، حجة",
+          "url": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_02255868-1f0c-4d1a-8509-9aab306e41fe.jpg"
+        },
+        {
+          "author": "Mohammed Al-Wafi / شينخوا",
+          "license": "بإذن المصور",
+          "pageUrl": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/c.html",
+          "title": "شاطئ مديرية ميدي، حجة",
+          "url": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_49ed24c0-0912-4bd1-bfe5-f05ab3bc91b6.jpg"
+        },
+        {
+          "author": "Mohammed Al-Wafi / شينخوا",
+          "license": "بإذن المصور",
+          "pageUrl": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/c.html",
+          "title": "شاطئ مديرية ميدي، حجة",
+          "url": "https://english.news.cn/20230204/5dfde26755bf4362a3406ce3ca077cb4/202302045dfde26755bf4362a3406ce3ca077cb4_2f7f3121-6f9f-40a2-8a68-f54dd53854a6.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 16.192,
       "lng": 42.889,
@@ -12037,7 +12364,13 @@
           "title": "ميدي وساحلها وميناؤها"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "شاطئ ميدي",
+          "url": "https://www.instagram.com/reel/DEeefehNftA/",
+          "source": "صاحب المنشور"
+        }
+      ]
     },
     {
       "id": "midi-islands",
@@ -12129,7 +12462,13 @@
           "title": "حرض وواديها"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "حرض وواديها، حجة",
+          "url": "https://www.facebook.com/reel/1733471287366414/",
+          "source": "يحيى الحدادي"
+        }
+      ]
     },
     {
       "id": "wadi-mawr",
@@ -12195,10 +12534,18 @@
       "city": "حجة",
       "shortDescription": "وديان خضراء وشلالات موسمية قرب مدينة حجة بين المدرجات والقرى المعلقة.",
       "description": "يذكر المركز الوطني للمعلومات ومصادر سياحية وادي شرس بمناظره الجميلة وشلالات وادي عين علي القريبة من مدينة حجة، ضمن وديان عميقة تقطع مرتفعات المحافظة وتتخللها مدرجات زراعية وقرى على السفوح وبساتين بن وفاكهة. جريان الشلالات موسمي يرتبط بأمطار الصيف.",
-      "image": "",
+      "image": "https://www.hajjahnews.com/wp-content/uploads/2025/12/IMG_20251215_204544_204-1024x576.jpg",
       "imageSource": "",
       "images": [],
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "أخبار حجة",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.hajjahnews.com/?p=36223",
+          "title": "وادي شرس، حجة",
+          "url": "https://www.hajjahnews.com/wp-content/uploads/2025/12/IMG_20251215_204544_204-1024x576.jpg"
+        }
+      ],
       "mapUrl": "",
       "lat": 15.73,
       "lng": 43.55,
@@ -12237,7 +12584,23 @@
           "title": "وادي شرس وشلالات عين علي"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "شلالات عين علي، حجة",
+          "url": "https://www.instagram.com/reel/DPjnzkZiPHB/",
+          "source": "مالك عبدالله @vz57i"
+        },
+        {
+          "title": "وادي شرس وشلالات عين علي",
+          "url": "https://www.facebook.com/reel/2201810150378425/",
+          "source": "صاحب المنشور"
+        },
+        {
+          "title": "وادي شرس وشلالات عين علي",
+          "url": "https://www.facebook.com/reel/1117996294395252/",
+          "source": "صاحب المنشور"
+        }
+      ]
     },
     {
       "id": "historic-city-saada",
@@ -12423,9 +12786,21 @@
           "url": "https://www.facebook.com/HusseinAlQumadi/posts/pfbid031zysfAqAaNzacjhapAAmb49b59o7sFJNYFjGzrdXz5WK1VGYWuq4fwg6uX4oZxE267BeawQgmmihG5b1Cl",
           "author": "",
           "title": "قلعة السنارة"
+        },
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/Saadacityofpeace/posts/pfbid02RZKJvVpCRxXT6VHtEwUcy5edAgyGXHvoxG4RaHQNCeUjyGnhAdUyu7KeT4pRVZ1wl",
+          "author": "مدينة السلام #صعدة",
+          "title": "صور قلعة السنارة الأثرية"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "قلعة وحصن السنارة، صعدة",
+          "url": "https://www.youtube.com/watch?v=buuNkKRcP9A",
+          "source": "يوتيوب"
+        }
+      ]
     },
     {
       "id": "haram-castle-razih",
@@ -12467,8 +12842,21 @@
           "url": "https://www.yemen-nic.info/gover/saedaa/tursm/"
         }
       ],
-      "socialLinks": [],
-      "videos": []
+      "socialLinks": [
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/mrshd.alfqyt/posts/pfbid029pKouLmHY9vuRk6BNSPurooZgYWeaDmZkBjV6jxn7qkcF7P2XFbGNRvnugrkwTadl",
+          "author": "ابو يمان",
+          "title": "قلعة حرم، رازح، صعدة"
+        }
+      ],
+      "videos": [
+        {
+          "title": "جولة في قلعة حرم برازح",
+          "url": "https://www.facebook.com/61578378656895/videos/2111277636365173/",
+          "source": "جميل زابن الرازحي"
+        }
+      ]
     },
     {
       "id": "shathaba-castle-razih",
