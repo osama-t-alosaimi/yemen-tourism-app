@@ -180,10 +180,11 @@
         const t = ctx.currentTime + i * 0.14;
         gain.gain.setValueAtTime(0.0001, t);
         gain.gain.exponentialRampToValueAtTime(0.32, t + 0.02);
-        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.9);
+        /* Long smooth fade-out: the tone slowly disappears. */
+        gain.gain.setTargetAtTime(0.0001, t + 0.25, 0.55);
         osc.connect(gain).connect(ctx.destination);
         osc.start(t);
-        osc.stop(t + 0.95);
+        osc.stop(t + 2.6);
       });
     } catch (e) { /* sound is optional */ }
     try { if (navigator.vibrate) navigator.vibrate([120, 60, 120]); } catch (e) {}
