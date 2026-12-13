@@ -74,11 +74,25 @@
     el.innerHTML =
       (message ? '<p class="visitor-msg">' + message + "</p>" : "") +
       (locOn
-        ? '<div class="visitor-row"><span>📍 موقعك مفعّل — نعرض الأقرب إليك أولاً، وموقعك لا يغادر جهازك.</span>' +
-          '<button type="button" class="btn ghost small" id="visitorLocOff">إيقاف الموقع</button></div>'
+        ? '<div class="visitor-row"><span>📍 موقعك مفعّل' +
+          (prefs.locationName ? " (" + prefs.locationName + ")" : "") +
+          ' — نعرض الأقرب إليك أولاً، وموقعك لا يغادر جهازك.</span>' +
+          '<span class="visitor-actions">' +
+          (prefs.lat != null
+            ? '<a class="btn ghost small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' +
+              prefs.lat + "," + prefs.lng + '">موقعي على الخريطة</a>' : "") +
+          '<button type="button" class="btn ghost small" id="visitorLocOff">إيقاف الموقع</button></span></div>'
         : showLocAsk
-          ? '<div class="visitor-row"><span>📍 حدّد موقعك لنعرض لك أقرب المعالم إليك. موقعك يبقى في جهازك ولا يُرسل لأي خادم.</span>' +
+          ? '<div class="visitor-row"><span>📍 حدّد موقعك لنعرض لك أقرب المعالم والفنادق إليك. موقعك يبقى في جهازك ولا يُرسل لأي خادم.</span>' +
             '<span class="visitor-actions"><button type="button" class="btn gold small" id="visitorLocBtn">حدد موقعي</button>' +
+            '<select id="visitorLocPick" class="btn ghost small" aria-label="اختر محافظتك">' +
+            '<option value="">أو اختر محافظتك</option>' +
+            [["صنعاء",15.369,44.191],["إب",13.966,44.183],["عدن",12.785,45.018],
+             ["تعز",13.579,44.020],["الحديدة",14.798,42.954],["حضرموت",14.537,49.129],
+             ["مأرب",15.462,45.325],["سقطرى",12.463,53.823],["ذمار",14.542,44.405],
+             ["عمران",15.659,43.944],["حجة",15.694,43.602],["صعدة",16.940,43.763]]
+              .map((c) => '<option value="' + c[1] + "," + c[2] + "," + c[0] + '">' + c[0] + "</option>").join("") +
+            "</select>" +
             '<button type="button" class="btn ghost small" id="visitorLocLater">لاحقاً</button></span></div>'
           : "") +
       (showNotifAsk
@@ -91,6 +105,18 @@
           : "");
     const locBtn = document.getElementById("visitorLocBtn");
     if (locBtn) locBtn.addEventListener("click", requestLocation);
+    const locPick = document.getElementById("visitorLocPick");
+    if (locPick) locPick.addEventListener("change", () => {
+      const parts = locPick.value.split(",");
+      if (parts.length !== 3) return;
+      prefs.lat = Number(parts[0]);
+      prefs.lng = Number(parts[1]);
+      prefs.locationName = parts[2];
+      prefs.locationEnabled = true;
+      prefs.locationDismissed = false;
+      savePrefs(); renderBanner();
+      if (onLocationChange) onLocationChange();
+    });
     const locLater = document.getElementById("visitorLocLater");
     if (locLater) locLater.addEventListener("click", () => {
       prefs.locationDismissed = true; savePrefs(); renderBanner();
