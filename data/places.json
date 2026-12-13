@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 22,
+  "dataVersion": 23,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -1794,6 +1794,12 @@
           "author": "",
           "license": "",
           "pageUrl": ""
+        },
+        {
+          "author": "سليمان النمر @8.ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DZDJmhCMJOo/",
+          "title": "حصن حب"
         }
       ],
       "socialLinks": [
@@ -2163,9 +2169,21 @@
           "author": "Aadl57",
           "license": "CC BY-SA 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D9%85%D8%A7%D9%84_2.jpg"
+        },
+        {
+          "author": "سليمان النمر @8.ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DGQ30-FMrkb/",
+          "title": "جبل بعدان"
         }
       ],
       "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DGQ30-FMrkb/",
+          "author": "سليمان النمر @8.ibb",
+          "title": "جبل بعدان — تصوير سليمان النمر، بإذنه"
+        },
         {
           "platform": "Instagram",
           "url": "https://www.instagram.com/reel/DNi0qgpIAW4/",
@@ -3966,9 +3984,21 @@
           "license": "بإذن المصور",
           "pageUrl": "https://www.instagram.com/reel/DIPGvXruxqR/",
           "title": "جبل المنار، بعدان"
+        },
+        {
+          "author": "سليمان النمر @8.ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DbbdHVqjMn1/",
+          "title": "حصن المنار وجبل المنار في بعدان"
         }
       ],
       "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DbbdHVqjMn1/",
+          "author": "سليمان النمر @8.ibb",
+          "title": "حصن المنار وجبل المنار في بعدان — تصوير سليمان النمر، بإذنه"
+        },
         {
           "platform": "Instagram",
           "url": "https://www.instagram.com/reel/DIPGvXruxqR/",
