@@ -939,3 +939,11 @@ body { overflow-x:hidden; }
 .room-status { font-weight:800; font-size:.85rem; padding:4px 10px; border-radius:999px; }
 .room-status.ok { background:#e6f4ea; color:#1e7d32; }
 .room-status.no { background:#fdecea; color:#b3261e; }
+
+/* Booking form */
+.booking-form { display:flex; flex-direction:column; gap:10px; background:#fffdf7;
+  border:1.5px solid var(--gold); border-radius:16px; padding:14px; }
+.booking-form h4 { margin:0; color:var(--brown-dark); }
+.booking-form label { display:flex; flex-direction:column; gap:4px; font-weight:700; font-size:.9rem; }
+.booking-form input { padding:10px 12px; border:1.5px solid var(--line); border-radius:12px; font:inherit; }
+.booking-note { margin:0; font-size:.85rem; color:var(--muted, #777); }

@@ -162,10 +162,9 @@ function hotelRoomsHtml(place) {
       const price = room.price
         ? Number(room.price).toLocaleString("ar") + " " + (room.currency || place.currency || "ر.ي") + " / ليلة"
         : "السعر عند التواصل";
-      const bookBtn = available && wa
-        ? '<a class="btn gold small" target="_blank" rel="noopener" href="https://wa.me/' + wa +
-          "?text=" + encodeURIComponent("السلام عليكم، أرغب بحجز " + room.name + " في " + place.name + " عبر تطبيق سياحة اليمن") +
-          '">احجز</a>'
+      const bookBtn = available
+        ? '<button type="button" class="btn gold small" data-book-room="' +
+          escapeHtml(room.name) + '">احجز</button>'
         : "";
       return '<div class="room-card' + (available ? "" : " booked") + '">' +
         '<div class="room-info"><strong>' + escapeHtml(room.name) + "</strong>" +
@@ -173,7 +172,47 @@ function hotelRoomsHtml(place) {
         '<span class="room-price">💰 ' + escapeHtml(price) + "</span></div>" +
         '<span class="room-status ' + (available ? "ok" : "no") + '">' +
         (available ? "متاحة" : "محجوزة") + "</span>" + bookBtn + "</div>";
-    }).join("") + "</section>";
+    }).join("") +
+    '<form class="booking-form hidden" id="bookingForm">' +
+      '<h4 id="bookingTitle">طلب حجز</h4>' +
+      '<label>اسمك<input id="bkName" required placeholder="الاسم الكامل"></label>' +
+      '<label>رقم جوالك<input id="bkPhone" required inputmode="tel" placeholder="7xxxxxxxx"></label>' +
+      '<label>تاريخ الوصول<input id="bkDate" type="date" required></label>' +
+      '<label>عدد الليالي<input id="bkNights" type="number" min="1" value="1" required></label>' +
+      '<label>عدد الضيوف<input id="bkGuests" type="number" min="1" value="2" required></label>' +
+      '<button type="submit" class="btn gold">إرسال طلب الحجز للفندق</button>' +
+      '<p class="booking-note">يصل طلبك للفندق عبر واتساب، ويتواصلون معك للتأكيد.</p>' +
+    "</form></section>";
+}
+
+/* Booking: visitor request goes to the hotel on WhatsApp so they can
+   confirm with the guest directly (the link between app and hotel). */
+function mountBooking(place) {
+  const form = document.getElementById("bookingForm");
+  if (!form) return;
+  let roomName = "";
+  document.querySelectorAll("[data-book-room]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      roomName = btn.dataset.bookRoom;
+      document.getElementById("bookingTitle").textContent = "طلب حجز: " + roomName;
+      form.classList.remove("hidden");
+      form.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  });
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const wa = (place.contact || "").replace(/[^\d]/g, "");
+    const msg =
+      "السلام عليكم، طلب حجز جديد من تطبيق سياحة اليمن 🏨\n" +
+      "الفندق: " + place.name + "\nالغرفة: " + roomName + "\n" +
+      "الاسم: " + document.getElementById("bkName").value.trim() + "\n" +
+      "الجوال: " + document.getElementById("bkPhone").value.trim() + "\n" +
+      "الوصول: " + document.getElementById("bkDate").value + "\n" +
+      "الليالي: " + document.getElementById("bkNights").value + "\n" +
+      "الضيوف: " + document.getElementById("bkGuests").value + "\n" +
+      "بانتظار تأكيدكم، شكراً لكم.";
+    if (wa) window.open("https://wa.me/" + wa + "?text=" + encodeURIComponent(msg), "_blank");
+  });
 }
 
 function cardHtml(place) {
@@ -476,6 +515,7 @@ function openDetails(place) {
   });
   /* Comments unlock for signed-in visitors who pressed the heart. */
   let commentsView = null;
+  mountBooking(place);
   const commentsMount = document.getElementById("commentsMount");
   if (commentsMount && window.YemenComments && window.YemenComments.mount) {
     commentsView = window.YemenComments.mount(commentsMount, place, {
