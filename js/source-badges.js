@@ -108,8 +108,13 @@
       html += '<p class="sources-photo-line">الصور: ' + credits.map(function (c) {
           var label = (c.author || "Wikimedia Commons") +
             (c.license ? " · " + c.license : "");
-          return c.pageUrl
-            ? '<a href="' + escapeHtml(c.pageUrl) + '" target="_blank" rel="noopener" title="' +
+          /* Photographer accounts open the photographer's own profile. */
+          var handle = /@([A-Za-z0-9._]+)/.exec(c.author || "");
+          var href = handle
+            ? "https://www.instagram.com/" + handle[1] + "/"
+            : c.pageUrl;
+          return href
+            ? '<a href="' + escapeHtml(href) + '" target="_blank" rel="noopener" title="' +
               escapeHtml(c.title || label) + '">' + escapeHtml(label) + "</a>"
             : escapeHtml(label);
         }).join("، ") + "</p>";
