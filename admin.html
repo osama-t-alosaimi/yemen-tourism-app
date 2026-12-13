@@ -231,6 +231,36 @@
     <div class="wrap">تطبيق سياحة اليمن — لوحة المسؤول تعمل بالكامل داخل متصفحك، بدون حسابات أو اشتراكات.</div>
   </footer>
 
+  <script>
+    /* Tidy the long add form into tap-to-open groups. */
+    document.addEventListener("DOMContentLoaded", function () {
+      var grid = document.querySelector("#placeForm .form-grid");
+      if (!grid) return;
+      var groups = [
+        ["الأساسيات", ["fName", "fType", "fCategory", "fCity", "fShort"]],
+        ["الوصف والتاريخ", ["fDesc", "fFounded", "fHistory", "fArchitecture", "fSignificance", "fFacts", "fSources"]],
+        ["الصور", ["fPhotoFiles", "fImage", "fImages", "fImageSource"]],
+        ["الفندق والخريطة والتواصل", ["fMapUrl", "fContact", "fPrice", "fCurrency", "fBookingStatus", "fBookingStartDate", "fLat", "fLng"]]
+      ];
+      groups.forEach(function (g, idx) {
+        var details = document.createElement("details");
+        details.className = "form-group";
+        if (idx === 0) details.open = true;
+        var summary = document.createElement("summary");
+        summary.textContent = g[0];
+        details.appendChild(summary);
+        var body = document.createElement("div");
+        body.className = "form-grid";
+        g[1].forEach(function (id) {
+          var input = document.getElementById(id);
+          var field = input && input.closest(".field");
+          if (field) body.appendChild(field);
+        });
+        details.appendChild(body);
+        grid.appendChild(details);
+      });
+    });
+  </script>
   <script src="js/data-store.js" defer></script>
   <script src="js/auth-config.js" defer></script>
   <script src="js/analytics.js" defer></script>

@@ -903,3 +903,12 @@ a.source-badge:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(
 .admin-item .row-actions .btn { flex:1; justify-content:center; padding:6px 2px; font-size:.8rem; }
 .panel { border-radius:20px; }
 @media (max-width:560px){ .admin-list{grid-template-columns:repeat(2,1fr);} .admin-shortcuts{grid-template-columns:repeat(4,1fr);} }
+
+/* Admin add-form groups */
+#placeForm > .form-grid { display:flex; flex-direction:column; gap:10px; }
+.form-group { border:1.5px solid var(--line); border-radius:16px; background:#fffdf7; overflow:hidden; }
+.form-group summary { cursor:pointer; font-weight:800; color:var(--brown-dark); padding:14px 16px;
+  list-style:none; display:flex; justify-content:space-between; align-items:center; }
+.form-group summary::after { content:"▾"; color:var(--gold); font-size:20px; }
+.form-group[open] summary::after { content:"▴"; }
+.form-group .form-grid { padding:0 14px 14px; }
