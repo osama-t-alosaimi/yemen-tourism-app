@@ -417,7 +417,7 @@ function openDetails(place) {
       (isHotel ? "" : socialLinksHtml(place)) +
       /* Visitor comments belong to landmarks (as requested); hotel pages
          keep their booking/contact layout unchanged. */
-      (isHotel ? "" : '<div id="commentsMount"></div>') +
+      '<div id="commentsMount"></div>' +
       /* Trusted sources last of all: small badges, content first. */
       (window.YemenSources
         ? window.YemenSources.badgesHtml(place.sources, place.imageCredits)
