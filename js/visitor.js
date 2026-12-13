@@ -65,7 +65,7 @@
     const showLocAsk = !locOn && !prefs.locationDismissed;
     const showNotifAsk = notifSupported && !notifOn &&
       Notification.permission !== "denied" && !prefs.notificationsDismissed;
-    if (!locOn && !showLocAsk && !showNotifAsk && !message) {
+    if (!locOn && !showLocAsk && !showNotifAsk && !notifOn && !message) {
       el.classList.add("hidden");
       el.innerHTML = "";
       return;
@@ -85,7 +85,10 @@
         ? '<div class="visitor-row"><span>🔔 فعّل الإشعارات ليصلك تنبيه عند إضافة معالم أو فنادق جديدة.</span>' +
           '<span class="visitor-actions"><button type="button" class="btn gold small" id="visitorNotifBtn">فعّل الإشعارات</button>' +
           '<button type="button" class="btn ghost small" id="visitorNotifLater">لاحقاً</button></span></div>'
-        : "");
+        : notifOn
+          ? '<div class="visitor-row"><span>🔔 الإشعارات مفعّلة.</span>' +
+            '<button type="button" class="btn gold small" id="visitorNotifTest">جرّب الإشعار</button></div>'
+          : "");
     const locBtn = document.getElementById("visitorLocBtn");
     if (locBtn) locBtn.addEventListener("click", requestLocation);
     const locLater = document.getElementById("visitorLocLater");
@@ -102,6 +105,11 @@
     });
     const notifBtn = document.getElementById("visitorNotifBtn");
     if (notifBtn) notifBtn.addEventListener("click", enableNotifications);
+    const notifTest = document.getElementById("visitorNotifTest");
+    if (notifTest) notifTest.addEventListener("click", () => {
+      showLocalNotification("سياحة اليمن 🔔",
+        "هذا إشعار تجريبي بصوت التطبيق الخاص. أهلاً بك في سياحة اليمن!");
+    });
     const notifLater = document.getElementById("visitorNotifLater");
     if (notifLater) notifLater.addEventListener("click", () => {
       prefs.notificationsDismissed = true; savePrefs(); renderBanner();
