@@ -1,27 +1,38 @@
 {
   "version": 1,
-  "dataVersion": 20,
+  "dataVersion": 21,
   "updatedAt": "2026-12-13",
   "places": [
     {
       "id": "sheraton-sanaa",
       "type": "hotel",
-      "name": "فندق شيراتون صنعاء",
+      "name": "فندق جراند ادرس (شيراتون سابقاً) صنعاء",
       "category": "فندق",
       "city": "صنعاء",
-      "short": "فندق خمس نجوم في ظهر حمير قرب سعوان، شارع نشوان الحميري",
-      "description": "فندق شيراتون صنعاء من أشهر فنادق العاصمة، يقع على تلة ظهر حمير في شارع نشوان الحميري قرب منطقة سعوان، ويطل على مدينة صنعاء. يضم نحو 240 غرفة وجناحاً وقاعات مؤتمرات ومطاعم ومسبحاً وصالة رياضية. عُرف لاحقاً باسم جراند أدرس، وأشار موقعه إلى إغلاق مؤقت للصيانة، فيُرجى تأكيد حالة الحجز والأسعار الحالية مع الفندق مباشرة قبل الوصول.",
-      "image": "",
+      "short": "شارع شيراتون (نشوان الحميري)، ظهر حمير قرب سعوان",
+      "description": "فندق جراند ادرس، المعروف سابقاً بفندق شيراتون صنعاء، من أشهر فنادق العاصمة، يقع على تلة ظهر حمير في شارع شيراتون قرب منطقة سعوان ويطل على مدينة صنعاء. يضم نحو 240 غرفة و7 قاعات ومطاعم ومسبحين خارجيين وصالة رياضية وساونا وملاعب تنس وحدائق واسعة. حالة التشغيل الحالية غير مؤكدة إذ ورد إغلاق مؤقت للصيانة، فيُرجى تأكيد الحجز والأسعار مع إدارة الفندق مباشرة قبل الوصول. بريد الحجوزات: reservation@grandaddresshotel.com",
+      "image": "https://universalyemen.com/files/galleries/sliders/19974_1625472620_ga-banner2.jpg",
       "images": [],
       "imageSource": "بإذن إدارة الفندق كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "فندق جراند ادرس (شيراتون سابقاً) صنعاء",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://universalyemen.com/en/company/grand-address-hotel",
+          "title": "فندق جراند ادرس (شيراتون سابقاً) صنعاء"
+        }
+      ],
       "sources": [
         {
-          "title": "مجلس الترويج السياحي اليمني",
-          "url": "https://www.yementourism.com/ar/tourism-services-2/hotels/hotel/71-sheraton-sana-a-2"
+          "title": "مجموعة العالمية — فندق جراند ادرس",
+          "url": "https://universalyemen.com/en/company/grand-address-hotel"
         },
         {
-          "title": "ZenHotels",
+          "title": "ULC يمن — إدارة الفنادق",
+          "url": "https://ulcyemen.com/ar/subsector/guesthouse-and-hotel-management"
+        },
+        {
+          "title": "ZenHotels — السعر الابتدائي",
           "url": "https://www.zenhotels.com/hotel/en-us/yemen/sana'a/mid10052623/sheraton_41/"
         }
       ],
@@ -35,35 +46,17 @@
       ],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton+Sanaa+Hotel",
-      "contact": "9671237500",
-      "pricePerNight": 124,
+      "contact": "9671237501",
+      "pricePerNight": 123,
       "currency": "$",
       "bookingStatus": "يُرجى التأكد من الفندق — ورد إغلاق مؤقت للصيانة",
       "bookingStartDate": "",
       "rooms": [
         {
-          "name": "غرفة مفردة تنفيذية",
-          "price": 124,
-          "capacity": "شخص واحد",
-          "available": true
-        },
-        {
-          "name": "غرفة مزدوجة",
+          "name": "غرف وأجنحة الفندق (تُؤكَّد الأنواع والأسعار مع الإدارة)",
           "price": null,
-          "capacity": "شخصان",
-          "available": true
-        },
-        {
-          "name": "غرفة ثلاثية",
-          "price": null,
-          "capacity": "3 أشخاص",
-          "available": true
-        },
-        {
-          "name": "جناح تنفيذي",
-          "price": null,
-          "capacity": "عائلة",
-          "available": true
+          "capacity": "",
+          "available": false
         }
       ],
       "lat": 15.369296,
@@ -77,14 +70,14 @@
       "googleRating": "4.2 من 5 (355 مراجعة)",
       "starRating": 5,
       "amenities": [
-        "واي فاي",
-        "فطور",
-        "موقف سيارات",
-        "مسبح خارجي",
+        "مسبحان خارجيان",
         "صالة رياضية",
-        "سبا",
+        "ساونا",
+        "ملاعب تنس",
         "مطعم",
-        "غسيل ملابس"
+        "قاعات احتفالات",
+        "حدائق",
+        "مواقف سيارات"
       ],
       "nearestLandmark": {
         "id": "al-bakiriyya-mosque",
@@ -12607,27 +12600,25 @@
       "name": "فندق بانوراما عدن",
       "category": "فندق",
       "city": "عدن",
-      "short": "خورمكسر، ساحل أبين جوار المطار",
-      "description": "فندق بانوراما في خورمكسر على ساحل أبين قرب مطار عدن الدولي، قريب من قلعة صيرة والساحل الذهبي.",
+      "short": "خورمكسر، ساحل أبين بجوار مطار عدن الدولي",
+      "description": "فندق بانوراما في خورمكسر على ساحل أبين بجوار مطار عدن الدولي. بريد التواصل: info@panorama-ye.com",
       "image": "https://panorama-ye.com/wp-content/uploads/2025/02/777777777777777777.jpg",
       "images": [
-        "https://panorama-ye.com/wp-content/uploads/2025/04/matar.png"
+        "https://panorama-ye.com/wp-content/uploads/2025/04/matar.png",
+        "https://panorama-ye.com/wp-content/uploads/2025/07/3.jpg",
+        "https://panorama-ye.com/wp-content/uploads/2025/07/22.jpg",
+        "https://panorama-ye.com/wp-content/uploads/2025/07/DSC05206-scaled.jpg",
+        "https://panorama-ye.com/wp-content/uploads/2025/04/DSC04757-scaled.jpg",
+        "https://panorama-ye.com/wp-content/uploads/2025/04/DSC04805-scaled.jpg",
+        "https://panorama-ye.com/wp-content/uploads/2025/04/DSC04914-scaled.jpg"
       ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
       "imageCredits": [
         {
-          "url": "https://panorama-ye.com/wp-content/uploads/2025/02/777777777777777777.jpg",
-          "title": "فندق بانوراما عدن",
           "author": "فندق بانوراما عدن",
           "license": "بإذن الفندق",
-          "pageUrl": "https://panorama-ye.com/"
-        },
-        {
-          "url": "https://panorama-ye.com/wp-content/uploads/2025/04/matar.png",
-          "title": "فندق بانوراما عدن",
-          "author": "فندق بانوراما عدن",
-          "license": "بإذن الفندق",
-          "pageUrl": "https://panorama-ye.com/"
+          "pageUrl": "https://panorama-ye.com/about/",
+          "title": "فندق بانوراما عدن"
         }
       ],
       "sources": [
@@ -12639,30 +12630,59 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+بانوراما+عدن",
-      "contact": "info@panorama-ye.com",
+      "contact": "967783231118",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
-      "starRating": "",
-      "amenities": [],
+      "googleRating": "4.3 من 5 (278 مراجعة)",
+      "starRating": 5,
+      "amenities": [
+        "مسبح",
+        "نادي صحي",
+        "مطعم",
+        "كافيه",
+        "فطور",
+        "واي فاي",
+        "مواقف سيارات",
+        "توصيل مطار",
+        "قاعات اجتماعات",
+        "طيرمانات"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة بحري (إطلالة بحرية)",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "غرفة خلفي (إطلالة مدينة)",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح ملكي بحري",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح ملكي خلفي",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح رئاسي بحري",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 12.829,
-      "lng": 45.028,
+      "lat": 12.828901,
+      "lng": 45.046127,
       "featured": true,
       "founded": "",
       "history": "",
@@ -12676,8 +12696,8 @@
       "name": "فندق W عدن",
       "category": "فندق",
       "city": "عدن",
-      "short": "عدن",
-      "description": "فندق W عدن من فنادق عدن الحديثة، قريب من صهاريج عدن وكريتر.",
+      "short": "المنصورة، شارع التسعين",
+      "description": "فندق W عدن في المنصورة بشارع التسعين، منطقة تجارية قريبة من البراق مول ونحو 20 دقيقة من المطار. الاسم تجاري محلي ولا علاقة مؤكدة له بسلسلة W العالمية. بريد الحجوزات: Booking@wHotelAden.com",
       "image": "https://whoteladen.com/imgs/hero-bg-2.jpg",
       "images": [
         "https://whoteladen.com/imgs/gate.jpg",
@@ -12729,25 +12749,60 @@
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
-      "starRating": "",
-      "amenities": [],
+      "googleRating": "4.5 من 5 (40 مراجعة)",
+      "starRating": 4,
+      "amenities": [
+        "مطعمان",
+        "مسبح",
+        "نادي صحي",
+        "جاكوزي",
+        "ساونا",
+        "واي فاي",
+        "مركز أعمال",
+        "قاعة مناسبات",
+        "توصيل مطار",
+        "مواقف سيارات"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة أعمال اقتصادية",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "غرفة ديلوكس",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "غرفة ديلوكس VIP",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح جونيور",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "شقة فندقية",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "فيلا فندقية",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 12.785,
-      "lng": 45.018,
+      "lat": 12.865355,
+      "lng": 44.970757,
       "featured": true,
       "founded": "",
       "history": "",
@@ -12761,8 +12816,8 @@
       "name": "فندق ماريوت عدن السياحي",
       "category": "فندق",
       "city": "عدن",
-      "short": "خورمكسر، ساحل أبين",
-      "description": "فندق على ساحل أبين في خورمكسر قرب قلعة صيرة. الاسم تجاري محلي ولا علاقة مؤكدة له بسلسلة ماريوت العالمية.",
+      "short": "خورمكسر، كورنيش ساحل أبين قرب المطار",
+      "description": "فندق على كورنيش ساحل أبين في خورمكسر قرب مطار عدن. الاسم تجاري محلي ولا علاقة مؤكدة له بسلسلة ماريوت العالمية. بريد التواصل: info@marriottaden.com",
       "image": "https://marriottaden.com/assets/uploads/abba8b3c30aee2a79337f0a12c9095891602637464.jpg",
       "images": [
         "https://marriottaden.com/assets/uploads/85009c0ba9db60111422a71709c66d801598682993.JPG",
@@ -12801,30 +12856,63 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+ماريوت+عدن+السياحي",
-      "contact": "777795957",
+      "contact": "967777795957",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
-      "starRating": "",
-      "amenities": [],
+      "googleRating": "4.0 من 5 (651 مراجعة)",
+      "starRating": 4,
+      "amenities": [
+        "مطعم",
+        "كوفي شوب",
+        "طيرمانات بحرية",
+        "قاعة مؤتمرات",
+        "واي فاي",
+        "مواقف سيارات",
+        "مغسلة",
+        "استقبال 24 ساعة"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة مزدوجة بحرية",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "غرفة مزدوجة خلفية",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح بحري",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح إطلالة مدينة",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح ثلاث غرف",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "غرفة عائلية",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 12.825,
-      "lng": 45.032,
+      "lat": 12.821214,
+      "lng": 45.044054,
       "featured": true,
       "founded": "",
       "history": "",
@@ -12838,35 +12926,22 @@
       "name": "فندق فيرمونت عدن",
       "category": "فندق",
       "city": "عدن",
-      "short": "ساحل أبين",
-      "description": "فندق على ساحل أبين قرب قلعة صيرة والساحل الذهبي. الاسم تجاري محلي على الأرجح.",
+      "short": "خورمكسر، كورنيش ساحل أبين",
+      "description": "فندق فيرمونت عدن على كورنيش ساحل أبين في خورمكسر، افتُتح في أكتوبر 2024 ويضم 11 طابقاً. الاسم تجاري محلي على الأرجح ولا علاقة مؤكدة له بسلسلة فيرمونت العالمية.",
       "image": "https://fairmontaden.com/public/storage/public/pageSliders/T9Mr4G9wLinpLTvAynPEhC1ZRy2aGIIC55EGUUyf.webp",
       "images": [
         "https://fairmontaden.com/public/storage/public/pageSliders/ZeaB0hfalLQLpQH31vkRO8E6tqc4oeaH8wjIThZ0.webp",
-        "https://fairmontaden.com/public/storage/public/pageSliders/Gmamz3fp4ds0aFXMb7qjZByPe73zvvBDSjOweJDU.jpg"
+        "https://fairmontaden.com/public/storage/public/pageSliders/Gmamz3fp4ds0aFXMb7qjZByPe73zvvBDSjOweJDU.jpg",
+        "https://fairmontaden.com/public/storage/public/hotels/wUXsDJWojtgyDx0ZhzRS9qtfDGCLoMwpKYJy56c0.jpg",
+        "https://fairmontaden.com/public/storage/public/hotels/uDRKsmOwcbs2FOfciE5IRSJWrIJFNcj8mqvdV4qK.jpg"
       ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
       "imageCredits": [
         {
-          "url": "https://fairmontaden.com/public/storage/public/pageSliders/T9Mr4G9wLinpLTvAynPEhC1ZRy2aGIIC55EGUUyf.webp",
-          "title": "فندق فيرمونت عدن",
           "author": "فندق فيرمونت عدن",
           "license": "بإذن الفندق",
-          "pageUrl": "https://fairmontaden.com/"
-        },
-        {
-          "url": "https://fairmontaden.com/public/storage/public/pageSliders/ZeaB0hfalLQLpQH31vkRO8E6tqc4oeaH8wjIThZ0.webp",
-          "title": "فندق فيرمونت عدن",
-          "author": "فندق فيرمونت عدن",
-          "license": "بإذن الفندق",
-          "pageUrl": "https://fairmontaden.com/"
-        },
-        {
-          "url": "https://fairmontaden.com/public/storage/public/pageSliders/Gmamz3fp4ds0aFXMb7qjZByPe73zvvBDSjOweJDU.jpg",
-          "title": "فندق فيرمونت عدن",
-          "author": "فندق فيرمونت عدن",
-          "license": "بإذن الفندق",
-          "pageUrl": "https://fairmontaden.com/"
+          "pageUrl": "https://fairmontaden.com/",
+          "title": "فندق فيرمونت عدن"
         }
       ],
       "sources": [
@@ -12878,30 +12953,64 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+فيرمونت+عدن",
-      "contact": "",
+      "contact": "967777777998",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
-      "starRating": "",
-      "amenities": [],
+      "googleRating": "4.3 من 5 (161 مراجعة)",
+      "starRating": 4,
+      "amenities": [
+        "مطعم",
+        "كافيه",
+        "واي فاي",
+        "فطور",
+        "مواقف سيارات",
+        "مغسلة",
+        "مركز أعمال",
+        "جاكوزي",
+        "استقبال 24 ساعة"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة ثنائية",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "غرفة إطلالة بحرية",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "غرفة إطلالة جانبية",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح ملكي VIP",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "شقة فندقية",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "طيرمانة ملكية VIP",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 12.82,
-      "lng": 45.03,
+      "lat": 12.829346,
+      "lng": 45.046227,
       "featured": true,
       "founded": "",
       "history": "",
@@ -12915,8 +13024,8 @@
       "name": "فندق الأحلام عدن",
       "category": "فندق",
       "city": "عدن",
-      "short": "عدن",
-      "description": "فندق الأحلام في عدن، قريب من كريتر ومنارة عدن.",
+      "short": "المنصورة، ريمي، كورنيش المحافظ",
+      "description": "فندق الأحلام في المنصورة بمنطقة ريمي على كورنيش المحافظ، غرف وأجنحة وشقق فندقية مفروشة مطلة على الكورنيش. بريد التواصل: info@dreamhoteladen.com",
       "image": "",
       "images": [],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
@@ -12930,30 +13039,56 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+الأحلام+عدن",
-      "contact": "",
+      "contact": "9672352828",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
+      "googleRating": "4.1 من 5 (182 مراجعة)",
       "starRating": "",
-      "amenities": [],
+      "amenities": [
+        "واي فاي",
+        "خدمة غرف",
+        "مصعد",
+        "مواقف سيارات",
+        "مغسلة",
+        "طيرمانات",
+        "قاعات اجتماعات"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة اقتصادية بسريرين",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "غرفة",
+          "price": null,
+          "capacity": "",
           "available": true
         },
         {
           "name": "جناح",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "شقة فندقية مفروشة",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "غرفة عائلية",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 12.78,
-      "lng": 45.02,
+      "lat": 12.858429,
+      "lng": 45.002364,
       "featured": true,
       "founded": "",
       "history": "",
@@ -12968,11 +13103,20 @@
       "category": "فندق",
       "city": "إب",
       "short": "شارع الثلاثين مقابل جامعة العلوم والتكنولوجيا",
-      "description": "فندق مضياف العرب في شارع الثلاثين بإب، قريب من مدينة إب القديمة ومنتزه مشورة.",
-      "image": "",
-      "images": [],
+      "description": "فندق مضياف العرب في شارع الثلاثين بإب مقابل جامعة العلوم والتكنولوجيا، قريب من مدينة إب القديمة ومنتزه مشورة. بريد التواصل: info@midyafarab.com",
+      "image": "https://img5.glotels.com/622/368/122326186796223687.jpg",
+      "images": [
+        "https://img4.glotels.com/222/368/122325909332223687.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "فندق مضياف العرب",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://midyafarab.com/",
+          "title": "فندق مضياف العرب"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -12982,30 +13126,51 @@
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+مضياف+العرب",
-      "contact": "780808081",
+      "contact": "967780808081",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
+      "googleRating": "4.3 من 5 (962 مراجعة)",
       "starRating": "",
-      "amenities": [],
+      "amenities": [
+        "مسابح",
+        "صالة أعراس",
+        "قاعة مؤتمرات",
+        "مجالس مقيل",
+        "مطعم وكافيه",
+        "نادي صحي",
+        "سوبر ماركت",
+        "خدمة 24 ساعة"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة سنجل",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "غرفة ديلوكس / عرسان",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح عائلي",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "جناح عائلي VIP",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 13.972,
-      "lng": 44.175,
+      "lat": 13.953327,
+      "lng": 44.166473,
       "featured": true,
       "founded": "",
       "history": "",
@@ -13019,45 +13184,78 @@
       "name": "منتجع مدينة إب السياحي",
       "category": "فندق",
       "city": "إب",
-      "short": "إب",
-      "description": "منتجع مدينة إب السياحي، قريب من منتزه مشورة وشلال المشنة.",
-      "image": "",
-      "images": [],
+      "short": "الدائري، حراثة (جبل حراثة)",
+      "description": "منتجع مدينة إب السياحي في الدائري بمنطقة حراثة، فندق وفلل وحدائق واسعة وشلالات ونادٍ صحي، قريب من منتزه مشورة وشلال المشنة. بريد التواصل: info@ictr-ye.com",
+      "image": "https://www.ibbresorts.com/images/1.jpg",
+      "images": [
+        "https://www.ibbresorts.com/images/Hotelmain.jpg",
+        "https://www.ibbresorts.com/images/Flafmain.jpg",
+        "https://www.ibbresorts.com/images/Resmain.jpg",
+        "https://www.ibbresorts.com/images/Caffmain.jpg",
+        "https://www.ibbresorts.com/images/Garmain.jpg",
+        "https://www.ibbresorts.com/images/Hallmain.jpg",
+        "https://www.ibbresorts.com/images/shmain.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "منتجع مدينة إب السياحي",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://www.ibbresorts.com/ar/index.php",
+          "title": "منتجع مدينة إب السياحي"
+        }
+      ],
       "sources": [
         {
-          "title": "الموقع الرسمي للفندق",
-          "url": "https://ictr-ye.com/"
+          "title": "الموقع الرسمي للمنتجع",
+          "url": "https://www.ibbresorts.com/ar/index.php"
         }
       ],
       "socialLinks": [],
       "videos": [],
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=منتجع+مدينة+إب+السياحي",
-      "contact": "780209020",
+      "contact": "967780209020",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
-      "starRating": "",
-      "amenities": [],
+      "googleRating": "4.4 من 5 (نحو 1058 مراجعة)",
+      "starRating": 5,
+      "amenities": [
+        "فلل سكنية",
+        "مطعم",
+        "كافيه",
+        "خيم مقيل",
+        "حدائق وشلالات",
+        "مسبح",
+        "جاكوزي وساونا",
+        "صالة رياضية",
+        "قاعات مؤتمرات",
+        "واي فاي",
+        "مواقف سيارات"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة فندقية",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "جناح عرسان",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "فيلا سكنية",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 13.985,
-      "lng": 44.165,
+      "lat": 13.9535545,
+      "lng": 44.1711924,
       "featured": true,
       "founded": "",
       "history": "",
@@ -13072,11 +13270,18 @@
       "category": "فندق",
       "city": "إب",
       "short": "شارع الثلاثين جوار الجامعة الماليزية",
-      "description": "فندق في شارع الثلاثين بإب، قريب من مدينة إب القديمة.",
-      "image": "",
+      "description": "فندق هلتون إب في شارع الثلاثين جوار الجامعة الماليزية، قريب من مدينة إب القديمة. الاسم محلي ولا دليل على تبعية لسلسلة هيلتون العالمية. بريد التواصل: hltonibb@gmail.com",
+      "image": "https://img5.glotels.com/968/657/524469919686576.jpg",
       "images": [],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "فندق هلتون إب",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://www.facebook.com/Hltonibb",
+          "title": "فندق هلتون إب"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -13091,25 +13296,27 @@
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
+      "googleRating": "4.1 من 5 (819 مراجعة)",
       "starRating": "",
-      "amenities": [],
+      "amenities": [
+        "تجهيزات عرسان"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "جناح عرسان",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 13.97,
-      "lng": 44.178,
+      "lat": 13.958301,
+      "lng": 44.166272,
       "featured": true,
       "founded": "",
       "history": "",
@@ -13123,12 +13330,23 @@
       "name": "فندق توب إبروتيل السياحي",
       "category": "فندق",
       "city": "إب",
-      "short": "الدائري الغربي أمام سور الجامعة",
+      "short": "الدائري الغربي أمام سور الجامعة، جوار مطاعم الدار",
       "description": "فندق توب إبروتيل السياحي في الدائري الغربي بإب، قريب من مدينة إب القديمة وجبل بعدان.",
-      "image": "",
-      "images": [],
+      "image": "https://img3.glotels.com/303/378/1060400543033787.jpg",
+      "images": [
+        "https://img3.glotels.com/110/444/1013027261104449.jpg",
+        "https://img5.glotels.com/623/168/995088286231680.jpg",
+        "https://img5.glotels.com/298/310/994240692983106.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "فندق توب إبروتيل السياحي",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://www.facebook.com/toplberotel",
+          "title": "فندق توب إبروتيل السياحي"
+        }
+      ],
       "sources": [
         {
           "title": "الموقع الرسمي للفندق",
@@ -13143,25 +13361,43 @@
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
+      "googleRating": "4.0 من 5 (215 مراجعة)",
       "starRating": "",
-      "amenities": [],
+      "amenities": [
+        "جاكوزي خاص",
+        "واي فاي",
+        "مواقف خاصة",
+        "خدمة 24 ساعة",
+        "إطلالة على جبل بعدان"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة ملكية",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "جناح فاخر بجاكوزي",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "غرفة عرسان",
+          "price": null,
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "مجلس واسع",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 13.968,
-      "lng": 44.16,
+      "lat": 13.956574,
+      "lng": 44.174317,
       "featured": true,
       "founded": "",
       "history": "",
@@ -13175,45 +13411,65 @@
       "name": "فندق إكليل بارك",
       "category": "فندق",
       "city": "إب",
-      "short": "مركز محافظة إب",
-      "description": "فندق إكليل بارك في مركز محافظة إب، افتُتح عام 2023، قريب من مدينة إب القديمة.",
-      "image": "",
-      "images": [],
+      "short": "المعاين، جولة المنصوب (الخط الدائري)",
+      "description": "فندق إكليل بارك في منطقة المعاين بجولة المنصوب على الخط الدائري بإب، افتُتح في 24 يونيو 2023، قريب من مدينة إب القديمة.",
+      "image": "https://img5.glotels.com/227/545/975196382275453.jpg",
+      "images": [
+        "https://img4.glotels.com/880/038/943280418800383.jpg"
+      ],
       "imageSource": "بإذن الفندق ووزارة السياحة كما أكد اسامه 2026-12-13",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "فندق إكليل بارك",
+          "license": "بإذن الفندق",
+          "pageUrl": "https://www.saba.ye/ar/news3248205.htm",
+          "title": "فندق إكليل بارك"
+        }
+      ],
       "sources": [
         {
-          "title": "الموقع الرسمي للفندق",
+          "title": "وكالة سبأ — خبر الافتتاح",
           "url": "https://www.saba.ye/ar/news3248205.htm"
         }
       ],
       "socialLinks": [],
       "videos": [],
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=فندق+إكليل+بارك",
-      "contact": "",
+      "mapUrl": "https://maps.app.goo.gl/9n9msnWRZRqN7LWBA",
+      "contact": "967777795533",
       "pricePerNight": null,
       "currency": "",
       "bookingStatus": "الحجز بالتواصل مع الفندق",
       "bookingStartDate": "",
-      "googleRating": "",
+      "googleRating": "4.2 من 5 (190 مراجعة)",
       "starRating": "",
-      "amenities": [],
+      "amenities": [
+        "صالة مناسبات",
+        "واي فاي ألياف ضوئية",
+        "طيرمانات وخيم",
+        "خدمات توصيل"
+      ],
       "rooms": [
         {
-          "name": "غرفة مزدوجة",
+          "name": "غرفة VIP",
           "price": null,
-          "capacity": "شخصان",
+          "capacity": "",
           "available": true
         },
         {
-          "name": "جناح",
+          "name": "طيرمانة فاخرة",
           "price": null,
-          "capacity": "عائلة",
+          "capacity": "",
+          "available": true
+        },
+        {
+          "name": "خيمة فاخرة",
+          "price": null,
+          "capacity": "",
           "available": true
         }
       ],
-      "lat": 13.975,
-      "lng": 44.17,
+      "lat": 13.977562,
+      "lng": 44.160063,
       "featured": true,
       "founded": "",
       "history": "",
