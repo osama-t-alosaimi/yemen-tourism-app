@@ -107,12 +107,16 @@
     var anonKey = String(config.SUPABASE_ANON_KEY || "").trim();
 
     function headers(session, extra) {
+      /* Publishable keys (sb_publishable_...) go in apikey only; they
+         are not JWTs. Authorization carries the signed-in user's JWT
+         when present, and is omitted for anonymous reads. */
       var h = {
         "apikey": anonKey,
-        "Content-Type": "application/json",
-        "Authorization": "Bearer " +
-          ((session && session.access_token) || anonKey)
+        "Content-Type": "application/json"
       };
+      if (session && session.access_token) {
+        h["Authorization"] = "Bearer " + session.access_token;
+      }
       if (extra) {
         Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
       }

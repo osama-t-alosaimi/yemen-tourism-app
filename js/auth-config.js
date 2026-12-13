@@ -1,16 +1,10 @@
-/* إعدادات خدمة تسجيل الدخول (Supabase Auth).
+/* إعدادات خدمة تسجيل الدخول والتعليقات والإحصائيات (Supabase).
  *
- * يضع صاحب التطبيق القيمتين هنا بعد إنشاء مشروع Supabase المجاني:
- *   1. افتح مشروعك في Supabase ثم Project Settings ← API.
- *   2. انسخ Project URL وضعه في SUPABASE_URL.
- *   3. انسخ المفتاح العام anon public وضعه في SUPABASE_ANON_KEY.
- *
- * مفتاح anon مفتاح عام مصمم للنشر في المتصفح، وليس سراً.
- * لا تضع هنا أبداً مفتاح service_role ولا كلمة مرور البريد أو SMTP.
- * ما دامت القيمتان فارغتين يعرض التطبيق رسالة «خدمة الدخول قيد التجهيز»
- * ولا يرسل أي رمز.
+ * المفتاح أدناه مفتاح قابل للنشر (publishable) مصمم للاستخدام في
+ * المتصفح، وليس سراً؛ حماية البيانات تتم بسياسات RLS في Supabase.
+ * لا تضع هنا أبداً مفتاح secret/service_role ولا كلمة مرور البريد أو SMTP.
  */
 window.YEMEN_AUTH_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: ""
+  SUPABASE_URL: "https://yyeskxdhujqsztwpouwt.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_UQKBji0UtHvxT8KJSOp-4g_ZG2mbW0J"
 };

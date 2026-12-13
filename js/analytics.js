@@ -150,10 +150,11 @@
   function createClient(config, fetchImpl) {
     var doFetch = fetchImpl || global.fetch;
     var anonKey = String(config.SUPABASE_ANON_KEY || "").trim();
+    /* Publishable keys (sb_publishable_...) go in apikey only; they
+       are not JWTs and must not be sent as Authorization Bearer. */
     var headers = {
       "apikey": anonKey,
-      "Content-Type": "application/json",
-      "Authorization": "Bearer " + anonKey
+      "Content-Type": "application/json"
     };
 
     function request(url, options) {
