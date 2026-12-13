@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 11,
+  "dataVersion": 12,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -3875,8 +3875,21 @@
       "image": "",
       "images": [],
       "imageSource": "",
-      "imageCredits": [],
+      "imageCredits": [
+        {
+          "author": "حاشد القيدله @hashed.q",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DIPGvXruxqR/",
+          "title": "جبل المنار، بعدان"
+        }
+      ],
       "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DIPGvXruxqR/",
+          "author": "حاشد القيدله @hashed.q",
+          "title": "تصوير جوي لجبل المنار في بعدان — بإذن المصور"
+        },
         {
           "platform": "Instagram",
           "url": "https://www.instagram.com/reel/DQspwnMiEK2/",
