@@ -358,8 +358,16 @@
     function verifyCode() {
       if (verifying || sending) return;
       if (!pendingProfile) {
-        setStatus("اطلب رمز الدخول أولاً.", "error");
-        return;
+        var fieldEmail = els.email.value.trim();
+        if (!fieldEmail) {
+          setStatus("اطلب رمز الدخول أولاً.", "error");
+          return;
+        }
+        pendingProfile = {
+          name: els.name.value.trim(),
+          phone: els.phone.value.trim(),
+          email: fieldEmail
+        };
       }
       var token = els.otp.value.trim();
       if (!isValidOtp(token)) {
