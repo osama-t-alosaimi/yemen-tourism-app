@@ -576,6 +576,7 @@ els.cityChips.addEventListener("click", (event) => {
   if (!btn) return;
   state.city = btn.dataset.city;
   render();
+  startHeroSlideshow();
 });
 
 els.chips.addEventListener("click", (event) => {
@@ -634,15 +635,20 @@ document.addEventListener("keydown", (event) => {
 function startHeroSlideshow() {
   const wrap = document.querySelector(".hero-photo");
   if (!wrap) return;
+  /* Hero follows the selected governorate: Ibb shows Ibb, Taiz shows
+     Taiz, and so on; all-Yemen mixes the featured landmarks. */
+  const inCity = (p) => state.city === ALL_CITIES || (p.city || "").trim() === state.city;
   const picks = state.places
-    .filter((p) => p.type === "place" && p.image && /^https:/.test(p.image))
-    .filter((p) => p.featured)
-    .concat(state.places.filter((p) => p.type === "place" && p.image && /^https:/.test(p.image) && !p.featured))
+    .filter((p) => p.type === "place" && p.image && /^https:/.test(p.image) && inCity(p))
+    .sort((a, b) => Number(b.featured) - Number(a.featured))
     .slice(0, 14);
   if (picks.length < 2) return;
-  const caption = document.createElement("div");
-  caption.className = "hero-caption";
-  document.querySelector(".hero").appendChild(caption);
+  let caption = document.querySelector(".hero-caption");
+  if (!caption) {
+    caption = document.createElement("div");
+    caption.className = "hero-caption";
+    document.querySelector(".hero").appendChild(caption);
+  }
   let idx = 0;
   const show = () => {
     const place = picks[idx % picks.length];
@@ -661,7 +667,8 @@ function startHeroSlideshow() {
     idx += 1;
   };
   show();
-  setInterval(() => { if (!document.hidden) show(); }, 5000);
+  if (window.__heroTimer) clearInterval(window.__heroTimer);
+  window.__heroTimer = setInterval(() => { if (!document.hidden) show(); }, 5000);
 }
 
 /* Account page behind the name/avatar: edit display name, favorites,
