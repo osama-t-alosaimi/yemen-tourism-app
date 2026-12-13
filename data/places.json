@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "dataVersion": 10,
+  "dataVersion": 11,
   "updatedAt": "2026-12-13",
   "places": [
     {
@@ -1252,7 +1252,13 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_of_Ibb_%E2%80%93_The_Grand_Mosque_%28Al%E2%80%91Omari_Mosque%29_%2855539050124%29.jpg"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "جولة داخل حمام السخنة وحارات إب القديمة",
+          "url": "https://www.youtube.com/watch?v=-oNKGZmncgc",
+          "source": "يوتيوب"
+        }
+      ],
       "socialLinks": []
     },
     {
@@ -1455,7 +1461,18 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Jibla.jpg"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "الملكة التي حكمت اليمن 52 عاماً.. أسرار مدينة جبلة التاريخية",
+          "url": "https://www.youtube.com/watch?v=psj9AmcJgVc",
+          "source": "مروان الأرنؤط"
+        },
+        {
+          "title": "ماذا تخفي مدينة جبلة التاريخية؟ جولة في قصر ومعالم الملكة أروى",
+          "url": "https://www.youtube.com/watch?v=ppWyfGV2_Aw",
+          "source": "المحترف إب"
+        }
+      ],
       "socialLinks": []
     },
     {
@@ -1714,7 +1731,13 @@
           "title": "جولة في حصن حب: السور والبرج وبرك الماء"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "أسرار أمنع القلاع اليمنية: كيف شُيّد حصن حب فوق السحاب؟",
+          "url": "https://www.youtube.com/watch?v=ESDxcJ44wgk",
+          "source": "المحترف إب"
+        }
+      ]
     },
     {
       "id": "al-mashna-waterfall",
@@ -1820,7 +1843,13 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_District_-_Ibb.jpg"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "شلال المشنة في إب.. منتجع سياحي لكل اليمنيين",
+          "url": "https://www.youtube.com/watch?v=OTDs6nEQpFI",
+          "source": "قناة السعيدة الفضائية"
+        }
+      ],
       "socialLinks": []
     },
     {
@@ -1923,7 +1952,13 @@
           "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=55230351"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "شلال وادي بنا في محافظة إب قبلة للسياحة والاستجمام",
+          "url": "https://www.youtube.com/watch?v=IO8b0XLDz6I",
+          "source": "قناة سهيل الفضائية"
+        }
+      ],
       "socialLinks": []
     },
     {
@@ -1989,7 +2024,13 @@
           "title": "جولة في منتزه مشورة السياحي"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "رحلة ساحرة إلى ريف إب اليمني - منتزه مشورة والمدرجات الخضراء",
+          "url": "https://www.youtube.com/watch?v=LHavNVB1EeU",
+          "source": "Ibblocations"
+        }
+      ]
     },
     {
       "id": "jabal-badan",
@@ -2059,7 +2100,18 @@
           "title": "جبل بعدان"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "جبل بعدان - إب | أجمل المناظر الطبيعية في اليمن",
+          "url": "https://www.youtube.com/watch?v=Re9bxhxk4us",
+          "source": "الطبيعة اليمنية"
+        },
+        {
+          "title": "مديرية من اليمن | بعدان – الجزء الثاني",
+          "url": "https://www.youtube.com/watch?v=cMx8E29JZ0w",
+          "source": "اليمن الوثائقية"
+        }
+      ]
     },
     {
       "id": "shibam-hadhramaut",
@@ -3755,7 +3807,13 @@
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_(2021)_Ba%27dan%2C_Ibb.jpg"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "title": "قرية حقلة ومدرجاتها الجميلة - بعدان، إب",
+          "url": "https://www.youtube.com/watch?v=v0kch8dtzGY",
+          "source": "أبو عابد القرضي"
+        }
+      ],
       "socialLinks": [
         {
           "platform": "فيسبوك",
