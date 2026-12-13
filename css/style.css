@@ -875,3 +875,13 @@ a.source-badge:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(
 .visitor-actions { display: inline-flex; gap: 8px; flex-wrap: wrap; }
 .visitor-msg { margin: 4px 0; font-weight: 700; color: #8a5a12; line-height: 1.8; }
 .tile-distance { display: block; font-size: .8rem; font-weight: 700; color: #8a5a12; margin-top: 2px; }
+
+/* Star rating in comments */
+.rating-row { display:flex; align-items:center; gap:10px; margin:6px 0 10px; font-weight:600; }
+.rating-stars { display:inline-flex; gap:2px; direction:ltr; }
+.rating-star { background:none; border:0; font-size:30px; line-height:1; color:#d8c9a8; cursor:pointer; padding:2px; }
+.rating-star.on { color:#e8a812; }
+.comment-stars { display:inline-flex; gap:1px; direction:ltr; }
+.comment-stars .star { color:#d8c9a8; font-size:17px; }
+.comment-stars .star.on { color:#e8a812; }
+.comments-average { display:flex; align-items:center; gap:8px; font-weight:600; margin:8px 0; }

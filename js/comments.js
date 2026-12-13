@@ -59,7 +59,7 @@
   function listUrl(config, placeId) {
     return baseUrl(config) + "/rest/v1/comments" +
       "?place_id=eq." + encodeURIComponent(placeId) +
-      "&select=id,place_id,user_id,display_name,body,created_at" +
+      "&select=id,place_id,user_id,display_name,body,rating,created_at" +
       "&order=created_at.desc&limit=100";
   }
 
@@ -72,13 +72,14 @@
       encodeURIComponent(commentId);
   }
 
-  function commentPayload(placeId, session, rawBody) {
+  function commentPayload(placeId, session, rawBody, rating) {
     var user = (session && session.user) || {};
     return {
       place_id: placeId,
       user_id: user.id || "",
       display_name: user.name || user.email || "زائر",
-      body: String(rawBody || "").trim()
+      body: String(rawBody || "").trim(),
+      rating: Math.max(1, Math.min(5, parseInt(rating, 10) || 5))
     };
   }
 
@@ -145,11 +146,11 @@
           headers: headers(session)
         });
       },
-      add: function (placeId, session, rawBody) {
+      add: function (placeId, session, rawBody, rating) {
         return request(insertUrl(config), {
           method: "POST",
           headers: headers(session, { "Prefer": "return=representation" }),
-          body: JSON.stringify(commentPayload(placeId, session, rawBody))
+          body: JSON.stringify(commentPayload(placeId, session, rawBody, rating))
         });
       },
       remove: function (commentId, session) {
@@ -210,6 +211,16 @@
     var comments = null; /* null = not loaded yet */
     var loadError = "";
     var busy = false;
+    var selectedRating = 0;
+
+    function starsHtml(rating) {
+      var r = Math.max(0, Math.min(5, parseInt(rating, 10) || 0));
+      var out = '<span class="comment-stars" aria-label="تقييم ' + r + ' من 5">';
+      for (var i = 1; i <= 5; i++) {
+        out += '<span class="' + (i <= r ? "star on" : "star") + '">★</span>';
+      }
+      return out + "</span>";
+    }
 
     function gate() {
       return canComment({
@@ -232,7 +243,16 @@
       }
       var session = currentSession();
       var myId = session && session.user ? session.user.id : "";
-      return '<ul class="comments-list">' + comments.map(function (c) {
+      var rated = comments.filter(function (c) { return c.rating; });
+      var avg = rated.length
+        ? rated.reduce(function (a, c) { return a + c.rating; }, 0) / rated.length
+        : 0;
+      var avgHtml = rated.length
+        ? '<p class="comments-average">متوسط التقييم ' +
+          starsHtml(Math.round(avg)) + " " + avg.toFixed(1) +
+          " من 5 (" + rated.length + " تقييم)</p>"
+        : "";
+      return avgHtml + '<ul class="comments-list">' + comments.map(function (c) {
         var mine = myId && c.user_id === myId;
         return '<li class="comment">' +
           '<div class="comment-head"><span class="comment-name">' +
@@ -243,6 +263,7 @@
                 escapeHtml(c.id) + '">حذف</button>'
               : "") +
           "</div>" +
+          starsHtml(c.rating) +
           '<p class="comment-body">' + escapeHtml(c.body) + "</p>" +
         "</li>";
       }).join("") + "</ul>";
@@ -259,6 +280,12 @@
       return '<form class="comment-form" id="commentForm">' +
         '<label class="comment-form-label" for="commentBody">تعليقك باسم ' +
           escapeHtml(name) + "</label>" +
+        '<div class="rating-row"><span>تقييمك:</span>' +
+        '<span class="rating-stars" id="ratingStars">' +
+        [1, 2, 3, 4, 5].map(function (n) {
+          return '<button type="button" class="rating-star" data-rating="' + n +
+            '" aria-label="' + n + ' نجوم">★</button>';
+        }).join("") + "</span></div>" +
         '<textarea id="commentBody" rows="3" maxlength="' + MAX_LENGTH + '" ' +
           'placeholder="شارك انطباعك عن هذا المعلم…"></textarea>' +
         '<div class="comment-form-row">' +
@@ -285,6 +312,15 @@
     }
 
     function wire() {
+      container.querySelectorAll(".rating-star").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectedRating = parseInt(btn.dataset.rating, 10) || 0;
+          container.querySelectorAll(".rating-star").forEach(function (b) {
+            b.classList.toggle("on",
+              parseInt(b.dataset.rating, 10) <= selectedRating);
+          });
+        });
+      });
       var form = container.querySelector("#commentForm");
       if (form) {
         form.addEventListener("submit", function (event) {
@@ -292,6 +328,10 @@
           if (busy) return;
           var textarea = container.querySelector("#commentBody");
           var body = textarea ? textarea.value : "";
+          if (!selectedRating) {
+            setStatus("اختر تقييمك بالنجوم أولاً.");
+            return;
+          }
           var problem = validateComment(body);
           if (problem) { setStatus(problem); return; }
           var g = gate();
@@ -300,7 +340,7 @@
           var submit = container.querySelector("#commentSubmit");
           if (submit) submit.disabled = true;
           setStatus("جارٍ النشر…");
-          client.add(place.id, currentSession(), body).then(function (rows) {
+          client.add(place.id, currentSession(), body, selectedRating).then(function (rows) {
             busy = false;
             var added = Array.isArray(rows) ? rows[0] : rows;
             if (added) {
