@@ -81,6 +81,12 @@
         <span class="count" id="hotelsCount"></span>
       </div>
       <p class="section-note">اختر فندقاً لعرض صوره وسعر الليلة وحالة الحجز ورقم التواصل.</p>
+      <nav class="chips" id="hotelSort" aria-label="ترتيب الفنادق">
+        <button type="button" class="chip active" data-sort="featured">المميزة أولاً</button>
+        <button type="button" class="chip" data-sort="priceAsc">السعر: من الأقل</button>
+        <button type="button" class="chip" data-sort="priceDesc">السعر: من الأعلى</button>
+        <button type="button" class="chip" data-sort="nearest">الأقرب إليك</button>
+      </nav>
       <div class="grid" id="hotelsGrid"></div>
       <div class="empty hidden" id="hotelsEmpty">لا توجد فنادق مضافة بعد، وستظهر هنا عند توفرها.</div>
     </section>

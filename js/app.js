@@ -12,6 +12,7 @@ const state = {
   category: "الكل",
   city: ALL_CITIES,
   query: "",
+  hotelSort: "featured",
   favorites: readFavorites()
 };
 
@@ -95,10 +96,20 @@ function filteredPlaces() {
   /* Default order: Sanaa first, then Ibb, then the rest of Yemen;
      featured items lead within each city group, data order otherwise. */
   const located = window.YemenVisitor && window.YemenVisitor.locationActive();
+  const hotelSort = state.section === "hotels" ? state.hotelSort : "featured";
   return results
     .map((p, i) => ({ p, i }))
     .sort((a, b) => {
-      if (located) {
+      if (hotelSort === "priceAsc" || hotelSort === "priceDesc") {
+        const pa = Number(a.p.pricePerNight) || null;
+        const pb = Number(b.p.pricePerNight) || null;
+        if (pa != null && pb != null && pa !== pb) {
+          return hotelSort === "priceAsc" ? pa - pb : pb - pa;
+        }
+        if (pa != null && pb == null) return -1;
+        if (pa == null && pb != null) return 1;
+      }
+      if (located || hotelSort === "nearest") {
         const da = window.YemenVisitor.placeDistanceKm(a.p);
         const db = window.YemenVisitor.placeDistanceKm(b.p);
         if (da != null && db != null && da !== db) return da - db;
@@ -491,6 +502,16 @@ els.chips.addEventListener("click", (event) => {
   const btn = event.target.closest("[data-cat]");
   if (!btn) return;
   state.category = btn.dataset.cat;
+  render();
+});
+
+const hotelSortEl = document.getElementById("hotelSort");
+if (hotelSortEl) hotelSortEl.addEventListener("click", (event) => {
+  const btn = event.target.closest("[data-sort]");
+  if (!btn) return;
+  state.hotelSort = btn.dataset.sort;
+  hotelSortEl.querySelectorAll(".chip").forEach((c) =>
+    c.classList.toggle("active", c === btn));
   render();
 });
 
