@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 5,
   "files": [
     {
       "path": "index.html",
@@ -18,7 +18,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "4e6097a75f06d5ff0456a1476b146ae69cf8b0b8d3430da9e83e9f9d1d6b76c8",
+      "sha256": "10d9a61b25c5f6e62c326d30231e0c7e3456f472f2077364227e0bdde462973c",
       "bytes": 5226
     },
     {
@@ -63,8 +63,8 @@
     },
     {
       "path": "js/features.js",
-      "sha256": "63adad8937a772debac05f017ef314dd8645ede876feeb3dfc3345fefbd801bb",
-      "bytes": 20341
+      "sha256": "20db32e9751358125a887a8cc0989043948d8735c438573f20847f4dfb9a2eaf",
+      "bytes": 20293
     },
     {
       "path": "js/visitor.js",

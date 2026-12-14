@@ -155,8 +155,7 @@
     audioEl.onerror = () => {
       speaking = false; paused = false; audioMode = false; audioQueue = [];
       updateSpeechButton();
-      if (note) note.textContent = "تعذرت القراءة عبر الإنترنت الآن. " +
-        "لتثبيت صوت عربي على سامسونج: الإعدادات ← إمكانية الوصول ← تحويل النص إلى كلام ← تثبيت بيانات الصوت ← العربية.";
+      if (note) note.textContent = "تعذر تشغيل التعليق الصوتي الآن. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.";
     };
     audioEl.play().catch(() => { if (audioEl.onerror) audioEl.onerror(); });
   }
@@ -192,44 +191,43 @@
     const duration = Number(entry.duration) || 0;
     if (!(duration > 0)) return false;
     if (!audioEl) audioEl = new Audio();
-    return new Promise((resolve) => {
-      let settled = false;
-      const fail = () => {
-        if (settled) return;
-        settled = true;
-        clearSpriteWatch();
-        resolve(false);
-      };
-      let started = false;
-      const begin = () => {
-        if (started) return;
-        started = true;
-        audioMode = true;
-        audioQueue = [];
-        speaking = true;
-        paused = false;
-        watchSpriteEnd(start + duration);
-        if (note) note.textContent = "يُقرأ الوصف بصوت عربي مسجل داخل التطبيق.";
-        if (!settled) { settled = true; resolve(true); }
-      };
-      audioEl.onplaying = begin;
-      audioEl.oncanplay = () => {
-        if (Math.abs(audioEl.currentTime - start) > 1) {
-          try { audioEl.currentTime = start; } catch (e) { /* fragment seek */ }
-        }
-        audioEl.play().catch(() => {});
-      };
-      audioEl.onended = finishAudio;
-      audioEl.onerror = fail;
-      audioEl.preload = "auto";
-      /* Media fragment starts near the landmark inside the sprite;
-         generous timeout: sprites are megabytes on slow networks. */
-      audioEl.src = "audio/" + encodeURIComponent(entry.file) +
-        "#t=" + start.toFixed(2);
-      audioEl.load();
-      audioEl.play().catch(() => {});
-      setTimeout(fail, 45000);
-    });
+    /* jsDelivr mirror first (github.io is blocked/slow for some
+       visitors), then the bundled/local copy. No media fragment:
+       Samsung WebView often fails seeking via #t= in big sprites;
+       seek explicitly once metadata loads instead. */
+    const sources = [
+      "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/yemen-tourism-app@main/audio/" +
+        encodeURIComponent(entry.file),
+      "audio/" + encodeURIComponent(entry.file)
+    ];
+    for (const src of sources) {
+      const ok = await new Promise((resolve) => {
+        let settled = false;
+        const done = (v) => { if (!settled) { settled = true; resolve(v); } };
+        audioEl.onplaying = () => {
+          audioMode = true;
+          audioQueue = [];
+          speaking = true;
+          paused = false;
+          watchSpriteEnd(start + duration);
+          if (note) note.textContent = "يُقرأ الوصف بصوت عربي مسجل.";
+          done(true);
+        };
+        audioEl.onloadedmetadata = () => {
+          try { audioEl.currentTime = start; } catch (e) { /* seek */ }
+          audioEl.play().catch(() => {});
+        };
+        audioEl.onended = finishAudio;
+        audioEl.onerror = () => done(false);
+        audioEl.preload = "auto";
+        audioEl.src = src;
+        audioEl.load();
+        setTimeout(() => done(false), 25000);
+      });
+      if (ok) return true;
+      clearSpriteWatch();
+    }
+    return false;
   }
 
   async function toggleSpeech(place) {
