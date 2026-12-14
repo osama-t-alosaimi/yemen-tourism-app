@@ -182,8 +182,34 @@
     spriteTimer = setInterval(check, 100);
   }
 
+  /* Installed APK: each landmark has its OWN bundled AAC file
+     (audio/<id>.m4a). Play it directly from local assets — no sprite
+     seeking, no network. This is the reliable path on Samsung. */
+  function playBundledFile(place, note) {
+    return new Promise((resolve) => {
+      if (!audioEl) audioEl = new Audio();
+      let settled = false;
+      const done = (v) => { if (!settled) { settled = true; resolve(v); } };
+      audioEl.onplaying = () => {
+        audioMode = true; audioQueue = []; speaking = true; paused = false;
+        if (note) note.textContent = "يُقرأ الوصف بصوت عربي مسجل.";
+        done(true);
+      };
+      audioEl.onended = finishAudio;
+      audioEl.onerror = () => done(false);
+      audioEl.preload = "auto";
+      audioEl.src = "audio/" + encodeURIComponent(place.id) + ".m4a";
+      audioEl.load();
+      audioEl.play().catch(() => {});
+      setTimeout(() => done(false), 15000);
+    });
+  }
+
   async function playSpriteAudio(place, note) {
     if (!place || !place.id) return false;
+    const inApp = location.hostname === "appassets.androidplatform.net" ||
+      /YemenTourismApp/.test(navigator.userAgent || "");
+    if (inApp && await playBundledFile(place, note)) return true;
     const index = await loadSpriteIndex();
     const entry = index && index[place.id];
     if (!entry || !entry.file) return false;

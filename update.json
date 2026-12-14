@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "files": [
     {
       "path": "index.html",
@@ -63,8 +63,8 @@
     },
     {
       "path": "js/features.js",
-      "sha256": "20db32e9751358125a887a8cc0989043948d8735c438573f20847f4dfb9a2eaf",
-      "bytes": 20293
+      "sha256": "1d742bfddf169fd8f127c2e3f47652ab3260763c39c8b89323eb6c012bac0a40",
+      "bytes": 21448
     },
     {
       "path": "js/visitor.js",
