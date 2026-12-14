@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "files": [
     {
       "path": "index.html",
@@ -13,8 +13,8 @@
     },
     {
       "path": "manifest.webmanifest",
-      "sha256": "6c17105fe6421ae1251cf1aea37c88b9a30c3d8b4c664340d3d65b264c5f90d2",
-      "bytes": 880
+      "sha256": "532e33085bab6eb5681aa71dbdb32a0c2f5f2871e93069a93bd5d63dab6656b1",
+      "bytes": 1182
     },
     {
       "path": "sw.js",
