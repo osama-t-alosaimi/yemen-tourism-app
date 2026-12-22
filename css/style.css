@@ -1118,3 +1118,204 @@ html[data-theme="dark"] body{background:var(--cream);color:var(--ink)}
 html[data-theme="dark"] .chip.active{background:#0a5a68;color:#fff;border-color:#0a5a68}
 html[data-theme="dark"] .search-box input{color:var(--ink)}
 html[data-theme="dark"] .detail-page{background:var(--cream);color:var(--ink)}
+
+/* ===== تباين الوضع الداكن الشامل (2026-12-23) =====
+   بلاغ اسامه بلقطة هاتف: نص الوصف بني باهت على خلفية داكنة.
+   السبب: ألوان ثابتة فاتحة الأسطح/بنية النصوص لم تكن تُقلب مع المظهر.
+   هنا تُقلب كل الأسطح والنصوص والأزرار والبطاقات والمصادر إلى ألوان
+   فاتحة واضحة على أسطح داكنة صلبة، مع بقاء هوية البني والذهبي. */
+html[data-theme="dark"]{
+  --cream:#0d1821;--paper:#182b38;--ink:#fff7e6;--muted:#c9d6de;
+  --line:#3d5a6e;--brown:#e8d5a8;--brown-dark:#fff7e6;
+  --gold:#d9b96a;--gold-light:#f0d79c;--green:#8fe3b0;--danger:#ff9d8a;
+  --shadow:0 8px 24px rgba(0,0,0,.5);color-scheme:dark;
+}
+html[data-theme="dark"] body{background:var(--cream);color:var(--ink)}
+html[data-theme="dark"] a{color:var(--gold-light)}
+html[data-theme="dark"] ::placeholder{color:#a9bcc7;opacity:1}
+
+/* البحث والرقائق والتبويبات */
+html[data-theme="dark"] .search-box{background:var(--paper);border:1px solid var(--line)}
+html[data-theme="dark"] .search-box input{color:var(--ink)}
+html[data-theme="dark"] .search-box .icon{color:var(--gold-light)}
+html[data-theme="dark"] .chip{background:var(--paper);color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .chip:hover{border-color:var(--gold)}
+html[data-theme="dark"] .chip.active,
+html[data-theme="dark"] #cityChips .chip.active{background:#0a5a68;color:#fff;border-color:#7fd8cc}
+html[data-theme="dark"] .section-tab{background:var(--paper);color:var(--muted);border-color:var(--line)}
+html[data-theme="dark"] .section-tab.active{background:#22364a;border-color:var(--gold);color:#fff7e6}
+html[data-theme="dark"] .section-tab.active .section-tab-count{color:var(--gold-light)}
+html[data-theme="dark"] .section-head h2{color:#fff7e6}
+html[data-theme="dark"] .section-head .count,
+html[data-theme="dark"] .section-note{color:var(--muted)}
+
+/* البطاقات والفنادق */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .hotel-card{background:var(--paper);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .card-body h3,
+html[data-theme="dark"] .hotel-card-title h3{color:#fff7e6}
+html[data-theme="dark"] .card-city,
+html[data-theme="dark"] .hotel-card-city{color:var(--gold-light)}
+html[data-theme="dark"] .card-desc,
+html[data-theme="dark"] .hotel-card-foot{color:#d7e4ea}
+html[data-theme="dark"] .hotel-facts{color:var(--gold-light)}
+html[data-theme="dark"] .hotel-card-nearest{color:#9be8dd}
+html[data-theme="dark"] .hotel-card-foot strong{color:#fff7e6}
+html[data-theme="dark"] .amenity-chip{background:#22364a;border-color:var(--line);color:#f2e8d5}
+html[data-theme="dark"] .amenity-chip.more{background:#0a5a68;color:#fff}
+html[data-theme="dark"] .map-link{background:#22364a;border-color:var(--gold);color:var(--gold-light)}
+html[data-theme="dark"] .map-link:hover{background:#2b4356}
+html[data-theme="dark"] .empty{background:var(--paper);color:var(--muted);border-color:var(--line)}
+html[data-theme="dark"] footer{color:var(--muted);border-top-color:var(--line)}
+html[data-theme="dark"] .fav-btn{background:rgba(13,24,33,.88);color:var(--gold-light)}
+html[data-theme="dark"] .fav-btn.is-fav{color:#ff8a75}
+html[data-theme="dark"] .tile-distance{color:var(--gold-light)}
+
+/* الأزرار */
+html[data-theme="dark"] .btn{background:#0a5a68;color:#fff}
+html[data-theme="dark"] .btn:hover{background:#0d6e7f}
+html[data-theme="dark"] .btn.gold{background:var(--gold);color:#3d2718}
+html[data-theme="dark"] .btn.gold:hover{background:#e8c97e}
+html[data-theme="dark"] .btn.ghost{background:transparent;color:#f2e8d5;border-color:var(--line)}
+html[data-theme="dark"] .btn.ghost:hover{background:#22364a;border-color:var(--gold)}
+html[data-theme="dark"] .btn.danger{background:#b3261e;color:#fff}
+html[data-theme="dark"] .close-btn{background:rgba(13,24,33,.9);color:#fff7e6}
+html[data-theme="dark"] .toast{background:#22364a;color:#fff7e6;border:1px solid var(--line)}
+
+/* صفحات التفاصيل: معلم / محافظة / فندق */
+html[data-theme="dark"] .detail-page{background:var(--cream);color:var(--ink)}
+html[data-theme="dark"] .detail-body h2,
+html[data-theme="dark"] .details-body h2{color:#fff7e6}
+html[data-theme="dark"] .details-desc{color:#f2e8d5}
+html[data-theme="dark"] .meta-pill{background:#22364a;border-color:var(--line);color:#f2e8d5}
+html[data-theme="dark"] .detail-section{background:var(--paper);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .detail-section h3{color:var(--gold-light)}
+html[data-theme="dark"] .detail-section p,
+html[data-theme="dark"] .facts-list,
+html[data-theme="dark"] .sources-list,
+html[data-theme="dark"] .image-credits ul{color:#f2e8d5}
+html[data-theme="dark"] .sources-list a,
+html[data-theme="dark"] .image-credits a{color:#9be8dd}
+html[data-theme="dark"] .image-credits{color:#c9d6de}
+html[data-theme="dark"] .image-credits h4{color:var(--gold-light)}
+html[data-theme="dark"] .image-source{color:var(--muted)}
+html[data-theme="dark"] .gallery-thumbs{background:var(--paper)}
+html[data-theme="dark"] dialog.details,
+html[data-theme="dark"] dialog.auth-dialog{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] .speech-note{color:var(--gold-light)}
+html[data-theme="dark"] .video-item figcaption{color:#f2e8d5}
+html[data-theme="dark"] .video-source{color:var(--muted)}
+
+/* منشورات المصورين والتعليقات والتقييم */
+html[data-theme="dark"] .social-note,
+html[data-theme="dark"] .comments-note{color:#d7e4ea}
+html[data-theme="dark"] .social-card{background:#1e3547;border-color:var(--line)}
+html[data-theme="dark"] .social-platform{color:#9be8dd}
+html[data-theme="dark"] .social-title{color:#fff7e6}
+html[data-theme="dark"] .social-author{color:#c9d6de}
+html[data-theme="dark"] .comment-form-label{color:var(--gold-light)}
+html[data-theme="dark"] .comment-form textarea{background:#101c24;border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .comment-status{color:var(--gold-light)}
+html[data-theme="dark"] .comment{background:#1e3547;border-color:var(--line);color:#f2e8d5}
+html[data-theme="dark"] .comment-name{color:var(--gold-light)}
+html[data-theme="dark"] .comment-date{color:#a9bcc7}
+html[data-theme="dark"] .comment-delete{color:#ff9d8a}
+html[data-theme="dark"] .rating-star,
+html[data-theme="dark"] .comment-stars .star{color:#6b7f8c}
+html[data-theme="dark"] .rating-star.on,
+html[data-theme="dark"] .comment-stars .star.on{color:#f2b01e}
+
+/* بطاقة المحافظة وإحصائياتها والزي والأكلات */
+html[data-theme="dark"] .gov-card{background:linear-gradient(150deg,#1e3547,#182b38);border-color:var(--line)}
+html[data-theme="dark"] .gov-card-head h3{color:#fff7e6}
+html[data-theme="dark"] .gov-summary{color:#f2e8d5}
+html[data-theme="dark"] .gov-stat{background:#22364a;border-color:var(--line)}
+html[data-theme="dark"] .gov-stat-value{color:#fff7e6}
+html[data-theme="dark"] .gov-stat-label{color:var(--gold-light)}
+html[data-theme="dark"] .gov-stat-note{color:#c9d6de}
+html[data-theme="dark"] .gov-census-note{background:#22364a;border-color:var(--gold);color:#f2e8d5}
+html[data-theme="dark"] .gov-culture-card{background:#1e3547;border-color:var(--line)}
+html[data-theme="dark"] .gov-culture-body h4{color:#fff7e6}
+html[data-theme="dark"] .gov-culture-body p{color:#f2e8d5}
+
+/* المصادر أسفل الصفحة */
+html[data-theme="dark"] .sources-badges{border-top-color:var(--line)}
+html[data-theme="dark"] .sources-badges-title{color:var(--gold-light)}
+html[data-theme="dark"] .sources-photo-line{color:#c9d6de}
+html[data-theme="dark"] .sources-photo-line a{color:#9be8dd}
+html[data-theme="dark"] .source-badge{background:#22364a;border-color:var(--gold);color:#f2e8d5}
+html[data-theme="dark"] .source-badge.photo{background:#1e3547;border-color:var(--line)}
+html[data-theme="dark"] .source-badge-check{background:#0a5a68;color:#fff}
+
+/* البحث الذكي وشريط الموقع والإشعارات */
+html[data-theme="dark"] .smart-search,
+html[data-theme="dark"] .visitor-banner{background:linear-gradient(150deg,#1e3547,#182b38);border-color:var(--line)}
+html[data-theme="dark"] .smart-search h3{color:#fff7e6}
+html[data-theme="dark"] .smart-search p,
+html[data-theme="dark"] .visitor-row{color:#f2e8d5}
+html[data-theme="dark"] .smart-status,
+html[data-theme="dark"] .visitor-msg{color:var(--gold-light)}
+html[data-theme="dark"] .smart-card{background:#22364a;border-color:var(--line)}
+html[data-theme="dark"] .smart-card h4{color:#fff7e6}
+html[data-theme="dark"] .smart-source,
+html[data-theme="dark"] .smart-note{color:#c9d6de}
+
+/* الفندق: مرافق وغرف وحجز وفلاتر */
+html[data-theme="dark"] .hotel-filters{background:linear-gradient(145deg,#1e3547,#182b38);border-color:var(--line)}
+html[data-theme="dark"] .hotel-filters label{color:#f2e8d5}
+html[data-theme="dark"] .hotel-filters select{background:#101c24;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .hotel-summary{background:linear-gradient(145deg,#22364a,#182b38);border-color:var(--gold)}
+html[data-theme="dark"] .google-rating-badge{background:#0a5a68;color:#fff}
+html[data-theme="dark"] .hotel-summary-main{color:#f2e8d5}
+html[data-theme="dark"] .hotel-amenities{background:var(--paper);border-color:var(--line)}
+html[data-theme="dark"] .hotel-amenities h3,
+html[data-theme="dark"] .hotel-rooms h3,
+html[data-theme="dark"] .booking-form h4{color:#fff7e6}
+html[data-theme="dark"] .hotel-amenities .amenity-chip{background:#22364a}
+html[data-theme="dark"] .room-card,
+html[data-theme="dark"] .booking-form{background:#1e3547;border-color:var(--line);color:#f2e8d5}
+html[data-theme="dark"] .booking-form{border-color:var(--gold)}
+html[data-theme="dark"] .room-price{color:var(--gold-light)}
+html[data-theme="dark"] .room-status.ok{background:#123b2a;color:#8fe3b0}
+html[data-theme="dark"] .room-status.no{background:#4a1f1a;color:#ff9d8a}
+html[data-theme="dark"] .booking-form input{background:#101c24;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .booking-note{color:var(--muted)}
+
+/* الدخول والحساب */
+html[data-theme="dark"] .auth-body h2{color:#fff7e6}
+html[data-theme="dark"] .auth-note{color:var(--muted)}
+html[data-theme="dark"] .auth-tabs{background:#101c24;border-color:var(--line)}
+html[data-theme="dark"] .auth-tab{color:var(--muted)}
+html[data-theme="dark"] .auth-tab.active{background:#0a5a68;color:#fff}
+html[data-theme="dark"] .auth-not-ready,
+html[data-theme="dark"] .notice{background:#22364a;border-color:var(--gold);color:#f2e8d5}
+html[data-theme="dark"] .auth-status.error{color:#ff9d8a}
+html[data-theme="dark"] .auth-status.ok{color:#8fe3b0}
+
+/* النماذج ولوحة المسؤول */
+html[data-theme="dark"] .panel{background:var(--paper);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .panel h2{color:#fff7e6}
+html[data-theme="dark"] .panel .hint{color:var(--muted)}
+html[data-theme="dark"] .field label{color:#f2e8d5}
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field select,
+html[data-theme="dark"] .field textarea{background:#101c24;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .field .sub{color:var(--muted)}
+html[data-theme="dark"] .stat{background:#22364a;border-color:var(--line)}
+html[data-theme="dark"] .stat b{color:#fff7e6}
+html[data-theme="dark"] .stat span{color:var(--muted)}
+html[data-theme="dark"] .analytics-daily h3,
+html[data-theme="dark"] .analytics-top h3,
+html[data-theme="dark"] .analytics-top li b{color:#fff7e6}
+html[data-theme="dark"] .analytics-daily th{color:var(--muted)}
+html[data-theme="dark"] .admin-item{background:#1e3547;border-color:var(--line);color:#f2e8d5}
+html[data-theme="dark"] .admin-item .info b{color:#fff7e6}
+html[data-theme="dark"] .admin-item .info .sub{color:var(--muted)}
+html[data-theme="dark"] .admin-shortcut{background:var(--paper);border-color:var(--line);color:#f2e8d5}
+html[data-theme="dark"] .form-group{background:#1e3547;border-color:var(--line)}
+html[data-theme="dark"] .form-group summary{color:#fff7e6}
+html[data-theme="dark"] .upload-field input[type="file"]{background:#101c24}
+html[data-theme="dark"] .upload-item{background:#1e3547;border-color:var(--line)}
+html[data-theme="dark"] .upload-item .upload-name,
+html[data-theme="dark"] .upload-status{color:var(--muted)}
+html[data-theme="dark"] .upload-actions button{background:#22364a;border-color:var(--line);color:#f2e8d5}

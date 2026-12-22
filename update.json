@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "files": [
     {
       "path": "index.html",
@@ -8,8 +8,8 @@
     },
     {
       "path": "privacy.html",
-      "sha256": "92a66d4f401c77180b239f1b62b88e5d2476036cf087ff1ff4e3536de97d05cc",
-      "bytes": 5412
+      "sha256": "bb9a0c429359899d9d667094ea16cb2c321cc656932c16750aed1413de25e5aa",
+      "bytes": 5839
     },
     {
       "path": "manifest.webmanifest",
@@ -18,13 +18,13 @@
     },
     {
       "path": "sw.js",
-      "sha256": "a43d2a72562291a5ebc595d34b997c5db7cf41fad32bab18b7639d0cb709d3a3",
+      "sha256": "8418be35d6dad32609bf7d5728fdd269e8cb38af5f5d9df896c737e3715fc874",
       "bytes": 5244
     },
     {
       "path": "css/style.css",
-      "sha256": "6d73654e630bfb6bbe67dc556c37f006e40a02da698e7a5858e47cb0de6b9e68",
-      "bytes": 49257
+      "sha256": "61ac176c85ed5775348d751b570722bc730c0789113498d8b9349cd56e0535a3",
+      "bytes": 61847
     },
     {
       "path": "js/data-store.js",
