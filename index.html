@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,6 +15,7 @@
   <meta name="apple-mobile-web-app-title" content="سياحة اليمن">
   <link rel="preconnect" href="https://commons.wikimedia.org">
   <link rel="preconnect" href="https://upload.wikimedia.org">
+  <script>try{var t=localStorage.getItem("yt-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,7 +27,7 @@
     <div class="hero-overlay"></div>
     <div class="wrap hero-content">
       <div class="topbar">
-        <div class="brand"><span class="mark">ي</span> سياحة اليمن</div>
+        <div class="topbar-left"><button id="btnMenu" class="icon-btn" type="button" aria-label="القائمة" aria-haspopup="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="brand"><span class="mark">ي</span> سياحة اليمن</div></div>
         <div class="topbar-actions">
           <div class="account-area" id="accountArea">
             <button class="btn gold small" id="loginBtn" type="button">تسجيل الدخول</button>
@@ -45,6 +46,9 @@
       <p class="install-hint" id="installHint">📲 لتثبيته كتطبيق على أندرويد: افتح قائمة Chrome (⋮) ثم «تثبيت التطبيق» أو «الإضافة إلى الشاشة الرئيسية».</p>
     </div>
   </header>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <nav id="drawer" class="drawer" aria-label="القائمة الجانبية" aria-hidden="true"></nav>
 
   <main class="wrap">
     <section class="visitor-banner hidden" id="visitorBanner" aria-label="الموقع والإشعارات"></section>
@@ -194,6 +198,7 @@
   <script src="js/features.js" defer></script>
   <script src="js/visitor.js" defer></script>
   <script src="js/app.js" defer></script>
+  <script src="js/drawer.js" defer></script>
   <script src="js/pwa.js" defer></script>
 </body>
 </html>

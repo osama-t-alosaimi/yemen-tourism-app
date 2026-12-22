@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "dataVersion": 25,
-  "updatedAt": "2026-12-13",
+  "dataVersion": 26,
+  "updatedAt": "2026-12-22",
   "places": [
     {
       "id": "sheraton-sanaa",
@@ -1323,6 +1323,13 @@
           "author": "Fuad Al-Qrize",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_of_Ibb_%E2%80%93_The_Grand_Mosque_%28Al%E2%80%91Omari_Mosque%29_%2855539050124%29.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/p/DaLZScxCj7Q/",
+          "title": "منشورات عبدالرحمن فاضل عن إب، بإذنه",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/p/DaLZScxCj7Q/"
         }
       ],
       "videos": [
@@ -1332,7 +1339,38 @@
           "source": "يوتيوب"
         }
       ],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DcbuM-pKc3p/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "إب ليلاً والألعاب النارية — تصوير عبدالرحمن فاضل، بإذنه"
+        },
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DanuxkGNhzs/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "مدينة إب نهاراً وليلاً — تصوير عبدالرحمن فاضل، بإذنه"
+        },
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DafnN7AKamj/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "بانوراما مدينة إب من الأعلى — تصوير عبدالرحمن فاضل، بإذنه"
+        },
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/p/DcZPwH0ihg0/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "إب ليلاً بالأضواء الخضراء — صور عبدالرحمن فاضل، بإذنه"
+        },
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/p/DaLZScxCj7Q/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "محافظة إب الجميلة ليلاً — صور عبدالرحمن فاضل، بإذنه"
+        }
+      ]
     },
     {
       "id": "jibla",
@@ -1912,6 +1950,13 @@
           "author": "Fuad Al-Qrize",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Mashannah_District_-_Ibb.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DbV19GZqP-g/",
+          "title": "منشورات عبدالرحمن فاضل عن إب، بإذنه",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DbV19GZqP-g/"
         }
       ],
       "videos": [
@@ -1921,7 +1966,14 @@
           "source": "قناة السعيدة الفضائية"
         }
       ],
-      "socialLinks": []
+      "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DbV19GZqP-g/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "شلال المشنة من أمطار اليوم في إب — تصوير عبدالرحمن فاضل، بإذنه"
+        }
+      ]
     },
     {
       "id": "wadi-bana",
@@ -2075,9 +2127,22 @@
           "author": "Hamde7yahia",
           "license": "CC BY 4.0",
           "pageUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B4%D9%88%D8%B1%D9%87_%D8%A7%D9%84%D9%85%D8%A8%D9%87%D8%AC%D8%A9.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DdwnPU3KlA7/",
+          "title": "منشورات عبدالرحمن فاضل عن إب، بإذنه",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DdwnPU3KlA7/"
         }
       ],
       "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DdwnPU3KlA7/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "مشورة وجبال إب الخضراء والضباب — تصوير عبدالرحمن فاضل، بإذنه"
+        },
         {
           "platform": "Facebook",
           "url": "https://www.facebook.com/reel/2115256442385816/",
@@ -2151,9 +2216,28 @@
           "license": "بإذن المصور",
           "pageUrl": "https://www.instagram.com/reel/DGQ30-FMrkb/",
           "title": "جبل بعدان"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DeMcBCJqSG0/",
+          "title": "منشورات عبدالرحمن فاضل عن إب، بإذنه",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "license": "بإذن المصور",
+          "pageUrl": "https://www.instagram.com/reel/DeMcBCJqSG0/"
         }
       ],
       "socialLinks": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/Da508LHqmhl/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "من نقيل بعدان: إطلالة على مدينة إب وملعبها — تصوير عبدالرحمن فاضل، بإذنه"
+        },
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/reel/DeMcBCJqSG0/",
+          "author": "عبدالرحمن فاضل @in_ibb",
+          "title": "طريق بعدان الأخضر — تصوير عبدالرحمن فاضل، بإذنه"
+        },
         {
           "platform": "Instagram",
           "url": "https://www.instagram.com/reel/DGQ30-FMrkb/",

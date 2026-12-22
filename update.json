@@ -1,10 +1,10 @@
 {
-  "version": 7,
+  "version": 9,
   "files": [
     {
       "path": "index.html",
-      "sha256": "9a39601a79f13a7e851392291ad3f0b28397e31a2c20977fa346f5d067037b84",
-      "bytes": 12433
+      "sha256": "85994db5b7ddc96f6b779298f59b490a8f3f0e893e07b9cdfb31febd38b3fd37",
+      "bytes": 13104
     },
     {
       "path": "privacy.html",
@@ -18,13 +18,13 @@
     },
     {
       "path": "sw.js",
-      "sha256": "10d9a61b25c5f6e62c326d30231e0c7e3456f472f2077364227e0bdde462973c",
-      "bytes": 5226
+      "sha256": "a43d2a72562291a5ebc595d34b997c5db7cf41fad32bab18b7639d0cb709d3a3",
+      "bytes": 5244
     },
     {
       "path": "css/style.css",
-      "sha256": "52cf648d17739719836c7875c7f1982581f5409843eb8c7a1abef8fef0fc212e",
-      "bytes": 43877
+      "sha256": "6d73654e630bfb6bbe67dc556c37f006e40a02da698e7a5858e47cb0de6b9e68",
+      "bytes": 49257
     },
     {
       "path": "js/data-store.js",
@@ -77,14 +77,19 @@
       "bytes": 44313
     },
     {
+      "path": "js/drawer.js",
+      "sha256": "83ad61d47c45297aa3b206ad67d4c15f616abd486dfa91f42a27f6b23e0e2bce",
+      "bytes": 14985
+    },
+    {
       "path": "js/pwa.js",
       "sha256": "d383d11d0ef475102fcc48fb9d36c496f61221fe46b3db564a36a28389647649",
       "bytes": 2145
     },
     {
       "path": "data/places.json",
-      "sha256": "177255b6d78f1718e636f92d411b3c7cdd4f3085053308f537f6769d8e76eda0",
-      "bytes": 993335
+      "sha256": "179b765c4bf16fa49d327c2cdbed1e63490f8e2fc6d80b6ca1bafce42d5493ee",
+      "bytes": 997470
     },
     {
       "path": "data/governorates.json",

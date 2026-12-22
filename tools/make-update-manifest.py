@@ -33,13 +33,11 @@ FILES = [
     "js/features.js",
     "js/visitor.js",
     "js/app.js",
+    "js/drawer.js",
     "js/pwa.js",
     "data/places.json",
     "data/governorates.json",
-    "icons/icon-192.png",
-    "icons/icon-512.png",
-    "icons/icon-maskable-512.png",
-    "icons/apple-touch-icon.png",
+    "icons/icon.svg",
 ]
 
 
