@@ -1,10 +1,10 @@
 {
-  "version": 10,
+  "version": 12,
   "files": [
     {
       "path": "index.html",
-      "sha256": "85994db5b7ddc96f6b779298f59b490a8f3f0e893e07b9cdfb31febd38b3fd37",
-      "bytes": 13104
+      "sha256": "58ba853b1d815f0f4f542262756ca45bcd0ade3486eaef7287265ba821c2926c",
+      "bytes": 14420
     },
     {
       "path": "privacy.html",
@@ -18,13 +18,13 @@
     },
     {
       "path": "sw.js",
-      "sha256": "8418be35d6dad32609bf7d5728fdd269e8cb38af5f5d9df896c737e3715fc874",
+      "sha256": "91b617393402c0bdc7681b5d837154baae0709f4873c8fb70d752b05cbae0ebb",
       "bytes": 5244
     },
     {
       "path": "css/style.css",
-      "sha256": "61ac176c85ed5775348d751b570722bc730c0789113498d8b9349cd56e0535a3",
-      "bytes": 61847
+      "sha256": "0071c917e4b9b923f7e5c36c967caf6e309442517ec369fb773fed5552d3e1d9",
+      "bytes": 62897
     },
     {
       "path": "js/data-store.js",
